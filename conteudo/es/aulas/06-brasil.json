@@ -1,0 +1,284 @@
+{
+  "slug": "brasil",
+  "num": 6,
+  "menu": "Brasil",
+  "titulo": "Brasil: mucha adopción, poca gestión",
+  "titulo_curto": "Brasil",
+  "minutos": 17,
+  "lead": "Las encuestas de 2026 muestran a empresas brasileñas adoptando IA y agentes a un ritmo alto, y pocas con una gobernanza madura. El resultado aparece como proyectos sueltos, herramientas sin dueño e IA usada por cuenta propia. En esta clase lees los números de Brasil comparando la definición antes del porcentaje y haces el diagnóstico de cinco líneas de tu empresa.",
+  "objetivo": "explicar por qué la adopción sin gestión se convierte en un proyecto desconectado y diagnosticar tu empresa en cinco líneas: qué existe, dueño y medida.",
+  "competencias": [
+    "leer-numeros-de-brasil-con-definicion",
+    "diagnosticar-adopcion-sin-gestion",
+    "inventariar-ia-en-uso"
+  ],
+  "aprende": [
+    {
+      "t": "Qué dicen las encuestas de 2026 sobre IA y agentes en Brasil"
+    },
+    {
+      "t": "Por qué \"adoptaron\", \"invierten\", \"integran\" y \"en uso\" no se pueden comparar"
+    },
+    {
+      "t": "Cómo la adopción sin gestión se convierte en proyecto desconectado e IA en la sombra"
+    },
+    {
+      "t": "El diagnóstico de cinco líneas: qué existe, quién es el dueño, qué se mide"
+    }
+  ],
+  "hero_alt": "En el almacén de la distribuidora, un supervisor con una tableta conversa con un empleado junto a una transpaleta, entre estantes de bidones sin etiqueta.",
+  "secoes": [
+    {
+      "tipo": "diagrama",
+      "titulo": "Cómo se extiende la adopción sin gestión",
+      "sub": "Cada etapa lleva a la siguiente cuando nadie decide nada. La flecha de regreso es el diagnóstico de esta clase. Haz clic en cada etapa.",
+      "volta": "El diagnóstico de cinco líneas devuelve cada herramienta a un dueño y una medida",
+      "nos": [
+        {
+          "icone": "carregar",
+          "titulo": "La herramienta entra",
+          "sub": "por alguien",
+          "detalhe": "La IA entra por la puerta más cercana: el proveedor que activa una función nueva, el área de TI que arma una automatización, el vendedor que instala una aplicación en el celular. Nadie decide; alguien simplemente empieza a usarla."
+        },
+        {
+          "icone": "usuario",
+          "titulo": "Sin dueño",
+          "sub": "nadie responde",
+          "detalhe": "Quien la instaló se ocupa de mantenerla encendida, pero nadie del negocio responde por el resultado. Cuando algo sale mal, la pregunta \"¿quién aprobó esto?\" no tiene respuesta."
+        },
+        {
+          "icone": "grafico",
+          "titulo": "Sin medida",
+          "sub": "nadie compara",
+          "detalhe": "Sin dueño, nadie define qué es salir bien. Sin punto de partida, no hay forma de decir si mejoró. La herramienta se queda con la impresión de quien la usa."
+        },
+        {
+          "icone": "camadas",
+          "titulo": "Desconectado",
+          "sub": "proyectos sueltos",
+          "detalhe": "Cada área tiene su iniciativa, con su proveedor y sus datos. Nada se suma: atención al cliente resume conversaciones en un servicio, el área comercial vende con otro, finanzas usa un tercero."
+        },
+        {
+          "icone": "x",
+          "titulo": "En la sombra",
+          "sub": "uso sin que nadie lo sepa",
+          "forte": true,
+          "detalhe": "Al final, parte del uso ni siquiera aparece: cuentas personales, extensiones de navegador, aplicaciones que graban reuniones. Es la IA en la sombra, donde los datos de clientes salen de la empresa sin que nadie lo haya decidido."
+        }
+      ],
+      "legenda": "Cadena didáctica de esta clase, ilustrada con el laboratorio Horizonte. Los números de Brasil están en los pasos de abajo, cada uno con fecha y fuente."
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Qué dicen los números de 2026",
+      "sub": "Cuatro lecturas. Fíjate en la definición de cada estudio: es ella la que dice qué cuenta el número.",
+      "passos": [
+        {
+          "titulo": "Mucha adopción",
+          "sub": "Deloitte y GFT",
+          "texto": [
+            "Deloitte (17/09/2026): 50% de las empresas brasileñas adoptaron IA. GFT, en el Tech Trends 2026 LATAM con datos de BCG: 18% de las empresas brasileñas integran agentes, frente a 13% en el mundo.",
+            "\"Adoptar IA\" e \"integrar agentes\" son preguntas distintas. Una empresa que usa un asistente de texto adoptó IA; integrar un agente es ponerlo dentro de un proceso."
+          ],
+          "exemplo": {
+            "rot": "En Horizonte",
+            "texto": "Horizonte (empresa ficticia de estudio) \"adoptó IA\" hace tiempo. \"Integró un agente\" solo en julio de 2026, con Hora."
+          }
+        },
+        {
+          "titulo": "Inversión en camino",
+          "sub": "ABES e IDC",
+          "texto": [
+            "ABES e IDC (15/06/2026), con 103 ejecutivos: 40% ya invierten en agentes y 33% planean invertir en 12 meses. Los obstáculos citados: datos, sistemas heredados, gobernanza y falta de profesionales.",
+            "Fíjate en la muestra: 103 ejecutivos. Es una fotografía útil de lo que declara el liderazgo, no un censo de las empresas brasileñas."
+          ],
+          "exemplo": {
+            "rot": "Lectura",
+            "texto": "Dos de los cuatro obstáculos (gobernanza y falta de profesionales) son de gestión, no de tecnología."
+          }
+        },
+        {
+          "titulo": "Poca gestión",
+          "sub": "KPMG y Deloitte",
+          "texto": [
+            "KPMG, Global Tech Report 2026 (04/2026): 45% de los ejecutivos brasileños reportan varios proyectos de IA desconectados entre sí. Deloitte (17/09/2026): solo el 27% de las empresas brasileñas tiene una gobernanza de IA madura.",
+            "Juntos, los números cuentan la misma historia del diagrama: adopción alta, proyectos sueltos, poca gente decidiendo quién responde y cómo se mide."
+          ],
+          "exemplo": {
+            "rot": "En Horizonte",
+            "texto": "Atención al cliente, comercial y finanzas usan IA cada uno a su manera. Ningún proyecto conversa con el otro, y solo Hora tiene algún número en seguimiento."
+          }
+        },
+        {
+          "titulo": "Compara la definición",
+          "sub": "antes del número",
+          "texto": [
+            "\"Adoptaron\" (50%), \"invierten\" (40%), \"integran\" (18%) y \"en uso\" (17%, Gartner, Hype Cycle de IA agéntica, mundo) miden cosas distintas, con muestras y fechas distintas. No se pueden sumar ni restar, ni decir que uno contradice al otro.",
+            "Antes de citar un número en una reunión, di la definición junto con él: \"18% integran agentes, según GFT con datos de BCG\". Quien escucha entiende qué cuenta el número."
+          ],
+          "exemplo": {
+            "rot": "Error común",
+            "texto": "\"La mitad de las empresas ya usa agentes.\" No: la mitad adoptó IA de algún tipo (Deloitte). Los agentes integrados son el 18% (GFT/BCG)."
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelo para copiar: diagnóstico de cinco líneas",
+      "sub": "Cabe en un mensaje para la dirección. Cuenta lo que existe antes de opinar sobre lo que falta.",
+      "blocos": [
+        {
+          "rot": "Diagnóstico de cinco líneas",
+          "icone": "lupa",
+          "conteudo": "DIAGNÓSTICO DE IA · <empresa o área> · <fecha> · hecho por <nombre>\n\n1. EN USO: <N> agentes y herramientas de IA (<a> oficiales, <b> armados fuera de la lista, <c> por cuenta propia)\n2. CON DUEÑO DEL NEGOCIO (nombre): <x> de <N> · sin dueño: <cuáles>\n3. CON MEDIDA (número en seguimiento + punto de partida): <y> de <N>\n4. CONECTADOS A UN PROCESO CON DUEÑO (no son proyecto suelto): <z> de <N>\n5. PRIMERA ACCIÓN: <qué> · responsable <nombre> · hasta <fecha>\n\nCómo conté: <inventario de TI + preguntas a cuántas personas>"
+        },
+        {
+          "rot": "Prompt · revisar el diagnóstico",
+          "icone": "chat",
+          "conteudo": "Eres un gestor experimentado revisando un diagnóstico de uso de IA de una\nempresa. No recomiendes herramientas: señala vacíos en el conteo.\n\nDiagnóstico:\n\"\"\"<pega aquí>\"\"\"\n\nResponde, en este orden:\n1. ¿El conteo de la línea 1 parece incluir el uso por cuenta propia? ¿Qué\n   preguntas harían aparecer lo que falta?\n2. ¿Algún \"dueño\" de la línea 2 es de TI o es \"el equipo\"?\n3. En la línea 3, ¿hay \"medida\" sin punto de partida?\n4. ¿La primera acción tiene responsable y fecha, y ataca la línea más débil?"
+        }
+      ],
+      "saida": {
+        "selo": "simulacao",
+        "abas": [
+          {
+            "rot": "Diagnóstico de Horizonte (ejemplo)",
+            "html": "<p><b>Horizonte Distribuidora</b> · empresa ficticia de estudio · a partir del inventario y de la encuesta interna (22 de 40 personas)</p><ol><li><b>En uso:</b> 7 herramientas de IA. 2 oficiales (Hora, asistente de correo del área comercial), 1 armada por TI fuera de la lista (resumen de atención al cliente) y 4 por cuenta propia (extensión que resume correos, app que graba visitas, chatbot gratuito en cuenta personal, complemento de planilla con acceso a todos los archivos).</li><li><b>Con dueño del negocio:</b> 0 de 7. Las tres de TI están con Rafael; las cuatro por cuenta propia no tienen dueño.</li><li><b>Con medida y punto de partida:</b> 0 de 7. Hora tiene un panel, pero sin punto de partida.</li><li><b>Conectadas a un proceso con dueño:</b> 0 de 7.</li><li><b>Primera acción:</b> Patrícia asume Hora y el asistente de correo; Juliana, el resumen; Carlos decide hasta el 31/10 sobre las cuatro por cuenta propia.</li></ol>"
+          },
+          {
+            "rot": "Cómo revisar",
+            "html": "<ol><li>La línea 1 separa oficiales, armadas fuera de la lista y por cuenta propia.</li><li>Las líneas 2 a 4 son conteos (\"x de N\"), no adjetivos.</li><li>La primera acción tiene nombre y fecha.</li><li>Error común: contar solo lo que está en el inventario de TI. En Horizonte, eso mostraría 2 herramientas de IA, y son 7.</li></ol>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Práctica",
+      "sub": "Horizonte para entrenar el conteo; tu empresa para valer de verdad.",
+      "fonte": "Piezas del laboratorio: <a href=\"https://inematds.github.io/prof2030-lab/inventario.html\">inventario de TI y encuesta interna</a> y <a href=\"https://inematds.github.io/prof2030-lab/pecas/resumo-atendimento/\">resumen de atención al cliente</a> (empresa ficticia de estudio).",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "1 · El diagnóstico de Horizonte",
+          "min": "20 min",
+          "texto": "Con el inventario oficial, las 22 respuestas de la encuesta interna y la pieza del resumen de atención al cliente abiertos, cuenta las herramientas de IA en uso en Horizonte y completa las cinco líneas sin mirar el ejemplo. Después compara tu conteo con el del ejemplo.",
+          "pronto": "las cinco líneas están completas con conteos \"x de N\", la línea 1 separa oficiales, fuera de la lista y por cuenta propia (y llega a 7), y la primera acción tiene un nombre y una fecha."
+        },
+        {
+          "id": "e2",
+          "titulo": "2 · El diagnóstico de tu empresa",
+          "min": "30 min",
+          "texto": "Pide la lista de herramientas a TI y pregunta a al menos tres personas de áreas distintas qué IA usan en el trabajo, incluso en el celular y en cuentas personales. Completa las cinco líneas, ejecuta el prompt y manda el diagnóstico a quien decide en tu empresa.",
+          "pronto": "el diagnóstico tiene las cinco líneas, la línea 1 incluye lo que escuchaste de al menos tres personas, hay al menos una herramienta señalada como sin dueño y el mensaje fue enviado a quien decide."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Prueba rápida",
+      "sub": "5 preguntas. La explicación aparece después de tu intento.",
+      "perguntas": [
+        {
+          "p": "Un colega dice: \"La mitad de las empresas brasileñas ya usa agentes\". ¿Qué está mal?",
+          "opcoes": [
+            "Nada",
+            "El 50% (Deloitte) corresponde a empresas que adoptaron IA de algún tipo; los agentes integrados son el 18% (GFT/BCG)",
+            "El número correcto es 40%: la encuesta de Deloitte fue revisada y la adopción de agentes cayó en el último relevamiento"
+          ],
+          "certa": 1,
+          "ref": "passos",
+          "explica": "Adoptar IA e integrar agentes son preguntas distintas. El error clásico es tomar el número mayor y cambiar la definición."
+        },
+        {
+          "p": "¿Qué encontró KPMG (04/2026) entre los ejecutivos brasileños?",
+          "opcoes": [
+            "El 45% apagó sus agentes",
+            "El 45% tiene gobernanza madura",
+            "El 45% reporta varios proyectos de IA desconectados entre sí"
+          ],
+          "certa": 2,
+          "ref": "passos",
+          "explica": "Es el síntoma central de esta clase: adopción alta, cada área con su propia iniciativa, nada se suma. La gobernanza madura es el dato de Deloitte, y es del 27%."
+        },
+        {
+          "p": "¿Por qué el diagnóstico de Horizonte encuentra 7 herramientas de IA, si el inventario oficial solo muestra 2?",
+          "opcoes": [
+            "Porque una fue armada por TI fuera de la lista y cuatro se usan por cuenta propia, y solo aparecen preguntando a las personas",
+            "Porque el inventario está desactualizado a propósito, para que TI no tenga que responder por las herramientas que todavía están en prueba",
+            "Porque el diagnóstico cuenta también el antivirus"
+          ],
+          "certa": 0,
+          "ref": "codigo",
+          "explica": "Contar solo lo que TI registró esconde la parte más riesgosa. La IA en la sombra solo aparece cuando se pregunta a quien la usa."
+        },
+        {
+          "p": "En la encuesta de ABES e IDC (06/2026), ¿qué obstáculos mencionados son de gestión, y no de tecnología?",
+          "opcoes": [
+            "Datos y sistemas heredados",
+            "Gobernanza y falta de profesionales",
+            "Ninguno"
+          ],
+          "certa": 1,
+          "ref": "passos",
+          "explica": "Los datos y los sistemas heredados son asuntos técnicos; la gobernanza y la falta de gente preparada son asuntos de gestión. Es el espacio que ocupa esta formación."
+        },
+        {
+          "p": "¿Cuál es la flecha de regreso del diagrama?",
+          "opcoes": [
+            "Apagar toda la IA",
+            "Contratar un proveedor único que concentre todas las herramientas de IA de la empresa en un solo contrato",
+            "El diagnóstico: llevar cada herramienta a un responsable y una medida"
+          ],
+          "certa": 2,
+          "ref": "diagrama",
+          "explica": "Prohibir empuja el uso más lejos de la vista; un único proveedor no le da dueño a nada. El camino de regreso empieza contando lo que existe y nombrando quién responde."
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumen",
+      "itens": [
+        {
+          "t": "Mucha adopción",
+          "texto": "50% adoptó IA; 18% integra agentes; 40% invierte."
+        },
+        {
+          "t": "Poca gestión",
+          "texto": "45% con proyectos desconectados; 27% con gobernanza madura."
+        },
+        {
+          "t": "Primero la definición",
+          "texto": "Adoptar, invertir, integrar y usar cuentan cosas distintas."
+        },
+        {
+          "t": "Cinco líneas",
+          "texto": "Qué existe, responsable, medida, proceso y la primera acción."
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Para ir más allá",
+      "links": [
+        {
+          "t": "GFT: Brasil lidera la adopción de IA agéntica (Tech Trends 2026 LATAM)",
+          "href": "https://www.gft.com/br/pt/about-us/newsroom/press-and-news/2026/press-releases/brasil-lidera-adocao-de-ia-agentica",
+          "icone": "grafico"
+        },
+        {
+          "t": "KPMG: ganancias y desafíos de la era de la inteligencia (04/2026)",
+          "href": "https://kpmg.com/br/pt/insights/2026/04/ganhos-desafios-era-inteligencia.html",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Laboratorio Horizonte: inventario de TI y encuesta interna (empresa ficticia de estudio)",
+          "href": "https://inematds.github.io/prof2030-lab/inventario.html",
+          "icone": "lista"
+        }
+      ]
+    }
+  ]
+}
