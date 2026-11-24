@@ -72,7 +72,7 @@
           "detalhe": "Performance review continues, only with more measurement: an agent can be measured on almost everything (accuracy, time, cost, rework, how many times it needed a person). An error becomes a corrected instruction and a test case."
         }
       ],
-      "legenda": "Source of the thesis: INEMA's AI Management area. How to write each piece for a real agent is the G3 course (Agents)."
+      "legenda": "Source of the thesis: ARCKHÉ's AI Management area. How to write each piece for a real agent is the G3 course (Agents)."
     },
     {
       "tipo": "passos",
@@ -163,7 +163,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "At Horizonte, to practice. Then with a role from your team.",
-      "fonte": "Lab piece: <a href=\"https://inematds.github.io/prof2030-lab/pecas/agente-whatsapp/\">Horizonte's WhatsApp agent</a> (prompt, configuration and conversations; fictional study company).",
+      "fonte": "Lab piece: <a href=\"https://linnoff88-dev.github.io/ WhatsApp agent</a> (prompt, configuration and conversations; fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -271,17 +271,17 @@
       "links": [
         {
           "t": "Course G3 · Agents: the job sheet, delegation and real authority limits",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "Course Companies of 2027: people and agents, side by side",
-          "href": "https://inematds.github.io/empresas-2027-v62/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "camadas"
         },
         {
           "t": "AI Management Area: the thesis and the accounting, legal and health cases",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
       ]

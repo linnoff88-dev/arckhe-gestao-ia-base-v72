@@ -107,7 +107,7 @@
         "texto": "Personas, procesos, digital, construcción y gestión. La última era usa todas las anteriores: el puesto viene de la gestión de personas, el diseño viene de la de procesos, la medición viene de la digital. Lo que ella agrega es un trabajador nuevo, que necesita jefe.",
         "curto": "Cinco eras; la última coordina todas."
       },
-      "legenda": "Las fechas de las eras son aproximadas y vienen del Área Gestión de IA de INEMA; sirven para ubicarte, no para marcar el calendario."
+      "legenda": "Las fechas de las eras son aproximadas y vienen del Área Gestión de IA de ARCKHÉ; sirven para ubicarte, no para marcar el calendario."
     },
     {
       "tipo": "passos",
@@ -142,7 +142,7 @@
           "titulo": "El proceso deja de estar congelado",
           "sub": "aprende",
           "texto": [
-            "Con agentes midiendo su propia ejecución, el proceso se vuelve un sistema vivo: ejecuta, observa, propone mejoras, prueba, valida y promueve. INEMA llama a este ciclo LOOP-R, y es el tema del curso G5.",
+            "Con agentes midiendo su propia ejecución, el proceso se vuelve un sistema vivo: ejecuta, observa, propone mejoras, prueba, valida y promueve. ARCKHÉ llama a este ciclo LOOP-R, y es el tema del curso G5.",
             "Para que esto funcione, alguien tiene que haber medido cómo era antes. Sin punto de partida, no hay cómo decir que mejoró."
           ],
           "exemplo": {
@@ -198,7 +198,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "Primero en Horizonte, para entrenar. Después en tu área, en serio.",
-      "fonte": "Piezas del laboratorio: <a href=\"https://inematds.github.io/prof2030-lab/inventario.html\">inventario de TI y encuesta interna</a> y <a href=\"https://inematds.github.io/prof2030-lab/pecas/painel/\">panel de Hora</a> (empresa ficticia de estudio).",
+      "fonte": "Piezas del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de TI y encuesta interna</a> y <a href=\"https://linnoff88-dev.github.io/ de Hora</a> (empresa ficticia de estudio).",
       "exercicios": [
         {
           "id": "e1",
@@ -312,17 +312,17 @@
       "links": [
         {
           "t": "Área Gestión de IA: qué está cambiando (las cinco eras)",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },
         {
           "t": "Video: el área en 9 minutos, con guion",
-          "href": "https://inematds.github.io/gestao-ia-caminhos/videos/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
           "t": "Laboratorio Horizonte: inventario de TI y encuesta interna (empresa ficticia de estudio)",
-          "href": "https://inematds.github.io/prof2030-lab/inventario.html",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         }
       ]

@@ -137,7 +137,7 @@
         "abas": [
           {
             "rot": "Cuadro (oct/2026)",
-            "html": "<table><thead><tr><th>Credencial</th><th>Qué cubre</th><th>Requisito previo</th><th>¿Gestionar agentes?</th></tr></thead><tbody><tr><td><b>AIGP</b> · IAPP, desde 04/2024</td><td>gobernanza e IA responsable; fuerte en privacidad y temas jurídicos</td><td>ninguno</td><td>gobierna; no enseña a operar el agente en el día a día</td></tr><tr><td><b>AAISM</b> · ISACA, 08/2025</td><td>gobernanza y programa de IA, riesgo y controles, desde el lado de la seguridad</td><td>exige CISM o CISSP</td><td>para quien ya es de seguridad</td></tr><tr><td><b>AAIR</b> · ISACA</td><td>no confirmado: solo hay fuente secundaria</td><td>verificar en isaca.org</td><td>no confirmado</td></tr><tr><td><b>ISO/IEC 42001</b> · lead auditor o lead implementer</td><td>auditar o implantar el sistema de gestión de IA; la norma certifica a la empresa, el curso forma a la persona</td><td>varía según el organismo</td><td>aparece en cuestionarios de proveedores; no es rutina de agente</td></tr><tr><td><b>Credenciales de proveedor</b> · NVIDIA, GitHub, Google, Oracle, IBM</td><td>construir e implantar agentes en la herramienta de cada proveedor</td><td>variado</td><td>son de construir, no de gestionar</td></tr><tr><td><b>Cursos de escuelas y universidades</b> · ofrecidos en Brasil, en portugués</td><td>gestión y liderazgo con IA, algunos con agentes</td><td>de pago; de 4 horas a 10 meses</td><td>son cursos, no certificación independiente</td></tr><tr><td><b>INEMA \"Gestor de IA\"</b> · próximamente en cert.inema.pro</td><td>los 6 cursos de esta formación</td><td>prueba de cualificación</td><td>sí, es el foco; pero es cualificación, no regulada</td></tr></tbody></table><p>La certificación INEMA es de cualificación, no una certificación profesional regulada, y no sustituye a AIGP ni a ISO/IEC 42001 cuando el puesto o el cliente exige una de ellas.</p>"
+            "html": "<table><thead><tr><th>Credencial</th><th>Qué cubre</th><th>Requisito previo</th><th>¿Gestionar agentes?</th></tr></thead><tbody><tr><td><b>AIGP</b> · IAPP, desde 04/2024</td><td>gobernanza e IA responsable; fuerte en privacidad y temas jurídicos</td><td>ninguno</td><td>gobierna; no enseña a operar el agente en el día a día</td></tr><tr><td><b>AAISM</b> · ISACA, 08/2025</td><td>gobernanza y programa de IA, riesgo y controles, desde el lado de la seguridad</td><td>exige CISM o CISSP</td><td>para quien ya es de seguridad</td></tr><tr><td><b>AAIR</b> · ISACA</td><td>no confirmado: solo hay fuente secundaria</td><td>verificar en isaca.org</td><td>no confirmado</td></tr><tr><td><b>ISO/IEC 42001</b> · lead auditor o lead implementer</td><td>auditar o implantar el sistema de gestión de IA; la norma certifica a la empresa, el curso forma a la persona</td><td>varía según el organismo</td><td>aparece en cuestionarios de proveedores; no es rutina de agente</td></tr><tr><td><b>Credenciales de proveedor</b> · NVIDIA, GitHub, Google, Oracle, IBM</td><td>construir e implantar agentes en la herramienta de cada proveedor</td><td>variado</td><td>son de construir, no de gestionar</td></tr><tr><td><b>Cursos de escuelas y universidades</b> · ofrecidos en Brasil, en portugués</td><td>gestión y liderazgo con IA, algunos con agentes</td><td>de pago; de 4 horas a 10 meses</td><td>son cursos, no certificación independiente</td></tr><tr><td><b>ARCKHÉ \"Gestor de IA\"</b> · próximamente en cert.ARCKHÉ.pro</td><td>los 6 cursos de esta formación</td><td>prueba de cualificación</td><td>sí, es el foco; pero es cualificación, no regulada</td></tr></tbody></table><p>La certificación ARCKHÉ es de cualificación, no una certificación profesional regulada, y no sustituye a AIGP ni a ISO/IEC 42001 cuando el puesto o el cliente exige una de ellas.</p>"
           },
           {
             "rot": "Cómo revisar",
@@ -236,7 +236,7 @@
           "p": "Un cliente grande le envía a Horizonte un cuestionario preguntando sobre el sistema de gestión de IA. ¿Qué referencia aparece en ese tipo de cuestionario?",
           "opcoes": [
             "ISO/IEC 42001",
-            "La certificación INEMA \"Gestor de IA\"",
+            "La certificación ARCKHÉ \"Gestor de IA\"",
             "La credencial de NVIDIA"
           ],
           "certa": 0,
@@ -244,7 +244,7 @@
           "explica": "La ISO/IEC 42001 es la norma de sistema de gestión de IA y aparece en los cuestionarios de proveedores. La norma certifica a la empresa; los cursos de lead auditor y lead implementer forman a la persona."
         },
         {
-          "p": "¿Qué es la certificación INEMA \"Gestor de IA\" y qué no es?",
+          "p": "¿Qué es la certificación ARCKHÉ \"Gestor de IA\" y qué no es?",
           "opcoes": [
             "Es una profesión regulada y reemplaza a AIGP e ISO/IEC 42001, porque cubre los mismos temas en seis cursos con un proyecto final evaluado",
             "Es de cualificación, sobre los 6 cursos de la formación; no es regulada y no reemplaza a la AIGP ni a la ISO/IEC 42001 cuando el puesto lo exige",
@@ -284,17 +284,17 @@
       "links": [
         {
           "t": "Video: del técnico al gestor de agentes, con guion",
-          "href": "https://inematds.github.io/gestor-de-agentes/videos/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
           "t": "Curso G1 · Personas: liderar el equipo híbrido",
-          "href": "https://inematds.github.io/gestao-ia-pessoas-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "Área Gestión de IA: la formación y la certificación Gestor de IA",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
       ]

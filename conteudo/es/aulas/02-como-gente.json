@@ -72,7 +72,7 @@
           "detalhe": "La evaluación de desempeño continúa, solo que con más medición: el agente puede medirse en casi todo (aciertos, tiempo, costo, retrabajo, cuántas veces necesitó a una persona). El error se vuelve una instrucción corregida y un caso de prueba."
         }
       ],
-      "legenda": "Fuente de la tesis: área Gestión de IA de INEMA. Cómo escribir cada pieza para un agente de verdad es el curso G3 (Agentes)."
+      "legenda": "Fuente de la tesis: área Gestión de IA de ARCKHÉ. Cómo escribir cada pieza para un agente de verdad es el curso G3 (Agentes)."
     },
     {
       "tipo": "passos",
@@ -163,7 +163,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "En Horizonte, para practicar. Después, con un puesto de tu equipo.",
-      "fonte": "Pieza del laboratorio: <a href=\"https://inematds.github.io/prof2030-lab/pecas/agente-whatsapp/\">agente de WhatsApp de Horizonte</a> (prompt, configuración y conversaciones; empresa ficticia de estudio).",
+      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp de Horizonte</a> (prompt, configuración y conversaciones; empresa ficticia de estudio).",
       "exercicios": [
         {
           "id": "e1",
@@ -271,17 +271,17 @@
       "links": [
         {
           "t": "Curso G3 · Agentes: la ficha de puesto, la delegación y el nivel de autorización de verdad",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "Curso Empresas de 2027: personas y agentes, lado a lado",
-          "href": "https://inematds.github.io/empresas-2027-v62/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "camadas"
         },
         {
           "t": "Área Gestión de IA: la tesis y los casos contable, jurídico y salud",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
       ]

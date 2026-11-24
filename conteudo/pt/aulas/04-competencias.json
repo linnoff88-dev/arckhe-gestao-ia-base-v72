@@ -89,7 +89,7 @@
         "texto": "Estratégia, arquitetura, delegação e orquestração decidem o que o agente vai fazer. Governança, economia, avaliação e evolução decidem se ele continua fazendo. Pessoas, que não aparece como competência, tem curso próprio: o G1.",
         "curto": "Quatro decidem o que faz; quatro, se continua."
       },
-      "legenda": "As 8 competências são da área Gestão de IA do INEMA. A escala de 0 a 3 é um instrumento deste curso, para conversa e escolha de trilha, não uma prova."
+      "legenda": "As 8 competências são da área Gestão de IA do ARCKHÉ. A escala de 0 a 3 é um instrumento deste curso, para conversa e escolha de trilha, não uma prova."
     },
     {
       "tipo": "passos",
@@ -180,7 +180,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "Primeiro avalie a Patrícia, para calibrar a régua. Depois, você.",
-      "fonte": "Peças do laboratório: <a href=\"https://inematds.github.io/prof2030-lab/pecas/agente-whatsapp/\">agente de WhatsApp</a> e <a href=\"https://inematds.github.io/prof2030-lab/pecas/painel/\">painel da Hora</a> (empresa fictícia de estudo).",
+      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp</a> e <a href=\"https://linnoff88-dev.github.io/ da Hora</a> (empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -277,17 +277,17 @@
       "links": [
         {
           "t": "Área Gestão de IA: as 8 competências e onde cada uma é ensinada",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },
         {
           "t": "Curso G3 · Agentes (delegação e orquestração), já publicado",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "Laboratório Horizonte: painel da Hora (empresa fictícia de estudo)",
-          "href": "https://inematds.github.io/prof2030-lab/pecas/painel/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "grafico"
         }
       ]

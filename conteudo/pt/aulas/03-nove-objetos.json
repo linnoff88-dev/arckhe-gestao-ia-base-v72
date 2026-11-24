@@ -133,7 +133,7 @@
           "detalhe": "Não é um dos nove objetos: é como o gestor sabe se cada um vai bem. Qualidade, tempo por tarefa, custo por resultado, falhas e retrabalho, quanto o agente fez sem parar e quanta intervenção humana precisou."
         }
       ],
-      "legenda": "Os nove objetos vêm da área Gestão de IA do INEMA (seção \"O gerente de 2027\"); o agrupamento em eixos é o da Formação Gestão de IA 2027."
+      "legenda": "Os nove objetos vêm da área Gestão de IA do ARCKHÉ (seção \"O gerente de 2027\"); o agrupamento em eixos é o da Formação Gestão de IA 2027."
     },
     {
       "tipo": "passos",
@@ -224,7 +224,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "O mapa da Horizonte para treinar; o da sua área para valer.",
-      "fonte": "Peças do laboratório: <a href=\"https://inematds.github.io/prof2030-lab/inventario.html\">inventário de TI</a>, <a href=\"https://inematds.github.io/prof2030-lab/pecas/resumo-atendimento/\">resumo de atendimento</a> e <a href=\"https://inematds.github.io/prof2030-lab/pecas/mcp-email/\">assistente de e-mail</a> (empresa fictícia de estudo).",
+      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/ de TI</a>, <a href=\"https://linnoff88-dev.github.io/ de atendimento</a> e <a href=\"https://linnoff88-dev.github.io/ de e-mail</a> (empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -321,17 +321,17 @@
       "links": [
         {
           "t": "Área Gestão de IA: o gerente de 2027 e os indicadores de um agente",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },
         {
           "t": "Laboratório Horizonte: resumo de atendimento (F10, empresa fictícia de estudo)",
-          "href": "https://inematds.github.io/prof2030-lab/pecas/resumo-atendimento/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "chat"
         },
         {
           "t": "Laboratório Horizonte: assistente de e-mail com enviar e apagar (F9)",
-          "href": "https://inematds.github.io/prof2030-lab/pecas/mcp-email/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "enviar"
         }
       ]

@@ -72,7 +72,7 @@
           "detalhe": "A avaliação de desempenho continua, só que com mais medida: o agente pode ser medido em quase tudo (acerto, tempo, custo, retrabalho, quantas vezes precisou de uma pessoa). Erro vira instrução corrigida e caso de teste."
         }
       ],
-      "legenda": "Fonte da tese: área Gestão de IA do INEMA. Como escrever cada peça para um agente de verdade é o curso G3 (Agentes)."
+      "legenda": "Fonte da tese: área Gestão de IA do ARCKHÉ. Como escrever cada peça para um agente de verdade é o curso G3 (Agentes)."
     },
     {
       "tipo": "passos",
@@ -163,7 +163,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "Na Horizonte, para treinar. Depois com um papel da sua equipe.",
-      "fonte": "Peça do laboratório: <a href=\"https://inematds.github.io/prof2030-lab/pecas/agente-whatsapp/\">agente de WhatsApp da Horizonte</a> (prompt, configuração e conversas; empresa fictícia de estudo).",
+      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp da Horizonte</a> (prompt, configuração e conversas; empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -271,17 +271,17 @@
       "links": [
         {
           "t": "Curso G3 · Agentes: a ficha de cargo, a delegação e a alçada de verdade",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "Curso Empresas de 2027: pessoas e agentes, lado a lado",
-          "href": "https://inematds.github.io/empresas-2027-v62/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "camadas"
         },
         {
           "t": "Área Gestão de IA: a tese e os casos contábil, jurídico e saúde",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
       ]

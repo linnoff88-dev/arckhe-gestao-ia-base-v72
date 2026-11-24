@@ -322,7 +322,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "The Horizonte sheet is for practicing the rubric; the one for your process is the one that counts.",
-      "fonte": "Lab piece: <a href=\"https://inematds.github.io/prof2030-lab/pecas/painel/\">Hora dashboard</a> (made-up numbers; fictional study company).",
+      "fonte": "Lab piece: <a href=\"https://linnoff88-dev.github.io/ dashboard</a> (made-up numbers; fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -425,7 +425,7 @@
       "tipo": "texto",
       "titulo": "Certificate",
       "paragrafos": [
-        "INEMA qualification certificate \"AI Manager\", coming soon at cert.inema.pro. It is not a regulated professional certification.",
+        "ARCKHÉ qualification certificate \"AI Manager\", coming soon at cert.ARCKHÉ.pro. It is not a regulated professional certification.",
         "This is course G0, the entry point of the AI Management Program 2027. The other courses cover people (G1), processes (G2), agents (G3), resources (G4), and governing, measuring and evolving (G5), where the program's final project lives."
       ]
     },
@@ -435,17 +435,17 @@
       "links": [
         {
           "t": "Course G3 · Agents: hire, delegate and supervise (published)",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "Course G2 · Processes: a process is not sacred",
-          "href": "https://inematds.github.io/gestao-ia-processos-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "fila"
         },
         {
           "t": "AI Management Area: start now",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
       ]

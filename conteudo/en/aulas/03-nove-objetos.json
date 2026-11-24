@@ -133,7 +133,7 @@
           "detalhe": "It is not one of the nine objects: it is how the manager knows whether each one is doing well. Quality, time per task, cost per result, failures and rework, how much the agent did without stopping and how much human intervention it needed."
         }
       ],
-      "legenda": "The nine objects come from the AI Management area of INEMA (section \"The 2027 Manager\"); the grouping into axes is the one from the AI Management Program 2027."
+      "legenda": "The nine objects come from the AI Management area of ARCKHÉ (section \"The 2027 Manager\"); the grouping into axes is the one from the AI Management Program 2027."
     },
     {
       "tipo": "passos",
@@ -224,7 +224,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Horizonte's map is for practice; your area's map is for real.",
-      "fonte": "Lab materials: <a href=\"https://inematds.github.io/prof2030-lab/inventario.html\">IT inventory</a>, <a href=\"https://inematds.github.io/prof2030-lab/pecas/resumo-atendimento/\">service summary</a> and <a href=\"https://inematds.github.io/prof2030-lab/pecas/mcp-email/\">email assistant</a> (fictional study company).",
+      "fonte": "Lab materials: <a href=\"https://linnoff88-dev.github.io/ inventory</a>, <a href=\"https://linnoff88-dev.github.io/ summary</a> and <a href=\"https://linnoff88-dev.github.io/ assistant</a> (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -321,17 +321,17 @@
       "links": [
         {
           "t": "AI Management Area: the 2027 manager and the indicators of an agent",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },
         {
           "t": "Horizonte Lab: customer service summary (F10, fictional study company)",
-          "href": "https://inematds.github.io/prof2030-lab/pecas/resumo-atendimento/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "chat"
         },
         {
           "t": "Horizonte Lab: email assistant with send and delete (F9)",
-          "href": "https://inematds.github.io/prof2030-lab/pecas/mcp-email/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "enviar"
         }
       ]

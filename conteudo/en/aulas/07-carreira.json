@@ -137,7 +137,7 @@
         "abas": [
           {
             "rot": "Overview (Oct/2026)",
-            "html": "<table><thead><tr><th>Credential</th><th>What it covers</th><th>Prerequisite</th><th>Managing an agent?</th></tr></thead><tbody><tr><td><b>AIGP</b> · IAPP, since 04/2024</td><td>governance and responsible AI; strong on privacy and legal</td><td>none</td><td>governs; doesn't teach you to run the agent day to day</td></tr><tr><td><b>AAISM</b> · ISACA, 08/2025</td><td>AI governance and program, risk and controls, from the security side</td><td>requires CISM or CISSP</td><td>for those already in security</td></tr><tr><td><b>AAIR</b> · ISACA</td><td>not confirmed: only a secondary source exists</td><td>check at isaca.org</td><td>not confirmed</td></tr><tr><td><b>ISO/IEC 42001</b> · lead auditor or lead implementer</td><td>audit or implement the AI management system; the standard certifies the company, the course trains the person</td><td>varies by certifying body</td><td>shows up in vendor questionnaires; it's not agent routine</td></tr><tr><td><b>Vendor credentials</b> · NVIDIA, GitHub, Google, Oracle, IBM</td><td>build and deploy agents on each vendor's tool</td><td>varies</td><td>they're about building, not managing</td></tr><tr><td><b>Courses from schools and universities</b> · offered in Brazil, in Portuguese</td><td>management and leadership with AI, some with agents</td><td>paid; from 4 hours to 10 months</td><td>they're courses, not an independent certification</td></tr><tr><td><b>INEMA \"AI Manager\"</b> · coming soon at cert.inema.pro</td><td>the 6 courses of this program</td><td>qualification exam</td><td>yes, it's the focus; but it's a qualification, not regulated</td></tr></tbody></table><p>The INEMA certificate is a qualification, not a regulated professional certification, and it doesn't replace AIGP or ISO/IEC 42001 when the role or the client requires one of them.</p>"
+            "html": "<table><thead><tr><th>Credential</th><th>What it covers</th><th>Prerequisite</th><th>Managing an agent?</th></tr></thead><tbody><tr><td><b>AIGP</b> · IAPP, since 04/2024</td><td>governance and responsible AI; strong on privacy and legal</td><td>none</td><td>governs; doesn't teach you to run the agent day to day</td></tr><tr><td><b>AAISM</b> · ISACA, 08/2025</td><td>AI governance and program, risk and controls, from the security side</td><td>requires CISM or CISSP</td><td>for those already in security</td></tr><tr><td><b>AAIR</b> · ISACA</td><td>not confirmed: only a secondary source exists</td><td>check at isaca.org</td><td>not confirmed</td></tr><tr><td><b>ISO/IEC 42001</b> · lead auditor or lead implementer</td><td>audit or implement the AI management system; the standard certifies the company, the course trains the person</td><td>varies by certifying body</td><td>shows up in vendor questionnaires; it's not agent routine</td></tr><tr><td><b>Vendor credentials</b> · NVIDIA, GitHub, Google, Oracle, IBM</td><td>build and deploy agents on each vendor's tool</td><td>varies</td><td>they're about building, not managing</td></tr><tr><td><b>Courses from schools and universities</b> · offered in Brazil, in Portuguese</td><td>management and leadership with AI, some with agents</td><td>paid; from 4 hours to 10 months</td><td>they're courses, not an independent certification</td></tr><tr><td><b>ARCKHÉ \"AI Manager\"</b> · coming soon at cert.ARCKHÉ.pro</td><td>the 6 courses of this program</td><td>qualification exam</td><td>yes, it's the focus; but it's a qualification, not regulated</td></tr></tbody></table><p>The ARCKHÉ certificate is a qualification, not a regulated professional certification, and it doesn't replace AIGP or ISO/IEC 42001 when the role or the client requires one of them.</p>"
           },
           {
             "rot": "How to check",
@@ -236,7 +236,7 @@
           "p": "A large client sends Horizonte a questionnaire asking about its AI management system. Which reference shows up in this kind of questionnaire?",
           "opcoes": [
             "ISO/IEC 42001",
-            "The INEMA \"AI Manager\" certificate",
+            "The ARCKHÉ \"AI Manager\" certificate",
             "The NVIDIA credential"
           ],
           "certa": 0,
@@ -244,7 +244,7 @@
           "explica": "ISO/IEC 42001 is the standard for AI management systems, and it shows up in vendor questionnaires. The standard certifies the company; the lead auditor and lead implementer courses train the person."
         },
         {
-          "p": "What is the INEMA \"AI Manager\" certificate, and what is it not?",
+          "p": "What is the ARCKHÉ \"AI Manager\" certificate, and what is it not?",
           "opcoes": [
             "It's a regulated profession and replaces AIGP and ISO/IEC 42001, because it covers the same topics across six courses with a graded final project at the end",
             "It is a qualification certificate, covering the 6 courses of the program; it is not regulated and does not replace AIGP or ISO/IEC 42001 when the role requires them",
@@ -284,17 +284,17 @@
       "links": [
         {
           "t": "Video: from technical to agent manager, with script",
-          "href": "https://inematds.github.io/gestor-de-agentes/videos/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
           "t": "Course G1 · People: leading the hybrid team",
-          "href": "https://inematds.github.io/gestao-ia-pessoas-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "AI Management Area: the program and the AI Manager certificate",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
       ]

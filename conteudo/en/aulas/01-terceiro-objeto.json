@@ -107,7 +107,7 @@
         "texto": "People, processes, digital, building and management. The last era uses all the earlier ones: the role comes from people management, the design comes from process management, the measure comes from digital. What it adds is a new worker, who needs a boss.",
         "curto": "Five eras; the last one coordinates them all."
       },
-      "legenda": "The dates of the eras are approximate and come from the INEMA AI Management Area; they are meant to give you a sense of place, not to set a calendar."
+      "legenda": "The dates of the eras are approximate and come from the ARCKHÉ AI Management Area; they are meant to give you a sense of place, not to set a calendar."
     },
     {
       "tipo": "passos",
@@ -142,7 +142,7 @@
           "titulo": "The process stops being frozen",
           "sub": "it learns",
           "texto": [
-            "With agents measuring their own execution, the process becomes a living system: it runs, observes, proposes an improvement, tests, validates and promotes. INEMA calls this cycle LOOP-R, and it is the subject of the G5 course.",
+            "With agents measuring their own execution, the process becomes a living system: it runs, observes, proposes an improvement, tests, validates and promotes. ARCKHÉ calls this cycle LOOP-R, and it is the subject of the G5 course.",
             "For this to work, someone needs to have measured how things were before. Without a starting point, there's no way to say it improved."
           ],
           "exemplo": {
@@ -198,7 +198,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "First at Horizonte, to practice. Then in your area, for real.",
-      "fonte": "Lab pieces: <a href=\"https://inematds.github.io/prof2030-lab/inventario.html\">IT inventory and internal survey</a> and <a href=\"https://inematds.github.io/prof2030-lab/pecas/painel/\">Hora dashboard</a> (fictional study company).",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/ inventory and internal survey</a> and <a href=\"https://linnoff88-dev.github.io/ dashboard</a> (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -312,17 +312,17 @@
       "links": [
         {
           "t": "AI Management Area: what is changing (the five eras)",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },
         {
           "t": "Video: the area in 9 minutes, with script",
-          "href": "https://inematds.github.io/gestao-ia-caminhos/videos/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
           "t": "Horizonte Lab: IT inventory and internal survey (fictional study company)",
-          "href": "https://inematds.github.io/prof2030-lab/inventario.html",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         }
       ]

@@ -322,7 +322,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "A ficha da Horizonte para treinar a rubrica; a do seu processo para valer.",
-      "fonte": "Peça do laboratório: <a href=\"https://inematds.github.io/prof2030-lab/pecas/painel/\">painel da Hora</a> (números fictícios; empresa fictícia de estudo).",
+      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/ da Hora</a> (números fictícios; empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -425,7 +425,7 @@
       "tipo": "texto",
       "titulo": "Certificação",
       "paragrafos": [
-        "Certificação INEMA de qualificação \"Gestor de IA\", em breve no cert.inema.pro. Não é certificação profissional regulada.",
+        "Certificação ARCKHÉ de qualificação \"Gestor de IA\", em breve no cert.ARCKHÉ.pro. Não é certificação profissional regulada.",
         "Este é o curso G0, a porta de entrada da Formação Gestão de IA 2027. Os outros cursos tratam das pessoas (G1), dos processos (G2), dos agentes (G3), dos recursos (G4) e de governar, medir e evoluir (G5), onde fica o projeto final da formação."
       ]
     },
@@ -435,17 +435,17 @@
       "links": [
         {
           "t": "Curso G3 · Agentes: contratar, delegar e supervisionar (publicado)",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
         {
           "t": "Curso G2 · Processos: processo não é sagrado",
-          "href": "https://inematds.github.io/gestao-ia-processos-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "fila"
         },
         {
           "t": "Área Gestão de IA: comece agora",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
       ]

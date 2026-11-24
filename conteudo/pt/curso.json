@@ -1,63 +1,63 @@
 {
   "id": "gestao-ia-base-v72",
   "lang": "pt-BR",
-  "url": "https://inematds.github.io/gestao-ia-base-v72/",
+  "url": "https://linnoff88-dev.github.io/
   "nome": "A empresa agêntica e o gestor de 2027",
   "sub": "Formação Gestão de IA 2027 · G0",
   "volta": {
     "t": "Área Gestão de IA",
-    "href": "https://eventos.inema.pro/gestao-ia/"
+    "href": "https://eventos.ARCKHÉ.pro/gestao-ia/"
   },
   "lado_card": {
     "rot": "Formação Gestão de IA 2027 · G0",
     "t": "Já publicado: o curso dos agentes",
     "texto": "O G3 ensina a contratar, delegar e supervisionar um agente, com a mesma empresa de estudo deste curso.",
     "link": "Ir para o G3",
-    "href": "https://inematds.github.io/gestao-ia-agentes-v72/"
+    "href": "https://linnoff88-dev.github.io/
   },
-  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · <a href=\"https://eventos.inema.pro/gestao-ia/\">eventos.inema.pro/gestao-ia</a> · <a href=\"https://inematds.github.io/prof2030-lab/\">laboratório Horizonte (empresa fictícia de estudo)</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://eventos.ARCKHÉ.pro/gestao-ia/\">eventos.ARCKHÉ.pro/gestao-ia</a> · <a href=\"https://linnoff88-dev.github.io/ Horizonte (empresa fictícia de estudo)</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
     "gestao-ia-caminhos": {
       "titulo": "Gestão de IA: a área em 9 minutos",
       "duracao": "8 min 46 s",
-      "mp4": "https://github.com/inematds/gestao-ia-caminhos/releases/download/video-v2.0.0/gestao-ia-caminhos-completo-16x9.mp4",
+      "mp4": "https://github.com/linnoff88-dev/gestao-ia-caminhos/releases/download/video-v2.0.0/gestao-ia-caminhos-completo-16x9.mp4",
       "vtt": "assets/vtt/gestao-ia-caminhos.vtt",
       "poster": "assets/img/gestao-ia-caminhos.jpg",
-      "pagina": "https://inematds.github.io/gestao-ia-caminhos/videos/",
+      "pagina": "https://linnoff88-dev.github.io/
       "idiomas": {
         "en": {
-          "mp4": "https://github.com/inematds/gestao-ia-caminhos/releases/download/video-v2.0.0/gestao-ia-caminhos-completo-16x9-en.mp4",
+          "mp4": "https://github.com/linnoff88-dev/gestao-ia-caminhos/releases/download/video-v2.0.0/gestao-ia-caminhos-completo-16x9-en.mp4",
           "vtt": "assets/vtt/gestao-ia-caminhos-en.vtt",
           "duracao": "6 min 43 s",
-          "pagina": "https://inematds.github.io/gestao-ia-caminhos/videos/en/"
+          "pagina": "https://linnoff88-dev.github.io/
         },
         "es": {
-          "mp4": "https://github.com/inematds/gestao-ia-caminhos/releases/download/video-v2.0.0/gestao-ia-caminhos-completo-16x9-es.mp4",
+          "mp4": "https://github.com/linnoff88-dev/gestao-ia-caminhos/releases/download/video-v2.0.0/gestao-ia-caminhos-completo-16x9-es.mp4",
           "vtt": "assets/vtt/gestao-ia-caminhos-es.vtt",
           "duracao": "7 min 40 s",
-          "pagina": "https://inematds.github.io/gestao-ia-caminhos/videos/es/"
+          "pagina": "https://linnoff88-dev.github.io/
         }
       }
     },
     "gestor-de-agentes": {
       "titulo": "Do técnico ao gestor de agentes",
       "duracao": "13 min 16 s",
-      "mp4": "https://github.com/inematds/gestor-de-agentes/releases/download/video-v2.0.0/gestor-de-agentes-completo-16x9.mp4",
+      "mp4": "https://github.com/linnoff88-dev/gestor-de-agentes/releases/download/video-v2.0.0/gestor-de-agentes-completo-16x9.mp4",
       "vtt": "assets/vtt/gestor-de-agentes.vtt",
       "poster": "assets/img/gestor-de-agentes.jpg",
-      "pagina": "https://inematds.github.io/gestor-de-agentes/videos/",
+      "pagina": "https://linnoff88-dev.github.io/
       "idiomas": {
         "en": {
-          "mp4": "https://github.com/inematds/gestor-de-agentes/releases/download/video-v2.0.0/gestor-de-agentes-completo-16x9-en.mp4",
+          "mp4": "https://github.com/linnoff88-dev/gestor-de-agentes/releases/download/video-v2.0.0/gestor-de-agentes-completo-16x9-en.mp4",
           "vtt": "assets/vtt/gestor-de-agentes-en.vtt",
           "duracao": "9 min 33 s",
-          "pagina": "https://inematds.github.io/gestor-de-agentes/videos/en/"
+          "pagina": "https://linnoff88-dev.github.io/
         },
         "es": {
-          "mp4": "https://github.com/inematds/gestor-de-agentes/releases/download/video-v2.0.0/gestor-de-agentes-completo-16x9-es.mp4",
+          "mp4": "https://github.com/linnoff88-dev/gestor-de-agentes/releases/download/video-v2.0.0/gestor-de-agentes-completo-16x9-es.mp4",
           "vtt": "assets/vtt/gestor-de-agentes-es.vtt",
           "duracao": "10 min 52 s",
-          "pagina": "https://inematds.github.io/gestor-de-agentes/videos/es/"
+          "pagina": "https://linnoff88-dev.github.io/
         }
       }
     }
@@ -69,7 +69,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver a área Gestão de IA",
-      "href": "https://eventos.inema.pro/gestao-ia/"
+      "href": "https://eventos.ARCKHÉ.pro/gestao-ia/"
     },
     "capa_alt": "Uma gerente aponta para um painel de blocos coloridos numa reunião rápida com a equipe; pelo vidro, o estoque da distribuidora e uma empilhadeira.",
     "numeros": [
@@ -99,7 +99,7 @@
           "rot": "G0 · porta de entrada · você está aqui",
           "t": "A empresa agêntica e o gestor de 2027",
           "l": "O que mudou na gestão, o que dizem as consultorias, o Brasil, a carreira e o seu primeiro processo.",
-          "href": "https://inematds.github.io/gestao-ia-base-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/g0.jpg"
         },
@@ -107,7 +107,7 @@
           "rot": "G2 · processos · publicado",
           "t": "Processos: processo não é sagrado",
           "l": "Desmontar o processo antes de automatizar: eliminar, simplificar, redesenhar e decidir quem faz cada etapa.",
-          "href": "https://inematds.github.io/gestao-ia-processos-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/g2.jpg"
         },
@@ -115,7 +115,7 @@
           "rot": "G3 · agentes · publicado",
           "t": "Agentes: contratar, delegar e supervisionar",
           "l": "Cargo, delegação, constituição, alçada, confiança progressiva, equipe de agentes e fila de exceções.",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/g3.jpg"
         },
@@ -123,7 +123,7 @@
           "rot": "G4 · recursos · publicado",
           "t": "Recursos: modelos, dados e orçamento",
           "l": "Escolher modelo por caso, cuidar do contexto e do conhecimento da empresa e medir o custo por resultado.",
-          "href": "https://inematds.github.io/gestao-ia-recursos-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/g4.jpg"
         },
@@ -131,7 +131,7 @@
           "rot": "G1 · pessoas · publicado",
           "t": "Pessoas: liderar a equipe híbrida",
           "l": "O que fica com as pessoas, a conversa sobre mudança, o júnior que supervisiona agentes e a formação da equipe.",
-          "href": "https://inematds.github.io/gestao-ia-pessoas-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/g1.jpg"
         },
@@ -139,7 +139,7 @@
           "rot": "G5 · fechamento + projeto final · publicado",
           "t": "Governar, medir e evoluir",
           "l": "Responsáveis, permissões e registro; avaliação com indicadores; um ciclo LOOP-R e o projeto final da formação.",
-          "href": "https://inematds.github.io/gestao-ia-governanca-v72/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/g5.jpg"
         }
@@ -168,7 +168,7 @@
       {
         "t": "O caso que atravessa a formação",
         "itens": [
-          "A <b>Horizonte Distribuidora</b>, <a href=\"https://inematds.github.io/prof2030-lab/\">empresa fictícia de estudo</a> de 40 pessoas que distribui produtos de limpeza no interior de São Paulo.",
+          "A <b>Horizonte Distribuidora</b>, <a href=\"https://linnoff88-dev.github.io/ fictícia de estudo</a> de 40 pessoas que distribui produtos de limpeza no interior de São Paulo.",
           "Você faz o papel da <b>Patrícia Lima, gerente comercial</b>, que recebeu a <b>Hora</b>, um agente que vende pelo WhatsApp. O processo é o pedido que chega pelo WhatsApp e vai até o faturamento.",
           "Toda aula tem uma prática na Horizonte, para treinar, e outra na sua empresa ou na sua carreira, para valer."
         ]
