@@ -5,8 +5,8 @@
   "titulo": "Seu primeiro diagnóstico + O que mudou",
   "titulo_curto": "Projeto: o primeiro processo",
   "minutos": 20,
-  "lead": "O melhor primeiro passo da formação é um processo da sua empresa, não uma ferramenta. O projeto deste curso é a ficha do primeiro processo que você vai gerir com agentes: dono, volume, a medida de hoje e o curso que responde à sua maior dúvida. No fim, o que mudou no mercado neste trimestre, com data e fonte.",
-  "objetivo": "escolher o primeiro processo a gerir com agentes, com dono, volume e medida de hoje, e o curso seguinte da formação.",
+  "lead": "O melhor primeiro passo da formaçêo é um processo da sua empresa, nêo uma ferramenta. O projeto deste curso é a ficha do primeiro processo que você vai gerir com agentes: dono, volume, a medida de hoje e o curso que responde à sua maior dúvida. No fim, o que mudou no mercado neste trimestre, com data e fonte.",
+  "objetivo": "escolher o primeiro processo a gerir com agentes, com dono, volume e medida de hoje, e o curso seguinte da formaçêo.",
   "competencias": [
     "escolher-primeiro-processo",
     "medir-linha-de-base",
@@ -14,13 +14,13 @@
   ],
   "aprende": [
     {
-      "t": "Escolher o primeiro processo por três filtros, não pela ferramenta da moda"
+      "t": "Escolher o primeiro processo por três filtros, nêo pela ferramenta da moda"
     },
     {
       "t": "Medir como o processo está hoje, antes de qualquer agente mexer nele"
     },
     {
-      "t": "Ligar a sua maior dúvida ao curso da formação que a responde"
+      "t": "Ligar a sua maior dúvida ao curso da formaçêo que a responde"
     },
     {
       "t": "O que mudou até outubro de 2026, com data e fonte"
@@ -37,13 +37,13 @@
           "icone": "lista",
           "titulo": "Candidatos",
           "sub": "três processos",
-          "detalhe": "Liste três processos que hoje rodam com pessoas e que já têm, ou vão ter, IA por perto. Use o diagnóstico da aula 6: as ferramentas sem dono costumam apontar onde o processo está."
+          "detalhe": "Liste três processos que hoje rodam com pessoas e que já têm, ou vêo ter, IA por perto. Use o diagnóstico da aula 6: as ferramentas sem dono costumam apontar onde o processo está."
         },
         {
           "icone": "portao",
           "titulo": "Três filtros",
           "sub": "volume, regra, dano",
-          "detalhe": "Fica o que tem volume (acontece toda semana), regra que dá para escrever (alguém consegue explicar o certo e o errado) e dano conhecido (você sabe o que pode dar errado e quanto custa). Os filtros são deste curso, para escolher por onde começar."
+          "detalhe": "Fica o que tem volume (acontece toda semana), regra que dá para escrever (alguém consegue explicar o certo e o errado) e dano conhecido (você sabe o que pode dar errado e quanto custa). Os filtros sêo deste curso, para escolher por onde começar."
         },
         {
           "icone": "usuario",
@@ -65,7 +65,7 @@
           "detalhe": "A maior dúvida sobre o processo escolhe o curso: deveria existir assim? G2. Como entrego ao agente? G3. Qual modelo e quanto custa? G4. E as pessoas? G1. Como governo e meço? G5."
         }
       ],
-      "legenda": "A recomendação de começar por um processo da própria empresa vem da área Gestão de IA (\"Comece agora\"). Os três filtros são um instrumento deste curso."
+      "legenda": "A recomendaçêo de começar por um processo da própria empresa vem da área Gestêo de IA (\"Comece agora\"). Os três filtros sêo um instrumento deste curso."
     },
     {
       "tipo": "passos",
@@ -73,10 +73,10 @@
       "sub": "Quatro passos. A Horizonte (empresa fictícia de estudo) faz o treino; o seu processo é o que vale.",
       "passos": [
         {
-          "titulo": "Processo, não ferramenta",
+          "titulo": "Processo, nêo ferramenta",
           "sub": "o ponto de partida",
           "texto": [
-            "Quem começa pela ferramenta acaba procurando um processo que caiba nela. Quem começa pelo processo pergunta, antes de tudo, se ele ainda deveria existir desse jeito, e só depois escolhe pessoa, agente ou automação.",
+            "Quem começa pela ferramenta acaba procurando um processo que caiba nela. Quem começa pelo processo pergunta, antes de tudo, se ele ainda deveria existir desse jeito, e só depois escolhe pessoa, agente ou automaçêo.",
             "Escolha um só. O primeiro processo é para aprender a gerir; o segundo já sai mais rápido."
           ],
           "exemplo": {
@@ -89,31 +89,31 @@
           "sub": "volume, regra, dano",
           "texto": [
             "Volume: acontece toda semana, em quantidade que justifica olhar. Regra: alguém consegue escrever o que é certo e errado. Dano: você sabe o que pode dar errado e o tamanho do estrago.",
-            "Processo que falha no terceiro filtro não está proibido; só não é o primeiro. Comece onde o erro é conhecido e dá para conter."
+            "Processo que falha no terceiro filtro nêo está proibido; só nêo é o primeiro. Comece onde o erro é conhecido e dá para conter."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "O pedido passa nos três: de 141 a 171 pedidos por semana no painel, política de desconto escrita e dano conhecido (desconto, pedido grande). A cobrança ainda não tem regra escrita."
+            "texto": "O pedido passa nos três: de 141 a 171 pedidos por semana no painel, política de desconto escrita e dano conhecido (desconto, pedido grande). A cobrança ainda nêo tem regra escrita."
           }
         },
         {
           "titulo": "A medida de hoje",
           "sub": "duas semanas bastam",
           "texto": [
-            "Escolha duas ou três medidas que o processo já permite contar: quantos casos, quantos precisaram de correção, quanto tempo do começo ao fim. Meça por duas semanas, do jeito que está, sem mudar nada.",
-            "Sem esse ponto de partida, qualquer número depois vira impressão. É a falha F11 do laboratório: o painel começou no dia em que a Hora foi ligada."
+            "Escolha duas ou três medidas que o processo já permite contar: quantos casos, quantos precisaram de correçêo, quanto tempo do começo ao fim. Meça por duas semanas, do jeito que está, sem mudar nada.",
+            "Sem esse ponto de partida, qualquer número depois vira impressêo. É a falha F11 do laboratório: o painel começou no dia em que a Hora foi ligada."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "Medir por duas semanas: pedidos aceitos sem correção na separação, horas do pedido ao faturamento e exceções por dia. Responsável: Patrícia."
+            "texto": "Medir por duas semanas: pedidos aceitos sem correçêo na separaçêo, horas do pedido ao faturamento e exceções por dia. Responsável: Patrícia."
           }
         },
         {
           "titulo": "O curso seguinte",
           "sub": "pela dúvida maior",
           "texto": [
-            "Escreva a sua maior dúvida sobre o processo numa frase. Ela escolhe o curso: G2 se é \"deveria existir assim?\", G3 se é \"como entrego ao agente e até onde ele vai?\", G4 se é modelo e custo, G1 se são as pessoas, G5 se é governar e medir.",
-            "A ordem sugerida da formação (G0, G2, G3, G4, G1, G5) vale quando não há urgência. Risco presente vence a ordem."
+            "Escreva a sua maior dúvida sobre o processo numa frase. Ela escolhe o curso: G2 se é \"deveria existir assim?\", G3 se é \"como entrego ao agente e até onde ele vai?\", G4 se é modelo e custo, G1 se sêo as pessoas, G5 se é governar e medir.",
+            "A ordem sugerida da formaçêo (G0, G2, G3, G4, G1, G5) vale quando nêo há urgência. Risco presente vence a ordem."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
@@ -130,7 +130,7 @@
         {
           "rot": "Ficha · meu primeiro processo",
           "icone": "arquivo",
-          "conteudo": "MEU PRIMEIRO PROCESSO · <empresa / área> · <data>\n\nCANDIDATOS: 1 <...> · 2 <...> · 3 <...>\nFILTROS (volume / regra / dano conhecido):\n  1: <s/n> <s/n> <s/n>   2: <s/n> <s/n> <s/n>   3: <s/n> <s/n> <s/n>\n\nESCOLHIDO: <de onde até onde, ex.: pedido no WhatsApp até o faturamento>\nDONO DO NEGÓCIO: <nome e cargo> · QUEM MANTÉM OS SISTEMAS: <nome>\nVOLUME: <casos por semana ou mês> · fonte: <de onde tirei o número>\nIA JÁ PRESENTE: <agentes e ferramentas, do diagnóstico da aula 6>\n\nMEDIDA DE HOJE (antes de mudar nada)\n  1. <medida> · como conto: <...>\n  2. <medida> · como conto: <...>\n  3. <medida> · como conto: <...>\n  Período: <data> a <data> · responsável: <nome>\n\nMAIOR DÚVIDA (1 frase): <...>\nCURSO SEGUINTE: <G1..G5> · DEPOIS: <...>\nREVISÃO DESTA FICHA: <data>"
+          "conteudo": "MEU PRIMEIRO PROCESSO · <empresa / área> · <data>\n\nCANDIDATOS: 1 <...> · 2 <...> · 3 <...>\nFILTROS (volume / regra / dano conhecido):\n  1: <s/n> <s/n> <s/n>   2: <s/n> <s/n> <s/n>   3: <s/n> <s/n> <s/n>\n\nESCOLHIDO: <de onde até onde, ex.: pedido no WhatsApp até o faturamento>\nDONO DO NEGÓCIO: <nome e cargo> · QUEM MANTÉM OS SISTEMAS: <nome>\nVOLUME: <casos por semana ou mês> · fonte: <de onde tirei o número>\nIA JÁ PRESENTE: <agentes e ferramentas, do diagnóstico da aula 6>\n\nMEDIDA DE HOJE (antes de mudar nada)\n  1. <medida> · como conto: <...>\n  2. <medida> · como conto: <...>\n  3. <medida> · como conto: <...>\n  Período: <data> a <data> · responsável: <nome>\n\nMAIOR DÚVIDA (1 frase): <...>\nCURSO SEGUINTE: <G1..G5> · DEPOIS: <...>\nREVISêO DESTA FICHA: <data>"
         },
         {
           "rot": "Rubrica da ficha (100 pontos)",
@@ -140,7 +140,7 @@
         {
           "rot": "Prompt · lacunas da ficha",
           "icone": "chat",
-          "conteudo": "Você é um gestor experiente revisando a ficha do primeiro processo que uma\nempresa vai gerir com agentes de IA, usando a rubrica abaixo. Não escolha\no processo e não dê a nota final: aponte lacunas.\n\n1. Para cada bloco da rubrica, diga o que falta para o ponto cheio,\n   citando o trecho da ficha.\n2. Marque cada obrigatório como presente ou ausente.\n3. Alguma medida de hoje depende de algo que ainda não é registrado?\n   Como contar sem sistema novo?\n4. A dúvida escrita combina com o curso escolhido?\n\nRubrica:\n\"\"\"<cole a rubrica>\"\"\"\nFicha:\n\"\"\"<cole a ficha>\"\"\""
+          "conteudo": "Você é um gestor experiente revisando a ficha do primeiro processo que uma\nempresa vai gerir com agentes de IA, usando a rubrica abaixo. Nêo escolha\no processo e nêo dê a nota final: aponte lacunas.\n\n1. Para cada bloco da rubrica, diga o que falta para o ponto cheio,\n   citando o trecho da ficha.\n2. Marque cada obrigatório como presente ou ausente.\n3. Alguma medida de hoje depende de algo que ainda nêo é registrado?\n   Como contar sem sistema novo?\n4. A dúvida escrita combina com o curso escolhido?\n\nRubrica:\n\"\"\"<cole a rubrica>\"\"\"\nFicha:\n\"\"\"<cole a ficha>\"\"\""
         }
       ],
       "saida": {
@@ -148,11 +148,11 @@
         "abas": [
           {
             "rot": "Ficha da Horizonte (exemplo)",
-            "html": "<p><b>Comercial · Horizonte Distribuidora</b> · empresa fictícia de estudo · números do painel do laboratório</p><ul><li><b>Escolhido:</b> pedido que chega pelo WhatsApp até o faturamento.</li><li><b>Dono:</b> Patrícia Lima · sistemas: Rafael.</li><li><b>Volume:</b> de 141 a 171 pedidos fechados por semana e de 702 a 901 atendimentos da Hora por semana (set–out/2026, painel).</li><li><b>IA presente:</b> Hora; assistente de e-mail do comercial.</li><li><b>Medida de hoje (duas semanas):</b> % de pedidos aceitos sem correção na separação; horas do pedido ao faturamento; exceções por dia.</li><li><b>Dúvida maior:</b> até onde a Hora pode ir sozinha? <b>Curso seguinte:</b> G3; depois G2.</li><li><b>Rubrica:</b> 85/100, 4 de 4 obrigatórios.</li></ul>"
+            "html": "<p><b>Comercial · Horizonte Distribuidora</b> · empresa fictícia de estudo · números do painel do laboratório</p><ul><li><b>Escolhido:</b> pedido que chega pelo WhatsApp até o faturamento.</li><li><b>Dono:</b> Patrícia Lima · sistemas: Rafael.</li><li><b>Volume:</b> de 141 a 171 pedidos fechados por semana e de 702 a 901 atendimentos da Hora por semana (set–out/2026, painel).</li><li><b>IA presente:</b> Hora; assistente de e-mail do comercial.</li><li><b>Medida de hoje (duas semanas):</b> % de pedidos aceitos sem correçêo na separaçêo; horas do pedido ao faturamento; exceções por dia.</li><li><b>Dúvida maior:</b> até onde a Hora pode ir sozinha? <b>Curso seguinte:</b> G3; depois G2.</li><li><b>Rubrica:</b> 85/100, 4 de 4 obrigatórios.</li></ul>"
           },
           {
             "rot": "Como conferir",
-            "html": "<ol><li>O processo tem começo e fim que qualquer pessoa da área reconhece.</li><li>Cada número tem fonte (painel, sistema, contagem à mão).</li><li>A medida de hoje tem período e responsável, e é tomada antes de mudar nada.</li><li>Erro comum: escolher o processo mais vistoso. O primeiro é o que tem volume, regra e dano conhecido.</li></ol>"
+            "html": "<ol><li>O processo tem começo e fim que qualquer pessoa da área reconhece.</li><li>Cada número tem fonte (painel, sistema, contagem à mêo).</li><li>A medida de hoje tem período e responsável, e é tomada antes de mudar nada.</li><li>Erro comum: escolher o processo mais vistoso. O primeiro é o que tem volume, regra e dano conhecido.</li></ol>"
           }
         ]
       }
@@ -160,14 +160,14 @@
     {
       "tipo": "passos",
       "titulo": "O que mudou · outubro de 2026",
-      "sub": "Painel do trimestre, trocado a cada revisão do curso. Cada item tem data, fonte e tipo de afirmação, e uma consequência para a escolha do seu primeiro processo.",
+      "sub": "Painel do trimestre, trocado a cada revisêo do curso. Cada item tem data, fonte e tipo de afirmaçêo, e uma consequência para a escolha do seu primeiro processo.",
       "passos": [
         {
           "titulo": "Ferramenta muda em meses",
           "sub": "anúncios dos fornecedores",
           "texto": [
             "OpenAI: os Workspace Agents, que substituem os Custom GPTs, passaram a ser cobrados por token (06/07/2026), e o Agent Builder do AgentKit será desativado em 30/11/2026. Microsoft: Agent 365, anunciado no Build (06/2026).",
-            "Fontes: notas de lançamento e anúncios de cada fornecedor. São exemplos trocáveis: no próximo trimestre a lista será outra."
+            "Fontes: notas de lançamento e anúncios de cada fornecedor. Sêo exemplos trocáveis: no próximo trimestre a lista será outra."
           ],
           "exemplo": {
             "rot": "Para o primeiro processo",
@@ -179,7 +179,7 @@
           "sub": "pesquisa e análise de mercado",
           "texto": [
             "Gartner (2026, Hype Cycle de IA agêntica): só 17% das empresas têm agentes em uso, no mundo. GFT, Tech Trends 2026 LATAM com dados da BCG: 18% das empresas brasileiras integram agentes, contra 13% no mundo.",
-            "Definições diferentes, mesma leitura: quem está começando agora não está atrasado em relação à maioria."
+            "Definições diferentes, mesma leitura: quem está começando agora nêo está atrasado em relaçêo à maioria."
           ],
           "exemplo": {
             "rot": "Para o primeiro processo",
@@ -187,27 +187,27 @@
           }
         },
         {
-          "titulo": "Governança atrás da adoção",
-          "sub": "pesquisa e previsão",
+          "titulo": "Governança atrás da adoçêo",
+          "sub": "pesquisa e previsêo",
           "texto": [
             "Okta, AI Agents at Work 2026 (pesquisa do fornecedor): quase dois terços das organizações aplicam controles mais fracos aos agentes do que às pessoas. Deloitte (17/09/2026): 27% das empresas brasileiras com governança madura.",
-            "Gartner (17/02/2026, previsão): o gasto com governança de IA passa de US$ 492 milhões em 2026 para mais de US$ 1 bilhão em 2030."
+            "Gartner (17/02/2026, previsêo): o gasto com governança de IA passa de US$ 492 milhões em 2026 para mais de US$ 1 bilhêo em 2030."
           ],
           "exemplo": {
             "rot": "Para o primeiro processo",
-            "texto": "Dono, permissões e registro entram já no primeiro processo, não depois do primeiro susto."
+            "texto": "Dono, permissões e registro entram já no primeiro processo, nêo depois do primeiro susto."
           }
         },
         {
-          "titulo": "A gestão no centro",
-          "sub": "fornecedor e opinião",
+          "titulo": "A gestêo no centro",
+          "sub": "fornecedor e opiniêo",
           "texto": [
-            "Microsoft, Work Trend Index 2026 (05/2026, pesquisa do fornecedor): quando o gestor usa IA na frente da equipe, o valor percebido sobe 17 pontos. IT Forum (2026, coluna de opinião): o ano em que as empresas deixam de construir agentes e passam a operá-los.",
-            "Próxima revisão deste painel: janeiro de 2027. O que é método (aulas 1 a 7) não muda; o que é produto e número, sim."
+            "Microsoft, Work Trend Index 2026 (05/2026, pesquisa do fornecedor): quando o gestor usa IA na frente da equipe, o valor percebido sobe 17 pontos. IT Forum (2026, coluna de opiniêo): o ano em que as empresas deixam de construir agentes e passam a operá-los.",
+            "Próxima revisêo deste painel: janeiro de 2027. O que é método (aulas 1 a 7) nêo muda; o que é produto e número, sim."
           ],
           "exemplo": {
             "rot": "Para o primeiro processo",
-            "texto": "Quem conduz o primeiro processo é o gestor da área, na frente da equipe. Não terceirize o exemplo."
+            "texto": "Quem conduz o primeiro processo é o gestor da área, na frente da equipe. Nêo terceirize o exemplo."
           }
         }
       ]
@@ -232,7 +232,7 @@
           "quando": "Semana 1",
           "titulo": "Medir-se",
           "sub": "8 competências",
-          "saida": "Autoavaliação com evidência e um curso escolhido.",
+          "saida": "Autoavaliaçêo com evidência e um curso escolhido.",
           "passo": "Requer o mapa: a competência de maior risco aparece onde há objetos sem dono."
         },
         {
@@ -256,11 +256,11 @@
       ],
       "rolagem_fim": {
         "titulo": "O caminho inteiro",
-        "texto": "Mapear, medir-se, diagnosticar e escolher. Cada entrega usa a anterior, e a ficha do primeiro processo é a porta para o curso seguinte da formação."
+        "texto": "Mapear, medir-se, diagnosticar e escolher. Cada entrega usa a anterior, e a ficha do primeiro processo é a porta para o curso seguinte da formaçêo."
       },
       "resultado": {
         "titulo": "Ao final do curso",
-        "texto": "O primeiro processo escolhido, com dono, volume e medida de hoje, e o curso da formação que responde à sua maior dúvida.",
+        "texto": "O primeiro processo escolhido, com dono, volume e medida de hoje, e o curso da formaçêo que responde à sua maior dúvida.",
         "total": "17 exercícios"
       },
       "legenda": "Ordem recomendada: cada entrega usa a anterior."
@@ -273,7 +273,7 @@
       "horas_padrao": 3,
       "degraus": [
         {
-          "titulo": "Aula 1 · O terceiro objeto da gestão",
+          "titulo": "Aula 1 · O terceiro objeto da gestêo",
           "aula": "terceiro-objeto"
         },
         {
@@ -281,7 +281,7 @@
           "aula": "como-gente"
         },
         {
-          "titulo": "Aula 3 · Os 9 objetos de gestão",
+          "titulo": "Aula 3 · Os 9 objetos de gestêo",
           "aula": "nove-objetos"
         },
         {
@@ -293,7 +293,7 @@
           "aula": "mercado"
         },
         {
-          "titulo": "Aula 6 · Brasil: muita adoção, pouca gestão",
+          "titulo": "Aula 6 · Brasil: muita adoçêo, pouca gestêo",
           "aula": "brasil"
         },
         {
@@ -336,7 +336,7 @@
           "titulo": "2 · A ficha do seu processo",
           "min": "40 min",
           "dias": 14,
-          "texto": "Faça a ficha do seu primeiro processo. Combine com o dono as duas semanas de medida de hoje e comece a contar. Escreva a dúvida maior, escolha o curso seguinte e marque na agenda a data de revisão da ficha, ao fim das duas semanas.",
+          "texto": "Faça a ficha do seu primeiro processo. Combine com o dono as duas semanas de medida de hoje e comece a contar. Escreva a dúvida maior, escolha o curso seguinte e marque na agenda a data de revisêo da ficha, ao fim das duas semanas.",
           "pronto": "a sua ficha tem nota de 70 ou mais com os quatro obrigatórios, a medida de hoje começou (há pelo menos um dia de contagem registrado) e o curso seguinte está escolhido, com a dúvida que o justifica."
         },
         {
@@ -344,20 +344,20 @@
           "titulo": "3 · O seu plano datado",
           "min": "5 min",
           "texto": "Use o gerador acima para montar o plano com as suas datas e baixe o .ics para o calendário.",
-          "pronto": "o plano está salvo e as datas estão no seu calendário."
+          "pronto": "o plano está salvo e as datas estêo no seu calendário."
         }
       ]
     },
     {
       "tipo": "quiz",
       "titulo": "Teste rápido",
-      "sub": "4 perguntas. A explicação aparece depois da sua tentativa.",
+      "sub": "4 perguntas. A explicaçêo aparece depois da sua tentativa.",
       "perguntas": [
         {
-          "p": "Por onde começar a formação, segundo esta aula?",
+          "p": "Por onde começar a formaçêo, segundo esta aula?",
           "opcoes": [
             "Pela ferramenta mais nova do mercado",
-            "Pela certificação mais conhecida, para ter um mapa completo do assunto antes de mexer em qualquer processo",
+            "Pela certificaçêo mais conhecida, para ter um mapa completo do assunto antes de mexer em qualquer processo",
             "Por um processo da sua empresa, escolhido por volume, regra e dano conhecido"
           ],
           "certa": 2,
@@ -369,11 +369,11 @@
           "opcoes": [
             "Para ter o ponto de partida que permite dizer, depois, se melhorou",
             "Para gerar relatório para a diretoria",
-            "Porque o agente precisa de duas semanas de dados reais para treinar antes de entrar em produção"
+            "Porque o agente precisa de duas semanas de dados reais para treinar antes de entrar em produçêo"
           ],
           "certa": 0,
           "ref": "passos",
-          "explica": "Sem ponto de partida, todo número depois vira impressão. É o que aconteceu com o painel da Hora, que começou no dia em que ela foi ligada."
+          "explica": "Sem ponto de partida, todo número depois vira impressêo. É o que aconteceu com o painel da Hora, que começou no dia em que ela foi ligada."
         },
         {
           "p": "A sua maior dúvida é \"essa etapa de conferência ainda deveria existir?\". Qual é o curso seguinte?",
@@ -389,7 +389,7 @@
         {
           "p": "O Agent Builder do AgentKit será desativado em 30/11/2026. O que isso ensina sobre o primeiro processo?",
           "opcoes": [
-            "Que é melhor esperar as ferramentas estabilizarem antes de escolher qualquer processo, para não refazer o trabalho depois",
+            "Que é melhor esperar as ferramentas estabilizarem antes de escolher qualquer processo, para nêo refazer o trabalho depois",
             "Que só se deve usar uma marca de fornecedor",
             "Que o processo e a medida devem ser escolhidos antes da ferramenta, porque sobrevivem à troca dela"
           ],
@@ -423,10 +423,10 @@
     },
     {
       "tipo": "texto",
-      "titulo": "Certificação",
+      "titulo": "Certificaçêo",
       "paragrafos": [
-        "Certificação ARCKHÉ de qualificação \"Gestor de IA\", em breve no cert.ARCKHÉ.pro. Não é certificação profissional regulada.",
-        "Este é o curso G0, a porta de entrada da Formação Gestão de IA 2027. Os outros cursos tratam das pessoas (G1), dos processos (G2), dos agentes (G3), dos recursos (G4) e de governar, medir e evoluir (G5), onde fica o projeto final da formação."
+        "Certificaçêo ARCKHÉ de qualificaçêo \"Gestor de IA\", em breve no cert.ARCKHÉ.pro. Nêo é certificaçêo profissional regulada.",
+        "Este é o curso G0, a porta de entrada da Formaçêo Gestêo de IA 2027. Os outros cursos tratam das pessoas (G1), dos processos (G2), dos agentes (G3), dos recursos (G4) e de governar, medir e evoluir (G5), onde fica o projeto final da formaçêo."
       ]
     },
     {
@@ -439,12 +439,12 @@
           "icone": "usuario"
         },
         {
-          "t": "Curso G2 · Processos: processo não é sagrado",
+          "t": "Curso G2 · Processos: processo nêo é sagrado",
           "href": "https://linnoff88-dev.github.io/
           "icone": "fila"
         },
         {
-          "t": "Área Gestão de IA: comece agora",
+          "t": "Área Gestêo de IA: comece agora",
           "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }

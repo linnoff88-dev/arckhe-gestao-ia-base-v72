@@ -5,8 +5,8 @@
   "titulo": "Gerenciar agente parece gerenciar gente",
   "titulo_curto": "Agente parece gente",
   "minutos": 17,
-  "lead": "O que uma empresa fazia com um funcionário novo, precisa fazer com cada agente: dar o papel, o objetivo, as ferramentas, os limites e a avaliação. Trocam-se as palavras, não a lógica. Nesta aula você monta a tradução de um cargo para um agente, vê os dois itens que pessoas não tinham e aprende onde a comparação para.",
-  "objetivo": "traduzir cargo, responsabilidade, ferramentas, limites e avaliação de uma pessoa para um agente, e dizer onde a comparação para.",
+  "lead": "O que uma empresa fazia com um funcionário novo, precisa fazer com cada agente: dar o papel, o objetivo, as ferramentas, os limites e a avaliaçêo. Trocam-se as palavras, nêo a lógica. Nesta aula você monta a traduçêo de um cargo para um agente, vê os dois itens que pessoas nêo tinham e aprende onde a comparaçêo para.",
+  "objetivo": "traduzir cargo, responsabilidade, ferramentas, limites e avaliaçêo de uma pessoa para um agente, e dizer onde a comparaçêo para.",
   "competencias": [
     "traduzir-gestao-de-pessoas-para-agentes",
     "separar-preparar-de-decidir",
@@ -14,19 +14,19 @@
   ],
   "aprende": [
     {
-      "t": "Os seis pares que levam a gestão de pessoas para a de agentes"
+      "t": "Os seis pares que levam a gestêo de pessoas para a de agentes"
     },
     {
-      "t": "Os dois itens que pessoas não tinham: contexto explícito e autonomia graduada"
+      "t": "Os dois itens que pessoas nêo tinham: contexto explícito e autonomia graduada"
     },
     {
-      "t": "Quem lança não aprova: o agente prepara, a pessoa decide"
+      "t": "Quem lança nêo aprova: o agente prepara, a pessoa decide"
     },
     {
-      "t": "Onde a comparação para, e o erro de tratar gente como máquina"
+      "t": "Onde a comparaçêo para, e o erro de tratar gente como máquina"
     }
   ],
-  "hero_alt": "Numa sala de reunião clara, uma gerente e um funcionário revisam uma folha impressa; ao lado, um notebook mostra um painel de conversa com balões coloridos.",
+  "hero_alt": "Numa sala de reuniêo clara, uma gerente e um funcionário revisam uma folha impressa; ao lado, um notebook mostra um painel de conversa com balões coloridos.",
   "secoes": [
     {
       "tipo": "diagrama",
@@ -37,78 +37,78 @@
           "icone": "usuario",
           "titulo": "Papel",
           "sub": "antes: cargo",
-          "detalhe": "O cargo dizia para que a pessoa estava ali. Para o agente, o papel é uma frase com processo e resultado, escrita, porque ele não aprende o cargo no corredor. No G3 isso vira a ficha de cargo digital."
+          "detalhe": "O cargo dizia para que a pessoa estava ali. Para o agente, o papel é uma frase com processo e resultado, escrita, porque ele nêo aprende o cargo no corredor. No G3 isso vira a ficha de cargo digital."
         },
         {
           "icone": "alvo",
           "titulo": "Objetivo",
           "sub": "antes: responsabilidade",
-          "detalhe": "A responsabilidade da pessoa vira o objetivo do agente: o resultado que se confere. Com uma diferença que não muda: a responsabilidade pelo resultado continua com uma pessoa, com nome."
+          "detalhe": "A responsabilidade da pessoa vira o objetivo do agente: o resultado que se confere. Com uma diferença que nêo muda: a responsabilidade pelo resultado continua com uma pessoa, com nome."
         },
         {
           "icone": "memoria",
           "titulo": "Contexto",
           "sub": "novo",
           "forte": true,
-          "detalhe": "Pessoa aprende o contexto convivendo: sabe que aquele cliente paga atrasado, que a tabela mudou ontem. O agente só sabe o que recebe por escrito. Contexto explícito é um dos dois itens que a gestão de pessoas não tinha."
+          "detalhe": "Pessoa aprende o contexto convivendo: sabe que aquele cliente paga atrasado, que a tabela mudou ontem. O agente só sabe o que recebe por escrito. Contexto explícito é um dos dois itens que a gestêo de pessoas nêo tinha."
         },
         {
           "icone": "pasta",
           "titulo": "Ferramentas",
           "sub": "antes: ferramentas",
-          "detalhe": "A pessoa recebia acesso ao sistema, ao telefone, à planilha. O agente recebe ferramentas que executam: consultar, criar, enviar, apagar. Cada uma é uma decisão de gestão, não só de TI."
+          "detalhe": "A pessoa recebia acesso ao sistema, ao telefone, à planilha. O agente recebe ferramentas que executam: consultar, criar, enviar, apagar. Cada uma é uma decisêo de gestêo, nêo só de TI."
         },
         {
           "icone": "cadeado",
           "titulo": "Autonomia",
           "sub": "antes: limites",
           "forte": true,
-          "detalhe": "Limite de pessoa era combinado e crescia com a confiança dos anos. No agente, a autonomia é graduada e escrita ação por ação: o que faz sozinho, o que prepara para aprovar, o que nunca faz. É o segundo item novo."
+          "detalhe": "Limite de pessoa era combinado e crescia com a confiança dos anos. No agente, a autonomia é graduada e escrita açêo por açêo: o que faz sozinho, o que prepara para aprovar, o que nunca faz. É o segundo item novo."
         },
         {
           "icone": "grafico",
-          "titulo": "Avaliação",
-          "sub": "antes: avaliação",
-          "detalhe": "A avaliação de desempenho continua, só que com mais medida: o agente pode ser medido em quase tudo (acerto, tempo, custo, retrabalho, quantas vezes precisou de uma pessoa). Erro vira instrução corrigida e caso de teste."
+          "titulo": "Avaliaçêo",
+          "sub": "antes: avaliaçêo",
+          "detalhe": "A avaliaçêo de desempenho continua, só que com mais medida: o agente pode ser medido em quase tudo (acerto, tempo, custo, retrabalho, quantas vezes precisou de uma pessoa). Erro vira instruçêo corrigida e caso de teste."
         }
       ],
-      "legenda": "Fonte da tese: área Gestão de IA do ARCKHÉ. Como escrever cada peça para um agente de verdade é o curso G3 (Agentes)."
+      "legenda": "Fonte da tese: área Gestêo de IA do ARCKHÉ. Como escrever cada peça para um agente de verdade é o curso G3 (Agentes)."
     },
     {
       "tipo": "passos",
       "titulo": "A mesma lógica em quatro situações",
-      "sub": "Três profissões em que a regra já existia para gente, e o ponto em que a comparação para. Os exemplos da Horizonte são da empresa fictícia de estudo.",
+      "sub": "Três profissões em que a regra já existia para gente, e o ponto em que a comparaçêo para. Os exemplos da Horizonte sêo da empresa fictícia de estudo.",
       "passos": [
         {
           "titulo": "O mesmo trabalho",
           "sub": "outras palavras",
           "texto": [
-            "Pense no que um bom gestor sabe sobre a equipe: qual é o objetivo, quem faz cada coisa, que informação cada um precisa, quanta autonomia tem, como medir e quando intervir. Agora troque \"pessoa\" por \"agente\". É praticamente a mesma lista.",
-            "A Microsoft deu nome a isso no Work Trend Index 2025: o agent boss, gestor humano de um ou mais agentes, e a medida human-agent ratio, o equilíbrio entre supervisão humana e eficiência dos agentes. É a moldura do fornecedor, útil como vocabulário."
+            "Pense no que um bom gestor sabe sobre a equipe: qual é o objetivo, quem faz cada coisa, que informaçêo cada um precisa, quanta autonomia tem, como medir e quando intervir. Agora troque \"pessoa\" por \"agente\". É praticamente a mesma lista.",
+            "A Microsoft deu nome a isso no Work Trend Index 2025: o agent boss, gestor humano de um ou mais agentes, e a medida human-agent ratio, o equilíbrio entre supervisêo humana e eficiência dos agentes. É a moldura do fornecedor, útil como vocabulário."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "A Patrícia virou chefe da Hora sem ninguém avisar. Ela já sabia gerenciar a Juliana; só não tinha escrito para a Hora o que diria a uma vendedora nova."
+            "texto": "A Patrícia virou chefe da Hora sem ninguém avisar. Ela já sabia gerenciar a Juliana; só nêo tinha escrito para a Hora o que diria a uma vendedora nova."
           }
         },
         {
-          "titulo": "Quem lança não aprova",
+          "titulo": "Quem lança nêo aprova",
           "sub": "contábil",
           "texto": [
-            "Na contabilidade, separação de funções, alçada e revisão humana sempre valeram para o auxiliar. Valem igual para o agente: ele vai até a porta da assinatura, nunca além.",
-            "Isso não é desconfiança do agente. É a mesma regra que protege a empresa de qualquer erro, humano ou não."
+            "Na contabilidade, separaçêo de funções, alçada e revisêo humana sempre valeram para o auxiliar. Valem igual para o agente: ele vai até a porta da assinatura, nunca além.",
+            "Isso nêo é desconfiança do agente. É a mesma regra que protege a empresa de qualquer erro, humano ou nêo."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "A Hora registra o pedido. Pedido acima de R$ 5 mil só vai para a separação com a aprovação da Patrícia (política fictícia de estudo)."
+            "texto": "A Hora registra o pedido. Pedido acima de R$ 5 mil só vai para a separaçêo com a aprovaçêo da Patrícia (política fictícia de estudo)."
           }
         },
         {
-          "titulo": "Prepara, não decide",
+          "titulo": "Prepara, nêo decide",
           "sub": "jurídico e saúde",
           "texto": [
-            "No jurídico, o agente faz a primeira leitura e o advogado decide e assina: responsabilidade não se delega, se organiza. Na saúde, o administrativo pode ir para a IA, mas algumas decisões ficam fora da alçada do agente.",
-            "Nos dois casos o limite é uma decisão de gestão, tomada antes de ligar o agente, e não depois do primeiro susto."
+            "No jurídico, o agente faz a primeira leitura e o advogado decide e assina: responsabilidade nêo se delega, se organiza. Na saúde, o administrativo pode ir para a IA, mas algumas decisões ficam fora da alçada do agente.",
+            "Nos dois casos o limite é uma decisêo de gestêo, tomada antes de ligar o agente, e nêo depois do primeiro susto."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
@@ -116,15 +116,15 @@
           }
         },
         {
-          "titulo": "Onde a comparação para",
-          "sub": "gente não é máquina",
+          "titulo": "Onde a comparaçêo para",
+          "sub": "gente nêo é máquina",
           "texto": [
             "Uma pessoa tem necessidades, direitos e relações; com ela se conversa, se cuida de carga e de futuro. Um agente se gerencia por desempenho, confiabilidade e segurança. Do agente você quer saber quantas entregas saíram certas.",
-            "O erro também muda: com a pessoa, vira conversa e aprendizado; com o agente, vira instrução corrigida e um caso de teste novo. O erro grave é trocar os dois."
+            "O erro também muda: com a pessoa, vira conversa e aprendizado; com o agente, vira instruçêo corrigida e um caso de teste novo. O erro grave é trocar os dois."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "Desde que a Hora chegou, a Juliana responde só o que a Hora não sabe. A Patrícia mede a Hora pelo acerto; com a Juliana, conversa sobre o que mudou no trabalho dela."
+            "texto": "Desde que a Hora chegou, a Juliana responde só o que a Hora nêo sabe. A Patrícia mede a Hora pelo acerto; com a Juliana, conversa sobre o que mudou no trabalho dela."
           }
         }
       ]
@@ -137,12 +137,12 @@
         {
           "rot": "Tabela antes × agora",
           "icone": "lista",
-          "conteudo": "TABELA ANTES × AGORA · papel: <ex.: vendedor que recebe pedido> · agente: <nome> · <data>\n\nITEM          | PARA A PESSOA (antes)            | PARA O AGENTE (agora)              | COMO EU CONFIRO\nPapel         | <cargo>                          | <processo + resultado, 1 frase>    | <alguém de fora entende?>\nObjetivo      | <responsabilidade>               | <resultado que se confere>         | <onde fica registrado>\nContexto      | (aprendia convivendo)            | <o que ele recebe por escrito>     | <quem mantém atualizado>\nFerramentas   | <sistemas, telefone, planilha>   | <consultar / criar / enviar ...>   | <qual pode mudar dado?>\nAutonomia     | <limite combinado>               | <faz sozinho / prepara / nunca>    | <teto em número>\nAvaliação     | <avaliação de desempenho>        | <indicador + meta + quando olho>   | <número da semana>\n\nRESPONSÁVEL PELO RESULTADO DO AGENTE: <nome, do negócio>\nO QUE FICA COM A PESSOA (e por quê): <decisão, relação, exceção ...>\nONDE A COMPARAÇÃO PARA: <o que eu cuido na pessoa e não no agente>"
+          "conteudo": "TABELA ANTES × AGORA · papel: <ex.: vendedor que recebe pedido> · agente: <nome> · <data>\n\nITEM          | PARA A PESSOA (antes)            | PARA O AGENTE (agora)              | COMO EU CONFIRO\nPapel         | <cargo>                          | <processo + resultado, 1 frase>    | <alguém de fora entende?>\nObjetivo      | <responsabilidade>               | <resultado que se confere>         | <onde fica registrado>\nContexto      | (aprendia convivendo)            | <o que ele recebe por escrito>     | <quem mantém atualizado>\nFerramentas   | <sistemas, telefone, planilha>   | <consultar / criar / enviar ...>   | <qual pode mudar dado?>\nAutonomia     | <limite combinado>               | <faz sozinho / prepara / nunca>    | <teto em número>\nAvaliaçêo     | <avaliaçêo de desempenho>        | <indicador + meta + quando olho>   | <número da semana>\n\nRESPONSÁVEL PELO RESULTADO DO AGENTE: <nome, do negócio>\nO QUE FICA COM A PESSOA (e por quê): <decisêo, relaçêo, exceçêo ...>\nONDE A COMPARAÇêO PARA: <o que eu cuido na pessoa e nêo no agente>"
         },
         {
           "rot": "Prompt · revisar a tabela",
           "icone": "chat",
-          "conteudo": "Você é um gestor experiente revisando a tradução de um papel humano para um\nagente de IA. Não reescreva a tabela: aponte lacunas.\n\nTabela:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Alguma linha do agente é uma intenção (\"ajudar\", \"ser ágil\") em vez de\n   algo que se confere?\n2. O contexto lista o que o agente precisa saber e uma pessoa sabia sem\n   ninguém escrever?\n3. A autonomia tem teto em número onde há valor?\n4. O responsável é uma pessoa do negócio, com nome?\n5. O que fica com a pessoa está justificado, ou foi só o que sobrou?"
+          "conteudo": "Você é um gestor experiente revisando a traduçêo de um papel humano para um\nagente de IA. Nêo reescreva a tabela: aponte lacunas.\n\nTabela:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Alguma linha do agente é uma intençêo (\"ajudar\", \"ser ágil\") em vez de\n   algo que se confere?\n2. O contexto lista o que o agente precisa saber e uma pessoa sabia sem\n   ninguém escrever?\n3. A autonomia tem teto em número onde há valor?\n4. O responsável é uma pessoa do negócio, com nome?\n5. O que fica com a pessoa está justificado, ou foi só o que sobrou?"
         }
       ],
       "saida": {
@@ -150,11 +150,11 @@
         "abas": [
           {
             "rot": "Tabela da Hora (exemplo)",
-            "html": "<p><b>Vendedora de reposição → Hora</b> · Horizonte Distribuidora, empresa fictícia de estudo</p><table><thead><tr><th>Item</th><th>Pessoa</th><th>Hora</th></tr></thead><tbody><tr><td>Papel</td><td>vendedora de reposição</td><td>registrar pedidos de reposição de clientes cadastrados que chegam pelo WhatsApp</td></tr><tr><td>Objetivo</td><td>bater a meta do mês</td><td>pedido no app que a separação não precisa corrigir</td></tr><tr><td>Contexto</td><td>sabia quem paga atrasado</td><td>cadastro, tabela vigente, política de desconto por escrito</td></tr><tr><td>Ferramentas</td><td>telefone, app, planilha</td><td>ler cadastro e tabela; criar pedido; nunca marcar como pago</td></tr><tr><td>Autonomia</td><td>desconto \"até onde o Carlos deixa\"</td><td>até 5% sozinha; 5–10% prepara; pedido acima de R$ 5 mil espera a Patrícia</td></tr><tr><td>Avaliação</td><td>conversa no fim do mês</td><td>% de pedidos aceitos sem correção, olhado toda sexta</td></tr></tbody></table><p><b>Responsável:</b> Patrícia Lima. <b>Fica com a pessoa:</b> negociação acima de 10% e cliente novo.</p>"
+            "html": "<p><b>Vendedora de reposiçêo → Hora</b> · Horizonte Distribuidora, empresa fictícia de estudo</p><table><thead><tr><th>Item</th><th>Pessoa</th><th>Hora</th></tr></thead><tbody><tr><td>Papel</td><td>vendedora de reposiçêo</td><td>registrar pedidos de reposiçêo de clientes cadastrados que chegam pelo WhatsApp</td></tr><tr><td>Objetivo</td><td>bater a meta do mês</td><td>pedido no app que a separaçêo nêo precisa corrigir</td></tr><tr><td>Contexto</td><td>sabia quem paga atrasado</td><td>cadastro, tabela vigente, política de desconto por escrito</td></tr><tr><td>Ferramentas</td><td>telefone, app, planilha</td><td>ler cadastro e tabela; criar pedido; nunca marcar como pago</td></tr><tr><td>Autonomia</td><td>desconto \"até onde o Carlos deixa\"</td><td>até 5% sozinha; 5–10% prepara; pedido acima de R$ 5 mil espera a Patrícia</td></tr><tr><td>Avaliaçêo</td><td>conversa no fim do mês</td><td>% de pedidos aceitos sem correçêo, olhado toda sexta</td></tr></tbody></table><p><b>Responsável:</b> Patrícia Lima. <b>Fica com a pessoa:</b> negociaçêo acima de 10% e cliente novo.</p>"
           },
           {
             "rot": "Como conferir",
-            "html": "<ol><li>Cada linha do agente pode ser conferida por alguém de outra área.</li><li>A linha do contexto tem pelo menos uma coisa que a pessoa sabia sem estar escrita.</li><li>A autonomia tem número onde há valor (desconto, valor do pedido).</li><li>Erro comum: copiar a descrição de cargo da pessoa para o agente. O agente não entende \"bom senso\"; entende regra e exemplo.</li></ol>"
+            "html": "<ol><li>Cada linha do agente pode ser conferida por alguém de outra área.</li><li>A linha do contexto tem pelo menos uma coisa que a pessoa sabia sem estar escrita.</li><li>A autonomia tem número onde há valor (desconto, valor do pedido).</li><li>Erro comum: copiar a descriçêo de cargo da pessoa para o agente. O agente nêo entende \"bom senso\"; entende regra e exemplo.</li></ol>"
           }
         ]
       }
@@ -163,61 +163,61 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "Na Horizonte, para treinar. Depois com um papel da sua equipe.",
-      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp da Horizonte</a> (prompt, configuração e conversas; empresa fictícia de estudo).",
+      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp da Horizonte</a> (prompt, configuraçêo e conversas; empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
           "titulo": "1 · A tabela da Hora",
           "min": "20 min",
-          "texto": "Leia o prompt e a configuração da Hora no laboratório. Copie o modelo e preencha a tabela antes × agora tomando como \"antes\" uma vendedora de reposição. Use a política fictícia desta aula (5%, 10%, R$ 5 mil). Só depois compare com o exemplo.",
-          "pronto": "as seis linhas estão preenchidas, cada linha da coluna do agente tem algo que outra pessoa confere (um registro, um número ou uma regra), a autonomia cita os três números da política e o responsável é a Patrícia."
+          "texto": "Leia o prompt e a configuraçêo da Hora no laboratório. Copie o modelo e preencha a tabela antes × agora tomando como \"antes\" uma vendedora de reposiçêo. Use a política fictícia desta aula (5%, 10%, R$ 5 mil). Só depois compare com o exemplo.",
+          "pronto": "as seis linhas estêo preenchidas, cada linha da coluna do agente tem algo que outra pessoa confere (um registro, um número ou uma regra), a autonomia cita os três números da política e o responsável é a Patrícia."
         },
         {
           "id": "e2",
           "titulo": "2 · Um papel da sua equipe",
           "min": "25 min",
-          "texto": "Escolha uma tarefa repetitiva que hoje uma pessoa da sua equipe faz e que um agente poderia assumir em parte. Preencha a tabela, rode o prompt de revisão e escreva as duas linhas finais: o que fica com a pessoa e onde a comparação para.",
-          "pronto": "a tabela tem as seis linhas, um responsável com nome, pelo menos uma coisa que fica com a pessoa com o motivo, e uma frase dizendo o que você cuida na pessoa e não no agente."
+          "texto": "Escolha uma tarefa repetitiva que hoje uma pessoa da sua equipe faz e que um agente poderia assumir em parte. Preencha a tabela, rode o prompt de revisêo e escreva as duas linhas finais: o que fica com a pessoa e onde a comparaçêo para.",
+          "pronto": "a tabela tem as seis linhas, um responsável com nome, pelo menos uma coisa que fica com a pessoa com o motivo, e uma frase dizendo o que você cuida na pessoa e nêo no agente."
         }
       ]
     },
     {
       "tipo": "quiz",
       "titulo": "Teste rápido",
-      "sub": "5 perguntas. A explicação aparece depois da sua tentativa.",
+      "sub": "5 perguntas. A explicaçêo aparece depois da sua tentativa.",
       "perguntas": [
         {
-          "p": "Quais são os dois itens que a gestão de agentes tem e a de pessoas não tinha?",
+          "p": "Quais sêo os dois itens que a gestêo de agentes tem e a de pessoas nêo tinha?",
           "opcoes": [
             "Salário e férias",
             "Contexto explícito e autonomia graduada",
-            "Ferramentas e avaliação"
+            "Ferramentas e avaliaçêo"
           ],
           "certa": 1,
           "ref": "diagrama",
-          "explica": "Pessoa aprende o contexto convivendo e ganha autonomia com os anos. O agente só sabe o que está escrito e só pode o que foi liberado ação por ação. Ferramentas e avaliação já existiam para gente."
+          "explica": "Pessoa aprende o contexto convivendo e ganha autonomia com os anos. O agente só sabe o que está escrito e só pode o que foi liberado açêo por açêo. Ferramentas e avaliaçêo já existiam para gente."
         },
         {
           "p": "O agente de lançamentos da contabilidade preparou 40 pagamentos. Quem aprova?",
           "opcoes": [
             "O próprio agente, se o valor for baixo",
             "Ninguém, se o agente acertou no mês passado e o total do lote ficou dentro do previsto",
-            "Uma pessoa com alçada para isso: quem lança não aprova"
+            "Uma pessoa com alçada para isso: quem lança nêo aprova"
           ],
           "certa": 2,
           "ref": "passos",
-          "explica": "Separação de funções vale para o agente como valia para o auxiliar. O agente vai até a porta da assinatura, nunca além."
+          "explica": "Separaçêo de funções vale para o agente como valia para o auxiliar. O agente vai até a porta da assinatura, nunca além."
         },
         {
           "p": "O agente errou o preço em três pedidos na semana. Qual resposta combina com gerenciar um agente?",
           "opcoes": [
-            "Corrigir a instrução, criar um caso de teste com o erro e conferir de novo",
-            "Conversar com ele sobre motivação",
-            "Desligar o agente e trocar de ferramenta, porque um erro repetido mostra que o modelo não serve"
+            "Corrigir a instruçêo, criar um caso de teste com o erro e conferir de novo",
+            "Conversar com ele sobre motivaçêo",
+            "Desligar o agente e trocar de ferramenta, porque um erro repetido mostra que o modelo nêo serve"
           ],
           "certa": 0,
           "ref": "passos",
-          "explica": "No agente, erro vira instrução corrigida e caso de teste. Conversa sobre motivação é com pessoas. Trocar de ferramenta sem entender o erro só leva o problema junto."
+          "explica": "No agente, erro vira instruçêo corrigida e caso de teste. Conversa sobre motivaçêo é com pessoas. Trocar de ferramenta sem entender o erro só leva o problema junto."
         },
         {
           "p": "O que é agent boss, na moldura do Work Trend Index 2025 da Microsoft?",
@@ -228,18 +228,18 @@
           ],
           "certa": 1,
           "ref": "passos",
-          "explica": "É o nome que a Microsoft deu ao gestor humano que tem agentes na equipe. É vocabulário de fornecedor, útil para conversar, não uma norma nem um cargo oficial."
+          "explica": "É o nome que a Microsoft deu ao gestor humano que tem agentes na equipe. É vocabulário de fornecedor, útil para conversar, nêo uma norma nem um cargo oficial."
         },
         {
           "p": "Qual destas frases trata gente como máquina?",
           "opcoes": [
-            "Medir a Hora pela porcentagem de pedidos aceitos sem correção e rever a instrução sempre que essa taxa cair de uma semana para a outra",
+            "Medir a Hora pela porcentagem de pedidos aceitos sem correçêo e rever a instruçêo sempre que essa taxa cair de uma semana para a outra",
             "Conversar com a Juliana sobre a carga de exceções",
             "Avaliar a Juliana só pela quantidade de conversas que ela fechou, sem conversar sobre o que mudou no trabalho dela"
           ],
           "certa": 2,
           "ref": "passos",
-          "explica": "Medir o agente por número é o certo. Reduzir a pessoa a um número, sem conversa sobre carga e futuro, é o erro inverso. A comparação ajuda até aqui."
+          "explica": "Medir o agente por número é o certo. Reduzir a pessoa a um número, sem conversa sobre carga e futuro, é o erro inverso. A comparaçêo ajuda até aqui."
         }
       ]
     },
@@ -249,15 +249,15 @@
       "itens": [
         {
           "t": "Mesma lógica",
-          "texto": "Papel, objetivo, ferramentas, autonomia e avaliação, como com gente."
+          "texto": "Papel, objetivo, ferramentas, autonomia e avaliaçêo, como com gente."
         },
         {
           "t": "Dois itens novos",
           "texto": "Contexto explícito e autonomia graduada, escritos."
         },
         {
-          "t": "Prepara, não decide",
-          "texto": "O agente vai até a porta da assinatura; quem lança não aprova."
+          "t": "Prepara, nêo decide",
+          "texto": "O agente vai até a porta da assinatura; quem lança nêo aprova."
         },
         {
           "t": "Onde para",
@@ -270,7 +270,7 @@
       "titulo": "Para ir além",
       "links": [
         {
-          "t": "Curso G3 · Agentes: a ficha de cargo, a delegação e a alçada de verdade",
+          "t": "Curso G3 · Agentes: a ficha de cargo, a delegaçêo e a alçada de verdade",
           "href": "https://linnoff88-dev.github.io/
           "icone": "usuario"
         },
@@ -280,7 +280,7 @@
           "icone": "camadas"
         },
         {
-          "t": "Área Gestão de IA: a tese e os casos contábil, jurídico e saúde",
+          "t": "Área Gestêo de IA: a tese e os casos contábil, jurídico e saúde",
           "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }

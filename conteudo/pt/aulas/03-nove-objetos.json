@@ -2,10 +2,10 @@
   "slug": "nove-objetos",
   "num": 3,
   "menu": "Objetos",
-  "titulo": "Os 9 objetos de gestão",
+  "titulo": "Os 9 objetos de gestêo",
   "titulo_curto": "Os 9 objetos",
   "minutos": 17,
-  "lead": "O gerente de 2027 não administra só pessoas. Pela mesa dele passam agentes, modelos, processos, ferramentas, permissões, contexto, conhecimento e orçamento computacional. A maioria desses objetos já existe na sua empresa e não tem dono. Nesta aula você monta o mapa dos nove, com um nome ao lado de cada um, e descobre qual curso da formação cuida de qual.",
+  "lead": "O gerente de 2027 nêo administra só pessoas. Pela mesa dele passam agentes, modelos, processos, ferramentas, permissões, contexto, conhecimento e orçamento computacional. A maioria desses objetos já existe na sua empresa e nêo tem dono. Nesta aula você monta o mapa dos nove, com um nome ao lado de cada um, e descobre qual curso da formaçêo cuida de qual.",
   "objetivo": "listar os 9 objetos que passam pela mesa do gestor de 2027 e dar um dono com nome a cada um na sua área.",
   "competencias": [
     "mapear-objetos-de-gestao",
@@ -14,7 +14,7 @@
   ],
   "aprende": [
     {
-      "t": "Os nove objetos de gestão, agrupados em quatro eixos e dois temas transversais"
+      "t": "Os nove objetos de gestêo, agrupados em quatro eixos e dois temas transversais"
     },
     {
       "t": "A diferença entre quem responde pelo objeto e quem o mantém funcionando"
@@ -23,7 +23,7 @@
       "t": "Os objetos invisíveis: contexto, conhecimento, permissões e orçamento"
     },
     {
-      "t": "Qual curso da formação cuida de cada objeto"
+      "t": "Qual curso da formaçêo cuida de cada objeto"
     }
   ],
   "hero_alt": "Uma gerente aponta para um quadro branco com notas coloridas em grade de três por três, sem nada escrito; dois colegas acompanham sentados.",
@@ -31,7 +31,7 @@
     {
       "tipo": "diagrama",
       "titulo": "Nove objetos, quatro eixos e dois temas transversais",
-      "sub": "Cada bloco é um eixo; dentro, os objetos que ele reúne e o curso da formação que cuida deles. Clique para ver o detalhe.",
+      "sub": "Cada bloco é um eixo; dentro, os objetos que ele reúne e o curso da formaçêo que cuida deles. Clique para ver o detalhe.",
       "nos": [
         {
           "icone": "usuario",
@@ -44,7 +44,7 @@
               "sub": "e o que fica com elas"
             }
           ],
-          "detalhe": "As pessoas da equipe e o que continua com elas: decisão, relação, exceção, formação de quem chega. É o primeiro objeto e o que mais muda de forma: o júnior que supervisiona agentes, a carga de exceções, a conversa sobre o medo."
+          "detalhe": "As pessoas da equipe e o que continua com elas: decisêo, relaçêo, exceçêo, formaçêo de quem chega. É o primeiro objeto e o que mais muda de forma: o júnior que supervisiona agentes, a carga de exceções, a conversa sobre o medo."
         },
         {
           "icone": "fila",
@@ -57,7 +57,7 @@
               "sub": "redesenhados e versionados"
             }
           ],
-          "detalhe": "O processo deixa de ser papel na gaveta e passa a ter versão, como software. Antes de pôr agente, ele é desmontado: o que existe por hábito, o que existe por exigência, o que só existia porque não havia outro jeito."
+          "detalhe": "O processo deixa de ser papel na gaveta e passa a ter versêo, como software. Antes de pôr agente, ele é desmontado: o que existe por hábito, o que existe por exigência, o que só existia porque nêo havia outro jeito."
         },
         {
           "icone": "robo",
@@ -117,7 +117,7 @@
               "sub": "identidade e credenciais"
             }
           ],
-          "detalhe": "Quem pode o quê, com qual identidade e qual credencial, e onde fica o registro. Atravessa todos os eixos: uma ferramenta liberada sem dono vira permissão sem dono."
+          "detalhe": "Quem pode o quê, com qual identidade e qual credencial, e onde fica o registro. Atravessa todos os eixos: uma ferramenta liberada sem dono vira permissêo sem dono."
         },
         {
           "icone": "lupa",
@@ -130,10 +130,10 @@
               "sub": "qualidade, tempo, custo, falhas"
             }
           ],
-          "detalhe": "Não é um dos nove objetos: é como o gestor sabe se cada um vai bem. Qualidade, tempo por tarefa, custo por resultado, falhas e retrabalho, quanto o agente fez sem parar e quanta intervenção humana precisou."
+          "detalhe": "Nêo é um dos nove objetos: é como o gestor sabe se cada um vai bem. Qualidade, tempo por tarefa, custo por resultado, falhas e retrabalho, quanto o agente fez sem parar e quanta intervençêo humana precisou."
         }
       ],
-      "legenda": "Os nove objetos vêm da área Gestão de IA do ARCKHÉ (seção \"O gerente de 2027\"); o agrupamento em eixos é o da Formação Gestão de IA 2027."
+      "legenda": "Os nove objetos vêm da área Gestêo de IA do ARCKHÉ (seçêo \"O gerente de 2027\"); o agrupamento em eixos é o da Formaçêo Gestêo de IA 2027."
     },
     {
       "tipo": "passos",
@@ -144,8 +144,8 @@
           "titulo": "Nove coisas na mesa",
           "sub": "a lista cresceu",
           "texto": [
-            "A lista do que passa pela mesa do gestor cresceu: pessoas, agentes, modelos, processos, ferramentas, permissões, contexto, conhecimento e orçamento computacional. Você não precisa dominar cada um tecnicamente. Precisa saber quem responde por ele.",
-            "Um objeto sem dono não fica parado: alguém decide por ele sem perceber, quase sempre quem tem acesso ao sistema."
+            "A lista do que passa pela mesa do gestor cresceu: pessoas, agentes, modelos, processos, ferramentas, permissões, contexto, conhecimento e orçamento computacional. Você nêo precisa dominar cada um tecnicamente. Precisa saber quem responde por ele.",
+            "Um objeto sem dono nêo fica parado: alguém decide por ele sem perceber, quase sempre quem tem acesso ao sistema."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
@@ -157,7 +157,7 @@
           "sub": "negócio e TI",
           "texto": [
             "Para cada objeto há duas funções: quem responde pelo resultado e quem mantém funcionando. A TI mantém; o negócio responde. Quando as duas caem na mesma pessoa técnica, o negócio perde o controle sem notar.",
-            "O dono é sempre um nome. \"A equipe\" ou \"a TI\" não contam: quando todos respondem, ninguém responde."
+            "O dono é sempre um nome. \"A equipe\" ou \"a TI\" nêo contam: quando todos respondem, ninguém responde."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
@@ -168,20 +168,20 @@
           "titulo": "Os objetos invisíveis",
           "sub": "contexto, permissões, orçamento",
           "texto": [
-            "Pessoas e agentes aparecem em qualquer organograma. Contexto, conhecimento, permissões e orçamento não aparecem, e é neles que mora o risco: o dado de cliente que sai da empresa, a ferramenta que pode apagar, o custo que ninguém olha.",
-            "Ao montar o mapa, comece pelos invisíveis. São os que mais aparecem como \"sem dono\"."
+            "Pessoas e agentes aparecem em qualquer organograma. Contexto, conhecimento, permissões e orçamento nêo aparecem, e é neles que mora o risco: o dado de cliente que sai da empresa, a ferramenta que pode apagar, o custo que ninguém olha.",
+            "Ao montar o mapa, comece pelos invisíveis. Sêo os que mais aparecem como \"sem dono\"."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "O resumo de atendimento manda as conversas, com nome, telefone e CPF, para um serviço gratuito fora do Brasil (falha F10 do laboratório). E o assistente de e-mail pode enviar e apagar sem aprovação (F9)."
+            "texto": "O resumo de atendimento manda as conversas, com nome, telefone e CPF, para um serviço gratuito fora do Brasil (falha F10 do laboratório). E o assistente de e-mail pode enviar e apagar sem aprovaçêo (F9)."
           }
         },
         {
           "titulo": "Força de trabalho de silício",
           "sub": "Deloitte, 2026",
           "texto": [
-            "A Deloitte, no Tech Trends 2026, trata agentes como força de trabalho \"de silício\": precisam de integração aos dados e à operação, autonomia graduada com gatilhos de supervisão humana, e os supervisores humanos também precisam de treinamento.",
-            "É a visão de uma consultoria, não uma medição. Mas ela confirma a lógica do mapa: agente é objeto de gestão, com dono, e quem o supervisiona também precisa ser preparado."
+            "A Deloitte, no Tech Trends 2026, trata agentes como força de trabalho \"de silício\": precisam de integraçêo aos dados e à operaçêo, autonomia graduada com gatilhos de supervisêo humana, e os supervisores humanos também precisam de treinamento.",
+            "É a visêo de uma consultoria, nêo uma mediçêo. Mas ela confirma a lógica do mapa: agente é objeto de gestêo, com dono, e quem o supervisiona também precisa ser preparado."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
@@ -193,17 +193,17 @@
     {
       "tipo": "codigo",
       "titulo": "Modelo para copiar: o mapa dos 9 objetos",
-      "sub": "Uma página por área. Preencha o que existe, o dono de hoje e o dono certo. Onde não houver dono, escreva \"sem dono\": é a informação mais útil do mapa.",
+      "sub": "Uma página por área. Preencha o que existe, o dono de hoje e o dono certo. Onde nêo houver dono, escreva \"sem dono\": é a informaçêo mais útil do mapa.",
       "blocos": [
         {
           "rot": "Mapa dos 9 objetos da minha área",
           "icone": "camadas",
-          "conteudo": "MAPA DOS 9 OBJETOS · <área> · <empresa> · <data>\n\nOBJETO          | O QUE É AQUI                   | DONO HOJE        | DONO CERTO (responde) | QUEM MANTÉM | CURSO\n1 Pessoas       | <quem, o que fica com elas>    | <nome/sem dono>  | <nome>                | -           | G1\n2 Agentes       | <cada agente em uso>           | <nome/sem dono>  | <nome>                | <nome>      | G3\n3 Modelos       | <o que move cada agente>       | <nome/sem dono>  | <nome>                | <nome>      | G4\n4 Processos     | <processo e versão>            | <nome/sem dono>  | <nome>                | -           | G2\n5 Ferramentas   | <o que cada agente pode chamar>| <nome/sem dono>  | <nome>                | <nome>      | G4\n6 Permissões    | <quem pode o quê, credenciais> | <nome/sem dono>  | <nome>                | <nome>      | G5\n7 Contexto      | <o que cada agente recebe>     | <nome/sem dono>  | <nome>                | <nome>      | G4\n8 Conhecimento  | <tabelas, políticas, manuais>  | <nome/sem dono>  | <nome>                | <nome>      | G4\n9 Orçamento     | <custo por mês / por resultado>| <nome/sem dono>  | <nome>                | <nome>      | G4\n\nSEM DONO HOJE: <lista>\nMAIOR RISCO: <objeto> porque <motivo>\nPRIMEIRA DECISÃO: <quem assume o quê, até quando>"
+          "conteudo": "MAPA DOS 9 OBJETOS · <área> · <empresa> · <data>\n\nOBJETO          | O QUE É AQUI                   | DONO HOJE        | DONO CERTO (responde) | QUEM MANTÉM | CURSO\n1 Pessoas       | <quem, o que fica com elas>    | <nome/sem dono>  | <nome>                | -           | G1\n2 Agentes       | <cada agente em uso>           | <nome/sem dono>  | <nome>                | <nome>      | G3\n3 Modelos       | <o que move cada agente>       | <nome/sem dono>  | <nome>                | <nome>      | G4\n4 Processos     | <processo e versêo>            | <nome/sem dono>  | <nome>                | -           | G2\n5 Ferramentas   | <o que cada agente pode chamar>| <nome/sem dono>  | <nome>                | <nome>      | G4\n6 Permissões    | <quem pode o quê, credenciais> | <nome/sem dono>  | <nome>                | <nome>      | G5\n7 Contexto      | <o que cada agente recebe>     | <nome/sem dono>  | <nome>                | <nome>      | G4\n8 Conhecimento  | <tabelas, políticas, manuais>  | <nome/sem dono>  | <nome>                | <nome>      | G4\n9 Orçamento     | <custo por mês / por resultado>| <nome/sem dono>  | <nome>                | <nome>      | G4\n\nSEM DONO HOJE: <lista>\nMAIOR RISCO: <objeto> porque <motivo>\nPRIMEIRA DECISêO: <quem assume o quê, até quando>"
         },
         {
           "rot": "Prompt · achar lacunas no mapa",
           "icone": "chat",
-          "conteudo": "Você é um gestor experiente revisando o mapa dos 9 objetos de gestão de uma\nárea que começou a usar agentes de IA. Não preencha nada: aponte lacunas.\n\nMapa:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Em que linhas o \"dono certo\" é da TI quando deveria ser do negócio?\n2. Algum dono é \"a equipe\", \"todos\" ou um cargo sem nome?\n3. Dos objetos invisíveis (contexto, conhecimento, permissões, orçamento),\n   qual parece preenchido sem que ninguém tenha olhado de verdade?\n4. Que pergunta eu faria a cada dono para saber se ele sabe que é dono?"
+          "conteudo": "Você é um gestor experiente revisando o mapa dos 9 objetos de gestêo de uma\nárea que começou a usar agentes de IA. Nêo preencha nada: aponte lacunas.\n\nMapa:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Em que linhas o \"dono certo\" é da TI quando deveria ser do negócio?\n2. Algum dono é \"a equipe\", \"todos\" ou um cargo sem nome?\n3. Dos objetos invisíveis (contexto, conhecimento, permissões, orçamento),\n   qual parece preenchido sem que ninguém tenha olhado de verdade?\n4. Que pergunta eu faria a cada dono para saber se ele sabe que é dono?"
         }
       ],
       "saida": {
@@ -215,7 +215,7 @@
           },
           {
             "rot": "Como conferir",
-            "html": "<ol><li>As nove linhas existem, mesmo as que você acha que não se aplicam.</li><li>Todo \"dono certo\" é um nome.</li><li>Onde o dono certo é da TI, há um motivo escrito.</li><li>Erro comum: preencher \"TI\" em tudo que parece técnico. Quem decide se o agente pode apagar e-mail é o negócio; a TI configura.</li></ol>"
+            "html": "<ol><li>As nove linhas existem, mesmo as que você acha que nêo se aplicam.</li><li>Todo \"dono certo\" é um nome.</li><li>Onde o dono certo é da TI, há um motivo escrito.</li><li>Erro comum: preencher \"TI\" em tudo que parece técnico. Quem decide se o agente pode apagar e-mail é o negócio; a TI configura.</li></ol>"
           }
         ]
       }
@@ -231,24 +231,24 @@
           "titulo": "1 · O mapa da Horizonte",
           "min": "25 min",
           "texto": "Com o inventário e as duas peças do laboratório abertos, preencha o mapa dos 9 objetos do comercial da Horizonte sem olhar o exemplo. Para cada objeto, escreva o dono de hoje (pelo inventário) e o dono certo. Depois compare e anote onde você discordou do exemplo e por quê.",
-          "pronto": "as nove linhas estão preenchidas, pelo menos três objetos aparecem como \"sem dono\" hoje, todo dono certo é um nome, e há uma frase dizendo qual é o maior risco e por quê."
+          "pronto": "as nove linhas estêo preenchidas, pelo menos três objetos aparecem como \"sem dono\" hoje, todo dono certo é um nome, e há uma frase dizendo qual é o maior risco e por quê."
         },
         {
           "id": "e2",
           "titulo": "2 · O mapa da sua área",
           "min": "30 min",
-          "texto": "Faça o mapa da sua área. Para os objetos invisíveis (contexto, conhecimento, permissões e orçamento), pergunte a quem mantém os sistemas antes de preencher. Rode o prompt e termine com a primeira decisão: quem assume qual objeto, até quando.",
-          "pronto": "o mapa tem nove linhas com um nome ou \"sem dono\" assumido em cada uma, pelo menos uma conversa com quem mantém os sistemas, e uma primeira decisão com nome e data."
+          "texto": "Faça o mapa da sua área. Para os objetos invisíveis (contexto, conhecimento, permissões e orçamento), pergunte a quem mantém os sistemas antes de preencher. Rode o prompt e termine com a primeira decisêo: quem assume qual objeto, até quando.",
+          "pronto": "o mapa tem nove linhas com um nome ou \"sem dono\" assumido em cada uma, pelo menos uma conversa com quem mantém os sistemas, e uma primeira decisêo com nome e data."
         }
       ]
     },
     {
       "tipo": "quiz",
       "titulo": "Teste rápido",
-      "sub": "4 perguntas. A explicação aparece depois da sua tentativa.",
+      "sub": "4 perguntas. A explicaçêo aparece depois da sua tentativa.",
       "perguntas": [
         {
-          "p": "Qual destes NÃO está entre os nove objetos de gestão?",
+          "p": "Qual destes NêO está entre os nove objetos de gestêo?",
           "opcoes": [
             "O organograma da empresa",
             "Orçamento computacional",
@@ -256,7 +256,7 @@
           ],
           "certa": 0,
           "ref": "diagrama",
-          "explica": "Os nove são pessoas, agentes, modelos, processos, ferramentas, permissões, contexto, conhecimento e orçamento computacional. O organograma mostra pessoas; os objetos invisíveis não aparecem nele."
+          "explica": "Os nove sêo pessoas, agentes, modelos, processos, ferramentas, permissões, contexto, conhecimento e orçamento computacional. O organograma mostra pessoas; os objetos invisíveis nêo aparecem nele."
         },
         {
           "p": "No inventário da Horizonte, o Rafael aparece como responsável pela Hora. O que está errado?",
@@ -267,29 +267,29 @@
           ],
           "certa": 1,
           "ref": "passos",
-          "explica": "Quem mantém e quem responde são funções diferentes. A TI cuida de manter ligado; o negócio responde pela margem e pelo cliente."
+          "explica": "Quem mantém e quem responde sêo funções diferentes. A TI cuida de manter ligado; o negócio responde pela margem e pelo cliente."
         },
         {
           "p": "Por que começar o mapa pelos objetos invisíveis?",
           "opcoes": [
-            "Porque são os mais caros",
-            "Porque são técnicos e a TI precisa preencher antes, já que só ela tem acesso aos sistemas onde esses objetos ficam guardados",
-            "Porque contexto, conhecimento, permissões e orçamento não aparecem em organograma e são os que mais ficam sem dono"
+            "Porque sêo os mais caros",
+            "Porque sêo técnicos e a TI precisa preencher antes, já que só ela tem acesso aos sistemas onde esses objetos ficam guardados",
+            "Porque contexto, conhecimento, permissões e orçamento nêo aparecem em organograma e sêo os que mais ficam sem dono"
           ],
           "certa": 2,
           "ref": "passos",
-          "explica": "É neles que mora o risco que ninguém vê: dado de cliente saindo, ferramenta que apaga, custo sem dono. E quem decide sobre eles é o negócio, não só a TI."
+          "explica": "É neles que mora o risco que ninguém vê: dado de cliente saindo, ferramenta que apaga, custo sem dono. E quem decide sobre eles é o negócio, nêo só a TI."
         },
         {
           "p": "A Deloitte (Tech Trends 2026) chama os agentes de força de trabalho \"de silício\". Como usar isso?",
           "opcoes": [
-            "Como visão de consultoria que reforça a lógica: agente precisa de integração, autonomia graduada e supervisores preparados",
+            "Como visêo de consultoria que reforça a lógica: agente precisa de integraçêo, autonomia graduada e supervisores preparados",
             "Como prova medida de que agentes substituem pessoas, já que a consultoria acompanhou empresas que trocaram equipes inteiras por agentes",
             "Como norma que a empresa é obrigada a seguir"
           ],
           "certa": 0,
           "ref": "passos",
-          "explica": "É uma visão, não uma medição nem uma norma. Serve para mostrar à direção que integrar o agente e preparar quem supervisiona são tarefas de gestão."
+          "explica": "É uma visêo, nêo uma mediçêo nem uma norma. Serve para mostrar à direçêo que integrar o agente e preparar quem supervisiona sêo tarefas de gestêo."
         }
       ]
     },
@@ -307,7 +307,7 @@
         },
         {
           "t": "Invisíveis primeiro",
-          "texto": "Contexto, conhecimento, permissões e orçamento são os que ficam sem dono."
+          "texto": "Contexto, conhecimento, permissões e orçamento sêo os que ficam sem dono."
         },
         {
           "t": "Um curso por eixo",
@@ -320,7 +320,7 @@
       "titulo": "Para ir além",
       "links": [
         {
-          "t": "Área Gestão de IA: o gerente de 2027 e os indicadores de um agente",
+          "t": "Área Gestêo de IA: o gerente de 2027 e os indicadores de um agente",
           "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },

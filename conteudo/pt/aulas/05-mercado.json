@@ -5,8 +5,8 @@
   "titulo": "Como o mercado está se reorganizando",
   "titulo_curto": "Ler o mercado",
   "minutos": 20,
-  "lead": "McKinsey, Deloitte, Microsoft e Gartner publicam sobre a empresa agêntica quase todo mês, e esses números chegam à sua mesa em forma de decisão: cortar, contratar, prometer. Nesta aula você lê o que cada um diz e aprende a separar pesquisa, experiência declarada e previsão. No fim, o dono da Horizonte chega com um relatório, e é você quem responde.",
-  "objetivo": "ler um relatório de consultoria ou fornecedor e separar o que é pesquisa, o que é experiência declarada e o que é previsão.",
+  "lead": "McKinsey, Deloitte, Microsoft e Gartner publicam sobre a empresa agêntica quase todo mês, e esses números chegam à sua mesa em forma de decisêo: cortar, contratar, prometer. Nesta aula você lê o que cada um diz e aprende a separar pesquisa, experiência declarada e previsêo. No fim, o dono da Horizonte chega com um relatório, e é você quem responde.",
+  "objetivo": "ler um relatório de consultoria ou fornecedor e separar o que é pesquisa, o que é experiência declarada e o que é previsêo.",
   "competencias": [
     "ler-relatorio-com-criterio",
     "separar-fato-de-previsao",
@@ -14,13 +14,13 @@
   ],
   "aprende": [
     {
-      "t": "O que McKinsey, Deloitte, Microsoft e Gartner dizem sobre a gestão com agentes"
+      "t": "O que McKinsey, Deloitte, Microsoft e Gartner dizem sobre a gestêo com agentes"
     },
     {
-      "t": "As quatro perguntas da leitura crítica: quem publica, como mediu, é previsão, o que vale para mim"
+      "t": "As quatro perguntas da leitura crítica: quem publica, como mediu, é previsêo, o que vale para mim"
     },
     {
-      "t": "Por que tirar a gerência do organograma não tira o trabalho dela"
+      "t": "Por que tirar a gerência do organograma nêo tira o trabalho dela"
     },
     {
       "t": "Responder a um \"a McKinsey disse que...\" sem concordar nem brigar"
@@ -31,87 +31,87 @@
     {
       "tipo": "diagrama",
       "titulo": "A ficha de leitura em quatro perguntas",
-      "sub": "Antes de usar um número de relatório numa decisão, ele passa por estas quatro perguntas, nesta ordem. Clique em cada uma.",
+      "sub": "Antes de usar um número de relatório numa decisêo, ele passa por estas quatro perguntas, nesta ordem. Clique em cada uma.",
       "nos": [
         {
           "icone": "megafone",
           "titulo": "Quem publica",
           "sub": "e o que vende",
-          "detalhe": "Consultoria vende a transformação que descreve; fornecedor de tecnologia vende a solução do problema que mede. Isso não torna o relatório falso. Torna obrigatório perguntar o que ele não teria interesse em mostrar."
+          "detalhe": "Consultoria vende a transformaçêo que descreve; fornecedor de tecnologia vende a soluçêo do problema que mede. Isso nêo torna o relatório falso. Torna obrigatório perguntar o que ele nêo teria interesse em mostrar."
         },
         {
           "icone": "lupa",
           "titulo": "Como mediu",
           "sub": "pesquisa ou relato?",
-          "detalhe": "Pesquisa com amostra (quantas pessoas, onde, quando) é diferente de experiência declarada (o que a consultoria viu nos clientes dela) e de estudo de caso. Se o relatório não diz como mediu, o número vale como opinião."
+          "detalhe": "Pesquisa com amostra (quantas pessoas, onde, quando) é diferente de experiência declarada (o que a consultoria viu nos clientes dela) e de estudo de caso. Se o relatório nêo diz como mediu, o número vale como opiniêo."
         },
         {
           "icone": "calendario",
-          "titulo": "É previsão?",
+          "titulo": "É previsêo?",
           "sub": "feita quando, para quando",
-          "detalhe": "Previsão tem data de quando foi feita e prazo para acontecer. Uma previsão de 2024 sobre o fim de 2026 já pode ser conferida. Previsão citada como se fosse fato é o erro mais comum nas reuniões."
+          "detalhe": "Previsêo tem data de quando foi feita e prazo para acontecer. Uma previsêo de 2024 sobre o fim de 2026 já pode ser conferida. Previsêo citada como se fosse fato é o erro mais comum nas reuniões."
         },
         {
           "icone": "alvo",
           "titulo": "O que vale para mim",
-          "sub": "mapa, não prova",
+          "sub": "mapa, nêo prova",
           "forte": true,
           "detalhe": "O relatório é mapa: mostra para onde olhar. A prova é a medida da sua empresa. Termine toda leitura com uma frase: o que eu levo, e o que eu preciso medir aqui antes de decidir."
         }
       ],
-      "legenda": "Todos os fatos desta aula vêm do panorama de mercado de outubro de 2026 da formação, com data e fonte. O que só tinha fonte secundária ficou de fora."
+      "legenda": "Todos os fatos desta aula vêm do panorama de mercado de outubro de 2026 da formaçêo, com data e fonte. O que só tinha fonte secundária ficou de fora."
     },
     {
       "tipo": "passos",
-      "titulo": "Quatro molduras, quatro tipos de afirmação",
-      "sub": "Cada consultoria e fornecedor vende a sua moldura. Veja o que cada um diz e de que tipo é a afirmação.",
+      "titulo": "Quatro molduras, quatro tipos de afirmaçêo",
+      "sub": "Cada consultoria e fornecedor vende a sua moldura. Veja o que cada um diz e de que tipo é a afirmaçêo.",
       "passos": [
         {
           "titulo": "McKinsey",
           "sub": "experiência declarada",
           "texto": [
-            "A McKinsey descreve a \"agentic organization\" (2025–2026): equipes pequenas por resultado como unidade da organização, de 2 a 5 pessoas supervisionando de 50 a 100 agentes especializados, e responsabilidade desenhada desde o início (accountability by design). Diz também que a amplitude de controle pode estreitar no começo e alargar depois, com ferramentas de supervisão.",
-            "Tipo: experiência declarada da consultoria, não estudo medido. É o que ela observa e propõe aos clientes."
+            "A McKinsey descreve a \"agentic organization\" (2025–2026): equipes pequenas por resultado como unidade da organizaçêo, de 2 a 5 pessoas supervisionando de 50 a 100 agentes especializados, e responsabilidade desenhada desde o início (accountability by design). Diz também que a amplitude de controle pode estreitar no começo e alargar depois, com ferramentas de supervisêo.",
+            "Tipo: experiência declarada da consultoria, nêo estudo medido. É o que ela observa e propõe aos clientes."
           ],
           "exemplo": {
             "rot": "Ficha",
-            "texto": "Quem publica: consultoria que vende reorganização. Como mediu: relato. Previsão: não. O que levo: a unidade de gestão passa a ser a equipe por resultado."
+            "texto": "Quem publica: consultoria que vende reorganizaçêo. Como mediu: relato. Previsêo: nêo. O que levo: a unidade de gestêo passa a ser a equipe por resultado."
           }
         },
         {
           "titulo": "Deloitte",
-          "sub": "visão de consultoria",
+          "sub": "visêo de consultoria",
           "texto": [
-            "No Tech Trends 2026, a Deloitte trata agentes como força de trabalho \"de silício\": integração aos dados e à operação, autonomia graduada com gatilhos de supervisão humana e treino dos supervisores. No Human Capital Trends 2025, discute o futuro do gerente médio.",
-            "Tipo: visão de consultoria, com tendências e recomendações. Serve de vocabulário e de lista de verificação, não de número."
+            "No Tech Trends 2026, a Deloitte trata agentes como força de trabalho \"de silício\": integraçêo aos dados e à operaçêo, autonomia graduada com gatilhos de supervisêo humana e treino dos supervisores. No Human Capital Trends 2025, discute o futuro do gerente médio.",
+            "Tipo: visêo de consultoria, com tendências e recomendações. Serve de vocabulário e de lista de verificaçêo, nêo de número."
           ],
           "exemplo": {
             "rot": "Ficha",
-            "texto": "Quem publica: consultoria. Como mediu: tendências e casos. Previsão: em parte. O que levo: quem supervisiona agente também precisa ser treinado."
+            "texto": "Quem publica: consultoria. Como mediu: tendências e casos. Previsêo: em parte. O que levo: quem supervisiona agente também precisa ser treinado."
           }
         },
         {
           "titulo": "Microsoft",
           "sub": "pesquisa do fornecedor",
           "texto": [
-            "Work Trend Index 2026 (05/2026): 20 mil pessoas em 10 países. 16% são \"Frontier Professionals\", que usam agentes em fluxos de várias etapas; 58% fazem trabalho que não conseguiam há um ano (80% entre os Frontier); quando o gestor usa IA na frente da equipe, o valor percebido sobe 17 pontos.",
-            "Tipo: pesquisa com amostra, feita por quem vende a ferramenta. Uma análise do The Microsoft Cloud Blog (05/2026) lembra que esses números não devem sustentar sozinhos um business case."
+            "Work Trend Index 2026 (05/2026): 20 mil pessoas em 10 países. 16% sêo \"Frontier Professionals\", que usam agentes em fluxos de várias etapas; 58% fazem trabalho que nêo conseguiam há um ano (80% entre os Frontier); quando o gestor usa IA na frente da equipe, o valor percebido sobe 17 pontos.",
+            "Tipo: pesquisa com amostra, feita por quem vende a ferramenta. Uma análise do The Microsoft Cloud Blog (05/2026) lembra que esses números nêo devem sustentar sozinhos um business case."
           ],
           "exemplo": {
             "rot": "Ficha",
-            "texto": "Quem publica: fornecedor de IA. Como mediu: pesquisa de opinião com amostra grande. Previsão: não. O que levo: o gestor dar o exemplo pesa; o 58% não é da minha empresa."
+            "texto": "Quem publica: fornecedor de IA. Como mediu: pesquisa de opiniêo com amostra grande. Previsêo: nêo. O que levo: o gestor dar o exemplo pesa; o 58% nêo é da minha empresa."
           }
         },
         {
           "titulo": "Gartner",
-          "sub": "previsão",
+          "sub": "previsêo",
           "texto": [
-            "Previsão feita em outubro de 2024: até o fim de 2026, 1 em cada 5 organizações usará IA para achatar a estrutura e cortar mais da metade dos cargos de gerência média. Em 2026, no Hype Cycle de IA agêntica, o mesmo Gartner registrou que só 17% das empresas têm agentes em uso.",
-            "Tipo: previsão, com prazo que vence agora. Os críticos lembram que tirar a camada do organograma não elimina o trabalho que ela fazia: coordenar, revisar, formar quem chega. É aí que entra o gestor de agentes."
+            "Previsêo feita em outubro de 2024: até o fim de 2026, 1 em cada 5 organizações usará IA para achatar a estrutura e cortar mais da metade dos cargos de gerência média. Em 2026, no Hype Cycle de IA agêntica, o mesmo Gartner registrou que só 17% das empresas têm agentes em uso.",
+            "Tipo: previsêo, com prazo que vence agora. Os críticos lembram que tirar a camada do organograma nêo elimina o trabalho que ela fazia: coordenar, revisar, formar quem chega. É aí que entra o gestor de agentes."
           ],
           "exemplo": {
             "rot": "Ficha",
-            "texto": "Quem publica: consultoria de pesquisa. Como mediu: previsão de analistas. Previsão: sim, para o fim de 2026. O que levo: listar o trabalho da gerência antes de cortar a camada."
+            "texto": "Quem publica: consultoria de pesquisa. Como mediu: previsêo de analistas. Previsêo: sim, para o fim de 2026. O que levo: listar o trabalho da gerência antes de cortar a camada."
           }
         }
       ]
@@ -119,17 +119,17 @@
     {
       "tipo": "codigo",
       "titulo": "Modelo para copiar: ficha de leitura crítica",
-      "sub": "Uma ficha por relatório ou notícia que chega à sua mesa com cara de decisão. Leva dez minutos e evita uma reunião inteira de opinião contra opinião.",
+      "sub": "Uma ficha por relatório ou notícia que chega à sua mesa com cara de decisêo. Leva dez minutos e evita uma reuniêo inteira de opiniêo contra opiniêo.",
       "blocos": [
         {
           "rot": "Ficha de leitura crítica",
           "icone": "lupa",
-          "conteudo": "FICHA DE LEITURA CRÍTICA · <título do relatório> · <quem publica> · <data>\nChegou por: <quem trouxe e para justificar qual decisão>\n\n1. QUEM PUBLICA E O QUE VENDE\n   <consultoria / fornecedor / instituto / imprensa> · vende: <...>\n   O que não teria interesse em mostrar: <...>\n\n2. COMO MEDIU\n   [ ] pesquisa com amostra: <quantos, onde, quando, qual pergunta>\n   [ ] experiência declarada (o que viu nos clientes)\n   [ ] estudo de caso   [ ] opinião / coluna   [ ] não diz\n\n3. É PREVISÃO?\n   [ ] não   [ ] sim: feita em <data>, para <prazo>. Já dá para conferir? <sim/não>\n\n4. O NÚMERO QUE VAI SER USADO\n   \"<número e frase exata>\" · tipo: <pesquisa / relato / previsão / opinião>\n   Definição usada pelo relatório: <o que conta como \"usa\", \"integra\", \"adota\">\n\n5. O QUE VALE PARA MIM\n   O que eu levo (1 frase): <...>\n   O que preciso medir aqui antes de decidir: <medida, por quanto tempo, quem>"
+          "conteudo": "FICHA DE LEITURA CRÍTICA · <título do relatório> · <quem publica> · <data>\nChegou por: <quem trouxe e para justificar qual decisêo>\n\n1. QUEM PUBLICA E O QUE VENDE\n   <consultoria / fornecedor / instituto / imprensa> · vende: <...>\n   O que nêo teria interesse em mostrar: <...>\n\n2. COMO MEDIU\n   [ ] pesquisa com amostra: <quantos, onde, quando, qual pergunta>\n   [ ] experiência declarada (o que viu nos clientes)\n   [ ] estudo de caso   [ ] opiniêo / coluna   [ ] nêo diz\n\n3. É PREVISêO?\n   [ ] nêo   [ ] sim: feita em <data>, para <prazo>. Já dá para conferir? <sim/nêo>\n\n4. O NÚMERO QUE VAI SER USADO\n   \"<número e frase exata>\" · tipo: <pesquisa / relato / previsêo / opiniêo>\n   Definiçêo usada pelo relatório: <o que conta como \"usa\", \"integra\", \"adota\">\n\n5. O QUE VALE PARA MIM\n   O que eu levo (1 frase): <...>\n   O que preciso medir aqui antes de decidir: <medida, por quanto tempo, quem>"
         },
         {
-          "rot": "Prompt · separar fato de previsão",
+          "rot": "Prompt · separar fato de previsêo",
           "icone": "chat",
-          "conteudo": "Você é um analista cético. Vou colar um trecho de relatório de mercado.\nNão resuma e não opine sobre o assunto: classifique as afirmações.\n\nTrecho:\n\"\"\"<cole aqui>\"\"\"\n\nPara cada afirmação com número ou tendência:\n1. Diga se é pesquisa com amostra, experiência declarada, estudo de caso,\n   previsão ou opinião. Se o trecho não deixa claro, diga \"não informado\".\n2. Se for previsão, aponte quando foi feita e para quando.\n3. Aponte a definição usada (o que conta como \"adotar\", \"usar\", \"integrar\").\n4. Liste o que eu precisaria medir na minha empresa para ter o número\n   equivalente.\nNão invente dado que não esteja no trecho."
+          "conteudo": "Você é um analista cético. Vou colar um trecho de relatório de mercado.\nNêo resuma e nêo opine sobre o assunto: classifique as afirmações.\n\nTrecho:\n\"\"\"<cole aqui>\"\"\"\n\nPara cada afirmaçêo com número ou tendência:\n1. Diga se é pesquisa com amostra, experiência declarada, estudo de caso,\n   previsêo ou opiniêo. Se o trecho nêo deixa claro, diga \"nêo informado\".\n2. Se for previsêo, aponte quando foi feita e para quando.\n3. Aponte a definiçêo usada (o que conta como \"adotar\", \"usar\", \"integrar\").\n4. Liste o que eu precisaria medir na minha empresa para ter o número\n   equivalente.\nNêo invente dado que nêo esteja no trecho."
         }
       ],
       "saida": {
@@ -137,73 +137,73 @@
         "abas": [
           {
             "rot": "Ficha do WTI 2026 (exemplo)",
-            "html": "<p><b>Work Trend Index 2026</b> · Microsoft · 05/2026 · trazido pelo Carlos para ampliar a Hora para a cobrança (Horizonte, empresa fictícia de estudo)</p><ul><li><b>Quem publica:</b> fornecedor de IA, que vende a ferramenta cujo uso mede.</li><li><b>Como mediu:</b> pesquisa com 20 mil pessoas em 10 países.</li><li><b>Previsão:</b> não.</li><li><b>Número a ser usado:</b> \"58% fazem trabalho que não conseguiam há um ano\" · pesquisa de opinião, declarada pelos próprios respondentes.</li><li><b>O que levo:</b> o gestor que usa IA na frente da equipe muda a percepção de valor.</li><li><b>O que medir aqui:</b> duas semanas de pedidos aceitos sem correção e tempo do pedido ao faturamento, antes de ampliar a Hora; responsável, Patrícia.</li></ul>"
+            "html": "<p><b>Work Trend Index 2026</b> · Microsoft · 05/2026 · trazido pelo Carlos para ampliar a Hora para a cobrança (Horizonte, empresa fictícia de estudo)</p><ul><li><b>Quem publica:</b> fornecedor de IA, que vende a ferramenta cujo uso mede.</li><li><b>Como mediu:</b> pesquisa com 20 mil pessoas em 10 países.</li><li><b>Previsêo:</b> nêo.</li><li><b>Número a ser usado:</b> \"58% fazem trabalho que nêo conseguiam há um ano\" · pesquisa de opiniêo, declarada pelos próprios respondentes.</li><li><b>O que levo:</b> o gestor que usa IA na frente da equipe muda a percepçêo de valor.</li><li><b>O que medir aqui:</b> duas semanas de pedidos aceitos sem correçêo e tempo do pedido ao faturamento, antes de ampliar a Hora; responsável, Patrícia.</li></ul>"
           },
           {
             "rot": "Como conferir",
-            "html": "<ol><li>As cinco partes estão preenchidas; \"não diz\" também é resposta.</li><li>O número está entre aspas, igual ao relatório, com o tipo ao lado.</li><li>A última linha tem uma medida, um prazo e um nome.</li><li>Erro comum: ler só a manchete. A manchete quase nunca diz como o número foi medido.</li></ol>"
+            "html": "<ol><li>As cinco partes estêo preenchidas; \"nêo diz\" também é resposta.</li><li>O número está entre aspas, igual ao relatório, com o tipo ao lado.</li><li>A última linha tem uma medida, um prazo e um nome.</li><li>Erro comum: ler só a manchete. A manchete quase nunca diz como o número foi medido.</li></ol>"
           }
         ]
       }
     },
     {
       "tipo": "simconversa",
-      "titulo": "Simulação: o Carlos leu um relatório no fim de semana",
-      "sub": "Conversa simulada para treinar. O dono da Horizonte chega na segunda com números de relatório e uma decisão quase tomada. Você é a Patrícia.",
+      "titulo": "Simulaçêo: o Carlos leu um relatório no fim de semana",
+      "sub": "Conversa simulada para treinar. O dono da Horizonte chega na segunda com números de relatório e uma decisêo quase tomada. Você é a Patrícia.",
       "personagem": {
-        "nome": "Carlos · dono da Horizonte (simulação)",
+        "nome": "Carlos · dono da Horizonte (simulaçêo)",
         "papel": "Horizonte Distribuidora, empresa fictícia de estudo"
       },
       "inicio": "abre",
       "falas": {
         "abre": {
-          "cliente": "Patrícia, li no fim de semana. A McKinsey diz que de 2 a 5 pessoas vão supervisionar de 50 a 100 agentes. E o Gartner diz que 1 em cada 5 empresas vai cortar mais da metade da gerência até o fim de 2026. Estou pensando: em janeiro, a supervisão comercial vira a Hora. Faz sentido, né?",
+          "cliente": "Patrícia, li no fim de semana. A McKinsey diz que de 2 a 5 pessoas vêo supervisionar de 50 a 100 agentes. E o Gartner diz que 1 em cada 5 empresas vai cortar mais da metade da gerência até o fim de 2026. Estou pensando: em janeiro, a supervisêo comercial vira a Hora. Faz sentido, né?",
           "opcoes": [
             {
-              "t": "Faz sentido. São as maiores consultorias do mundo, eles sabem o que dizem.",
+              "t": "Faz sentido. Sêo as maiores consultorias do mundo, eles sabem o que dizem.",
               "vai": "fim-corte",
               "nota": 0,
-              "comenta": "Autoridade de quem publica não transforma previsão em fato. Você acabou de concordar com um corte baseado em dois números que ninguém mediu na Horizonte."
+              "comenta": "Autoridade de quem publica nêo transforma previsêo em fato. Você acabou de concordar com um corte baseado em dois números que ninguém mediu na Horizonte."
             },
             {
-              "t": "Acho que isso não vale para empresa pequena como a nossa.",
+              "t": "Acho que isso nêo vale para empresa pequena como a nossa.",
               "vai": "trabalho",
               "nota": 1,
-              "comenta": "Pode até ser verdade, mas você trocou um número por uma opinião. Mais forte é dizer o que cada número é e o que ele não mede."
+              "comenta": "Pode até ser verdade, mas você trocou um número por uma opiniêo. Mais forte é dizer o que cada número é e o que ele nêo mede."
             },
             {
-              "t": "Antes de decidir, vale ver o que cada número é. O da McKinsey é experiência declarada da consultoria, não estudo medido. O do Gartner é uma previsão feita em outubro de 2024. Nenhum dos dois mediu a Horizonte.",
+              "t": "Antes de decidir, vale ver o que cada número é. O da McKinsey é experiência declarada da consultoria, nêo estudo medido. O do Gartner é uma previsêo feita em outubro de 2024. Nenhum dos dois mediu a Horizonte.",
               "vai": "trabalho",
               "nota": 2,
-              "comenta": "Você não discordou do Carlos: separou o tipo de cada afirmação. É o primeiro passo da leitura crítica, e abre espaço para a conversa seguinte."
+              "comenta": "Você nêo discordou do Carlos: separou o tipo de cada afirmaçêo. É o primeiro passo da leitura crítica, e abre espaço para a conversa seguinte."
             }
           ]
         },
         "trabalho": {
-          "cliente": "Tá bom, não é medida. Mas se as grandes estão indo para lá, alguma coisa vai acontecer. Me diz: o que a supervisão comercial faz hoje que a Hora não faria?",
+          "cliente": "Tá bom, nêo é medida. Mas se as grandes estêo indo para lá, alguma coisa vai acontecer. Me diz: o que a supervisêo comercial faz hoje que a Hora nêo faria?",
           "opcoes": [
             {
               "t": "Sinceramente, nada. Mas é bom ter alguém de olho.",
               "vai": "numero",
               "nota": 0,
-              "comenta": "Se nem você consegue dizer o que a supervisão faz, o corte parece lógico. Os críticos da previsão lembram justamente o contrário: tirar a camada não elimina o trabalho dela."
+              "comenta": "Se nem você consegue dizer o que a supervisêo faz, o corte parece lógico. Os críticos da previsêo lembram justamente o contrário: tirar a camada nêo elimina o trabalho dela."
             },
             {
-              "t": "A Hora erra muito, não dá para confiar nela.",
+              "t": "A Hora erra muito, nêo dá para confiar nela.",
               "vai": "numero",
               "nota": 1,
-              "comenta": "Pode ser, mas sem medida é opinião contra opinião. O painel não tem ponto de partida para provar nem que ela erra, nem que acerta."
+              "comenta": "Pode ser, mas sem medida é opiniêo contra opiniêo. O painel nêo tem ponto de partida para provar nem que ela erra, nem que acerta."
             },
             {
-              "t": "Eu decido os descontos de 5% a 10%, aprovo os pedidos acima de R$ 5 mil, cuido da fila de exceções e estou formando a Juliana para decidir as exceções do atendimento. Esse trabalho não some se a camada sair do organograma.",
+              "t": "Eu decido os descontos de 5% a 10%, aprovo os pedidos acima de R$ 5 mil, cuido da fila de exceções e estou formando a Juliana para decidir as exceções do atendimento. Esse trabalho nêo some se a camada sair do organograma.",
               "vai": "numero",
               "nota": 2,
-              "comenta": "Você listou o trabalho que fica: alçada, aprovação, exceções e formação de gente. É o argumento dos críticos do achatamento, agora com o exemplo da casa."
+              "comenta": "Você listou o trabalho que fica: alçada, aprovaçêo, exceções e formaçêo de gente. É o argumento dos críticos do achatamento, agora com o exemplo da casa."
             }
           ]
         },
         "numero": {
-          "cliente": "Faz sentido. Última coisa: o relatório da Microsoft diz que 58% das pessoas fazem um trabalho que não conseguiam fazer há um ano. Posso pôr no plano que vamos ganhar isso com a Hora?",
+          "cliente": "Faz sentido. Última coisa: o relatório da Microsoft diz que 58% das pessoas fazem um trabalho que nêo conseguiam fazer há um ano. Posso pôr no plano que vamos ganhar isso com a Hora?",
           "opcoes": [
             {
               "t": "Pode, está no relatório.",
@@ -215,33 +215,33 @@
               "t": "Pomos a metade, 29%, para ser conservador.",
               "vai": "fim-numero",
               "nota": 1,
-              "comenta": "Cortar pela metade parece prudente, mas é um número inventado em cima de outro que não é da Horizonte. Conservador seria medir."
+              "comenta": "Cortar pela metade parece prudente, mas é um número inventado em cima de outro que nêo é da Horizonte. Conservador seria medir."
             },
             {
-              "t": "É pesquisa do próprio fornecedor, com 20 mil pessoas em 10 países: serve de mapa, não de prova. Proponho medir o nosso: duas semanas de linha de base do pedido antes de decidir sobre a cobrança.",
+              "t": "É pesquisa do próprio fornecedor, com 20 mil pessoas em 10 países: serve de mapa, nêo de prova. Proponho medir o nosso: duas semanas de linha de base do pedido antes de decidir sobre a cobrança.",
               "vai": "fim-bom",
               "nota": 2,
-              "comenta": "Você usou o relatório como mapa e propôs a prova que falta: a medida da própria empresa antes da próxima decisão."
+              "comenta": "Você usou o relatório como mapa e propôs a prova que falta: a medida da própria empresa antes da próxima decisêo."
             }
           ]
         },
         "fim-corte": {
           "fim": true,
           "titulo": "Corte aprovado com número dos outros",
-          "texto": "Em janeiro a supervisão sai e a fila de exceções fica sem dono. Nenhum dos dois números mediu a Horizonte: um é experiência declarada, o outro é previsão. Recomece e separe o tipo de cada afirmação antes de concordar."
+          "texto": "Em janeiro a supervisêo sai e a fila de exceções fica sem dono. Nenhum dos dois números mediu a Horizonte: um é experiência declarada, o outro é previsêo. Recomece e separe o tipo de cada afirmaçêo antes de concordar."
         },
         "fim-numero": {
           "fim": true,
           "titulo": "Plano com promessa emprestada",
-          "texto": "O plano saiu com um ganho tirado de pesquisa de fornecedor, não da Horizonte. Em novembro, ninguém vai conseguir dizer se a Hora entregou. Faltou propor a medida da casa."
+          "texto": "O plano saiu com um ganho tirado de pesquisa de fornecedor, nêo da Horizonte. Em novembro, ninguém vai conseguir dizer se a Hora entregou. Faltou propor a medida da casa."
         },
         "fim-bom": {
           "fim": true,
           "titulo": "Mapa lido, prova pedida",
-          "texto": "O Carlos topou: duas semanas de linha de base antes de decidir sobre a cobrança. Você separou experiência declarada, previsão e pesquisa de fornecedor, defendeu o trabalho que fica com a supervisão e pediu a medida que faltava."
+          "texto": "O Carlos topou: duas semanas de linha de base antes de decidir sobre a cobrança. Você separou experiência declarada, previsêo e pesquisa de fornecedor, defendeu o trabalho que fica com a supervisêo e pediu a medida que faltava."
         }
       },
-      "licao": "Relatório de consultoria e de fornecedor é mapa, não prova. Antes de usar um número, diga quem publicou, como mediu e se é previsão. Depois, meça na sua empresa."
+      "licao": "Relatório de consultoria e de fornecedor é mapa, nêo prova. Antes de usar um número, diga quem publicou, como mediu e se é previsêo. Depois, meça na sua empresa."
     },
     {
       "tipo": "pratica",
@@ -252,66 +252,66 @@
           "id": "e1",
           "titulo": "1 · A conversa com o Carlos",
           "min": "10 min",
-          "texto": "Faça a simulação acima. Se não chegar ao placar máximo, leia os comentários, recomece e escolha de novo. Anote, para cada número que o Carlos trouxe, o tipo de afirmação.",
-          "pronto": "você chegou a 6 de 6 pontos e tem anotado o tipo dos três números: experiência declarada (McKinsey), previsão de out/2024 (Gartner) e pesquisa do fornecedor (Microsoft)."
+          "texto": "Faça a simulaçêo acima. Se nêo chegar ao placar máximo, leia os comentários, recomece e escolha de novo. Anote, para cada número que o Carlos trouxe, o tipo de afirmaçêo.",
+          "pronto": "você chegou a 6 de 6 pontos e tem anotado o tipo dos três números: experiência declarada (McKinsey), previsêo de out/2024 (Gartner) e pesquisa do fornecedor (Microsoft)."
         },
         {
           "id": "e2",
           "titulo": "2 · A ficha de um relatório",
           "min": "25 min",
           "texto": "Escolha um relatório, notícia ou post que tenha chegado à sua empresa citando número de IA, ou um dos quatro desta aula. Preencha a ficha de leitura crítica e rode o prompt sobre o trecho principal. Compare o que você classificou com o que o prompt apontou.",
-          "pronto": "a ficha tem as cinco partes preenchidas, o número entre aspas com o tipo ao lado, a definição usada pelo relatório e a última linha com uma medida, um prazo e um nome."
+          "pronto": "a ficha tem as cinco partes preenchidas, o número entre aspas com o tipo ao lado, a definiçêo usada pelo relatório e a última linha com uma medida, um prazo e um nome."
         }
       ]
     },
     {
       "tipo": "quiz",
       "titulo": "Teste rápido",
-      "sub": "5 perguntas. A explicação aparece depois da sua tentativa.",
+      "sub": "5 perguntas. A explicaçêo aparece depois da sua tentativa.",
       "perguntas": [
         {
-          "p": "\"De 2 a 5 pessoas supervisionando de 50 a 100 agentes\" (McKinsey) é que tipo de afirmação?",
+          "p": "\"De 2 a 5 pessoas supervisionando de 50 a 100 agentes\" (McKinsey) é que tipo de afirmaçêo?",
           "opcoes": [
             "Pesquisa com amostra",
-            "Previsão com prazo",
+            "Previsêo com prazo",
             "Experiência declarada da consultoria"
           ],
           "certa": 2,
           "ref": "passos",
-          "explica": "É o que a consultoria observa e propõe a partir dos clientes dela, não um estudo medido. Serve para entender a direção, não para dimensionar a sua equipe."
+          "explica": "É o que a consultoria observa e propõe a partir dos clientes dela, nêo um estudo medido. Serve para entender a direçêo, nêo para dimensionar a sua equipe."
         },
         {
-          "p": "A previsão do Gartner sobre cortar mais da metade da gerência média foi feita quando, e para quando?",
+          "p": "A previsêo do Gartner sobre cortar mais da metade da gerência média foi feita quando, e para quando?",
           "opcoes": [
             "Em outubro de 2024, para o fim de 2026",
             "Em 2026, para 2030",
-            "Não tem data"
+            "Nêo tem data"
           ],
           "certa": 0,
           "ref": "passos",
-          "explica": "Previsão de out/2024 com prazo no fim de 2026, ou seja, já dá para conferir. E diz \"1 em cada 5 organizações\", não todas."
+          "explica": "Previsêo de out/2024 com prazo no fim de 2026, ou seja, já dá para conferir. E diz \"1 em cada 5 organizações\", nêo todas."
         },
         {
           "p": "Por que um número do Work Trend Index merece cuidado extra antes de entrar num plano?",
           "opcoes": [
-            "Porque a amostra é pequena demais: a pesquisa ouviu poucas empresas, em poucos países, e por isso o número não vale para o mercado brasileiro",
-            "Porque é pesquisa feita por quem vende a ferramenta, com outras empresas e outra pergunta; serve de mapa, não de prova do seu caso",
-            "Porque a Microsoft não publica pesquisas"
+            "Porque a amostra é pequena demais: a pesquisa ouviu poucas empresas, em poucos países, e por isso o número nêo vale para o mercado brasileiro",
+            "Porque é pesquisa feita por quem vende a ferramenta, com outras empresas e outra pergunta; serve de mapa, nêo de prova do seu caso",
+            "Porque a Microsoft nêo publica pesquisas"
           ],
           "certa": 1,
           "ref": "passos",
-          "explica": "A amostra é grande (20 mil pessoas), mas o publicador vende a solução do que mede e o número não é da sua empresa. Uma análise publicada no The Microsoft Cloud Blog (05/2026) alerta para não usá-lo sozinho num business case."
+          "explica": "A amostra é grande (20 mil pessoas), mas o publicador vende a soluçêo do que mede e o número nêo é da sua empresa. Uma análise publicada no The Microsoft Cloud Blog (05/2026) alerta para nêo usá-lo sozinho num business case."
         },
         {
           "p": "Qual é o argumento dos críticos do \"achatamento\" da gerência?",
           "opcoes": [
-            "A IA não funciona",
-            "Gerente médio é insubstituível por lei, porque a legislação trabalhista exige uma chefia humana entre a diretoria e a equipe",
-            "Tirar a camada do organograma não elimina o trabalho dela: coordenar, revisar, formar quem chega"
+            "A IA nêo funciona",
+            "Gerente médio é insubstituível por lei, porque a legislaçêo trabalhista exige uma chefia humana entre a diretoria e a equipe",
+            "Tirar a camada do organograma nêo elimina o trabalho dela: coordenar, revisar, formar quem chega"
           ],
           "certa": 2,
           "ref": "passos",
-          "explica": "O trabalho de coordenação, revisão e formação continua existindo. Muda quem faz e como; é aí que entra o gestor de agentes."
+          "explica": "O trabalho de coordenaçêo, revisêo e formaçêo continua existindo. Muda quem faz e como; é aí que entra o gestor de agentes."
         },
         {
           "p": "Qual é a última pergunta da ficha de leitura crítica?",
@@ -332,7 +332,7 @@
       "itens": [
         {
           "t": "Quatro perguntas",
-          "texto": "Quem publica, como mediu, é previsão, o que vale para mim."
+          "texto": "Quem publica, como mediu, é previsêo, o que vale para mim."
         },
         {
           "t": "Tipos diferentes",
@@ -340,10 +340,10 @@
         },
         {
           "t": "O trabalho fica",
-          "texto": "Cortar a camada não corta coordenar, revisar e formar."
+          "texto": "Cortar a camada nêo corta coordenar, revisar e formar."
         },
         {
-          "t": "Mapa, não prova",
+          "t": "Mapa, nêo prova",
           "texto": "Toda leitura termina numa medida da sua empresa."
         }
       ]
@@ -363,7 +363,7 @@
           "icone": "lupa"
         },
         {
-          "t": "Área Gestão de IA: a tese e o gerente de 2027",
+          "t": "Área Gestêo de IA: a tese e o gerente de 2027",
           "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }
