@@ -157,7 +157,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "A Horizonte para treinar a contagem; a sua empresa para valer.",
-      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/ de TI e pesquisa interna</a> e <a href=\"https://linnoff88-dev.github.io/ de atendimento</a> (empresa fictícia de estudo).",
+      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ de TI e pesquisa interna</a> e <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ de atendimento</a> (empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -275,7 +275,7 @@
         },
         {
           "t": "Laboratório Horizonte: inventário de TI e pesquisa interna (empresa fictícia de estudo)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "lista"
         }
       ]

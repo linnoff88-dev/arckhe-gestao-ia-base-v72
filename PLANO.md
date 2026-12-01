@@ -5,7 +5,7 @@ Curso G0 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro
 Responde quatro perguntas: o que mudou, o que é gerenciar agentes, como o mercado está se ajustando e por onde eu começo.
 
 **Aluno:** gestor de área, dono de PME, líder de operações, RH. Nêo programa: administra.
-**Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/ empresa fictícia de estudo, 40 pessoas, produtos de limpeza, interior de SP). O aluno é a **Patrícia Lima, gerente comercial**, que recebeu a **Hora** (agente de vendas no WhatsApp). Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono). Processo condutor: pedido que chega pelo WhatsApp até o faturamento.
+**Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ empresa fictícia de estudo, 40 pessoas, produtos de limpeza, interior de SP). O aluno é a **Patrícia Lima, gerente comercial**, que recebeu a **Hora** (agente de vendas no WhatsApp). Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono). Processo condutor: pedido que chega pelo WhatsApp até o faturamento.
 **Falhas do lab como problemas de gestêo (no G0, só apresentadas; o tratamento é nos outros cursos):** F12 IA na sombra (aulas 1, 3, 6), F11 painel sem linha de base (aulas 5 e 8), F5/F7 desconto e pedido grande sem alçada (aulas 2 e 3), F9 MCP sem aprovaçêo e F10 dado de cliente para serviço estrangeiro (aula 3, objeto "Permissões"/"Contexto").
 **Prática dupla:** e1 na Horizonte (treino), e2 no seu processo ou na sua carreira (para valer).
 
@@ -57,7 +57,7 @@ Somas (conferidas à mêo): melhor caminho 2 + 2 + 2 = **6** (`fim-bom`). `fim-c
 - Aula 8: painel "O que mudou" com fatos datados, enquadrado na escolha do primeiro processo (nêo copia as 4 abas do G3).
 
 ## Página inicial
-- `inicio.cursos`: os 6 cursos na ordem sugerida **G0 → G2 → G3 → G4 → G1 → G5** (G1 pode vir em paralelo; quem é de RH entra por ele). Cartões: G0 = capa própria; G2, G3 e G4 = capas reais dos cursos publicados (copiadas de `https://linnoff88-dev.github.io/ em 19/10, porque o motor só aceita `img` local); G1 e G5 = recortes das fotos deste curso até terem capa.
+- `inicio.cursos`: os 6 cursos na ordem sugerida **G0 → G2 → G3 → G4 → G1 → G5** (G1 pode vir em paralelo; quem é de RH entra por ele). Cartões: G0 = capa própria; G2, G3 e G4 = capas reais dos cursos publicados (copiadas de `https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ em 19/10, porque o motor só aceita `img` local); G1 e G5 = recortes das fotos deste curso até terem capa.
 - Links para G1 e G5 dêo 404 até serem publicados (esperado).
 
 ## Revisêo independente (19/10/2026)

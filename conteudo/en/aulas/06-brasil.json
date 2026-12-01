@@ -157,7 +157,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Horizonte to practice counting; your own company for real.",
-      "fonte": "Lab materials: <a href=\"https://linnoff88-dev.github.io/ inventory and internal survey</a> and <a href=\"https://linnoff88-dev.github.io/ service summary</a> (fictional study company).",
+      "fonte": "Lab materials: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ inventory and internal survey</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ service summary</a> (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -275,7 +275,7 @@
         },
         {
           "t": "Horizonte Lab: IT inventory and internal survey (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "lista"
         }
       ]

@@ -224,7 +224,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "O mapa da Horizonte para treinar; o da sua área para valer.",
-      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/ de TI</a>, <a href=\"https://linnoff88-dev.github.io/ de atendimento</a> e <a href=\"https://linnoff88-dev.github.io/ de e-mail</a> (empresa fictícia de estudo).",
+      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ de TI</a>, <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ de atendimento</a> e <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ de e-mail</a> (empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -326,12 +326,12 @@
         },
         {
           "t": "Laboratório Horizonte: resumo de atendimento (F10, empresa fictícia de estudo)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "chat"
         },
         {
           "t": "Laboratório Horizonte: assistente de e-mail com enviar e apagar (F9)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "enviar"
         }
       ]

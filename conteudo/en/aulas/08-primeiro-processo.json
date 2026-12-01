@@ -322,7 +322,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "The Horizonte sheet is for practicing the rubric; the one for your process is the one that counts.",
-      "fonte": "Lab piece: <a href=\"https://linnoff88-dev.github.io/ dashboard</a> (made-up numbers; fictional study company).",
+      "fonte": "Lab piece: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ dashboard</a> (made-up numbers; fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -435,12 +435,12 @@
       "links": [
         {
           "t": "Course G3 · Agents: hire, delegate and supervise (published)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "usuario"
         },
         {
           "t": "Course G2 · Processes: a process is not sacred",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "fila"
         },
         {

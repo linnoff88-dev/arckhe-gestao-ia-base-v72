@@ -180,7 +180,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "First assess Patrícia, to calibrate the ruler. Then assess yourself.",
-      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/ agent</a> and <a href=\"https://linnoff88-dev.github.io/ dashboard</a> (fictional study company).",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ agent</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ dashboard</a> (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -282,12 +282,12 @@
         },
         {
           "t": "Course G3 · Agents (delegation and orchestration), already published",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "usuario"
         },
         {
           "t": "Horizonte Lab: Hora dashboard (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "grafico"
         }
       ]

@@ -198,7 +198,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "First at Horizonte, to practice. Then in your area, for real.",
-      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/ inventory and internal survey</a> and <a href=\"https://linnoff88-dev.github.io/ dashboard</a> (fictional study company).",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ inventory and internal survey</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ dashboard</a> (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -317,12 +317,12 @@
         },
         {
           "t": "Video: the area in 9 minutes, with script",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "video"
         },
         {
           "t": "Horizonte Lab: IT inventory and internal survey (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "lista"
         }
       ]

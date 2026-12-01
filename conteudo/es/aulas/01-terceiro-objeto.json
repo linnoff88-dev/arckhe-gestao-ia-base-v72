@@ -198,7 +198,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "Primero en Horizonte, para entrenar. Después en tu área, en serio.",
-      "fonte": "Piezas del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de TI y encuesta interna</a> y <a href=\"https://linnoff88-dev.github.io/ de Hora</a> (empresa ficticia de estudio).",
+      "fonte": "Piezas del laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ de TI y encuesta interna</a> y <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ de Hora</a> (empresa ficticia de estudio).",
       "exercicios": [
         {
           "id": "e1",
@@ -317,12 +317,12 @@
         },
         {
           "t": "Video: el área en 9 minutos, con guion",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "video"
         },
         {
           "t": "Laboratorio Horizonte: inventario de TI y encuesta interna (empresa ficticia de estudio)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "lista"
         }
       ]

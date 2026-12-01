@@ -224,7 +224,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Horizonte's map is for practice; your area's map is for real.",
-      "fonte": "Lab materials: <a href=\"https://linnoff88-dev.github.io/ inventory</a>, <a href=\"https://linnoff88-dev.github.io/ summary</a> and <a href=\"https://linnoff88-dev.github.io/ assistant</a> (fictional study company).",
+      "fonte": "Lab materials: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ inventory</a>, <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ summary</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/ assistant</a> (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -326,12 +326,12 @@
         },
         {
           "t": "Horizonte Lab: customer service summary (F10, fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "chat"
         },
         {
           "t": "Horizonte Lab: email assistant with send and delete (F9)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "enviar"
         }
       ]
