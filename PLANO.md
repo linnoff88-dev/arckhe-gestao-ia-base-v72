@@ -1,6 +1,6 @@
 # PLANO — G0 · A empresa agêntica e o gestor de 2027 (v7.2)
 
-Curso G0 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro/gestao-ia/), **porta de entrada** da formaçêo e o curso que mais trata de mercado. Contrato: tabela G0 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `~/projetos/gestao-ia-agentes-v72` (estrutura de aula, política fictícia da Horizonte, convenções). Competência da área: **1 Estratégia** (módulos 1 e 2 da área).
+Curso G0 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ AI/gestao-ia/), **porta de entrada** da formaçêo e o curso que mais trata de mercado. Contrato: tabela G0 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `~/projetos/gestao-ia-agentes-v72` (estrutura de aula, política fictícia da Horizonte, convenções). Competência da área: **1 Estratégia** (módulos 1 e 2 da área).
 
 Responde quatro perguntas: o que mudou, o que é gerenciar agentes, como o mercado está se ajustando e por onde eu começo.
 
@@ -36,7 +36,7 @@ Responde quatro perguntas: o que mudou, o que é gerenciar agentes, como o merca
 | 7 | `carreira` | Carreira: quem está se ajustando e como | escolher o seu movimento de carreira e avaliar uma certificaçêo externa pelo que ela cobre e exige antes de decidir | 4 movimentos (gerente → gestor híbrido; júnior → supervisor; RH → pessoas e agentes; TI → identidade e permissêo) | e1 movimentos de 3 pessoas da Horizonte (Patrícia, Juliana, Rafael) + 1 certificaçêo avaliada para cada um que precisa; e2 plano de 90 dias com 3 marcos datados e 1 certificaçêo externa avaliada (sim/nêo e por quê) | **vídeo `gestor-de-agentes`** · quadro de certificações (AIGP, AAISM, AAIR [só fonte secundária], ISO/IEC 42001, credenciais de fornecedor, cursos brasileiros, ARCKHÉ "Gestor de IA" de qualificaçêo) |
 | 8 | `primeiro-processo` | Seu primeiro diagnóstico + O que mudou | escolher o primeiro processo a gerir com agentes, com dono, volume e medida de hoje, e o curso seguinte da formaçêo | escolha do primeiro processo: candidatos → 3 filtros → dono → medida de hoje → curso seguinte | e1 ficha "meu primeiro processo" da Horizonte (pedido WhatsApp → faturamento, com a linha de base que falta); e2 a sua ficha; e3 plano datado (gerador) | "O que mudou" (out/2026, painel do trimestre), `mapa` (4 degraus) + `gerador` |
 
-Rodapé da aula 8 (seçêo `texto` "Certificaçêo"): "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ.pro. Nêo é certificaçêo profissional regulada."
+Rodapé da aula 8 (seçêo `texto` "Certificaçêo"): "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ AI. Nêo é certificaçêo profissional regulada."
 
 ## A simconversa da aula 5 — "o Carlos leu um relatório"
 
