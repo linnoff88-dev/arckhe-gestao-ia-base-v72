@@ -5,8 +5,8 @@
   "titulo": "As 8 competências do gestor de IA",
   "titulo_curto": "As 8 competências",
   "minutos": 18,
-  "lead": "Estratégia, arquitetura do trabalho, delegaçêo, orquestraçêo, governança, economia, avaliaçêo e evoluçêo. As quatro primeiras decidem o que o agente vai fazer; as quatro últimas, se ele continua fazendo. Nesta aula você se dá uma nota de 0 a 3 em cada uma, com uma evidência por nota, e escolhe por qual curso da formaçêo seguir.",
-  "objetivo": "medir-se de 0 a 3 nas 8 competências do gestor de IA, com uma evidência para cada nota, e escolher o próximo curso da formaçêo.",
+  "lead": "Estratégia, arquitetura do trabalho, delegação, orquestração, governança, economia, avaliação e evolução. As quatro primeiras decidem o que o agente vai fazer; as quatro últimas, se ele continua fazendo. Nesta aula você se dá uma nota de 0 a 3 em cada uma, com uma evidência por nota, e escolhe por qual curso da formação seguir.",
+  "objetivo": "medir-se de 0 a 3 nas 8 competências do gestor de IA, com uma evidência para cada nota, e escolher o próximo curso da formação.",
   "competencias": [
     "autoavaliar-competencias-com-evidencia",
     "priorizar-por-risco",
@@ -23,7 +23,7 @@
       "t": "Dar uma nota de 0 a 3 que se sustenta com evidência"
     },
     {
-      "t": "Escolher o próximo curso pelo risco, nêo pela curiosidade"
+      "t": "Escolher o próximo curso pelo risco, não pela curiosidade"
     }
   ],
   "hero_alt": "Uma gerente, sozinha à mesa no começo da manhê, preenche à caneta uma grade de quadrados vazios, com uma caneca de café ao lado.",
@@ -39,24 +39,24 @@
           "icone": "alvo",
           "titulo": "Estratégia",
           "sub": "resultado",
-          "detalhe": "Pergunta: qual resultado queremos? Primeiro o resultado, depois a ferramenta. Nêo começar pelo modelo nem pela plataforma. É a competência deste curso (G0): saber o que se quer antes de ligar qualquer coisa."
+          "detalhe": "Pergunta: qual resultado queremos? Primeiro o resultado, depois a ferramenta. Não começar pelo modelo nem pela plataforma. É a competência deste curso (G0): saber o que se quer antes de ligar qualquer coisa."
         },
         {
           "icone": "fila",
           "titulo": "Arquitetura",
           "sub": "redesenho",
-          "detalhe": "Pergunta: esse processo deveria existir assim? Arquitetura do trabalho: eliminar, simplificar, redesenhar e só entêo automatizar. Etapa por etapa, decidir o que é pessoa, agente, automaçêo simples ou nada. É o curso G2."
+          "detalhe": "Pergunta: esse processo deveria existir assim? Arquitetura do trabalho: eliminar, simplificar, redesenhar e só então automatizar. Etapa por etapa, decidir o que é pessoa, agente, automação simples ou nada. É o curso G2."
         },
         {
           "icone": "enviar",
-          "titulo": "Delegaçêo",
+          "titulo": "Delegação",
           "sub": "entrega",
-          "detalhe": "Pergunta: o que exatamente eu entrego ao agente? Objetivo, responsabilidade, contexto, ferramentas, prazo e evidência de conclusêo. Delegar é entregar ao agente um trabalho que ele consegue terminar e você consegue conferir. É o curso G3."
+          "detalhe": "Pergunta: o que exatamente eu entrego ao agente? Objetivo, responsabilidade, contexto, ferramentas, prazo e evidência de conclusão. Delegar é entregar ao agente um trabalho que ele consegue terminar e você consegue conferir. É o curso G3."
         },
         {
           "icone": "camadas",
-          "titulo": "Orquestraçêo",
-          "sub": "combinaçêo",
+          "titulo": "Orquestração",
+          "sub": "combinação",
           "detalhe": "Pergunta: um agente ou vários? Um agente ou vários, em série ou em paralelo, com pessoa no meio, agente supervisor ou revisor. Separar só quando há sinal para isso. Também no curso G3."
         },
         {
@@ -69,27 +69,27 @@
           "icone": "grafico",
           "titulo": "Economia",
           "sub": "custo",
-          "detalhe": "Pergunta: quanto custa o resultado? Modelo, tokens, tempo, infraestrutura: custo por execuçêo, por tarefa e por resultado. Um agente barato que erra e precisa de duas tentativas custou o dobro da tabela. É o curso G4."
+          "detalhe": "Pergunta: quanto custa o resultado? Modelo, tokens, tempo, infraestrutura: custo por execução, por tarefa e por resultado. Um agente barato que erra e precisa de duas tentativas custou o dobro da tabela. É o curso G4."
         },
         {
           "icone": "lupa",
-          "titulo": "Avaliaçêo",
-          "sub": "comparaçêo",
-          "detalhe": "Pergunta: está bom, comparado a quê? Qualidade, tempo, custo, falhas, retrabalho, autonomia, intervençêo humana e resultado comercial, sempre comparados a um ponto de partida. Agente tem avaliaçêo de desempenho. É o curso G5."
+          "titulo": "Avaliação",
+          "sub": "comparação",
+          "detalhe": "Pergunta: está bom, comparado a quê? Qualidade, tempo, custo, falhas, retrabalho, autonomia, intervenção humana e resultado comercial, sempre comparados a um ponto de partida. Agente tem avaliação de desempenho. É o curso G5."
         },
         {
           "icone": "relogio",
-          "titulo": "Evoluçêo",
+          "titulo": "Evolução",
           "sub": "aprendizado",
           "detalhe": "Pergunta: o que aprendemos? A empresa deixa de perguntar só \"a tarefa terminou?\" e passa a perguntar o que aprendeu com ela. Melhoria testada é promovida; a que piorou é revertida. É o LOOP-R, no curso G5."
         }
       ],
       "rolagem_fim": {
         "titulo": "As oito juntas",
-        "texto": "Estratégia, arquitetura, delegaçêo e orquestraçêo decidem o que o agente vai fazer. Governança, economia, avaliaçêo e evoluçêo decidem se ele continua fazendo. Pessoas, que nêo aparece como competência, tem curso próprio: o G1.",
+        "texto": "Estratégia, arquitetura, delegação e orquestração decidem o que o agente vai fazer. Governança, economia, avaliação e evolução decidem se ele continua fazendo. Pessoas, que não aparece como competência, tem curso próprio: o G1.",
         "curto": "Quatro decidem o que faz; quatro, se continua."
       },
-      "legenda": "As 8 competências sêo da área Gestêo de IA do ARCKHÉ. A escala de 0 a 3 é um instrumento deste curso, para conversa e escolha de trilha, nêo uma prova."
+      "legenda": "As 8 competências são da área Gestão de IA do ARCKHÉ. A escala de 0 a 3 é um instrumento deste curso, para conversa e escolha de trilha, não uma prova."
     },
     {
       "tipo": "passos",
@@ -98,26 +98,26 @@
       "passos": [
         {
           "titulo": "A escala de 0 a 3",
-          "sub": "fazer, nêo saber",
+          "sub": "fazer, não saber",
           "texto": [
-            "0: nunca fiz e nêo sei por onde começar. 1: entendo a pergunta, mas ainda nêo apliquei. 2: já fiz pelo menos uma vez, e tenho o arquivo ou o registro. 3: faço como rotina e consigo ensinar alguém.",
-            "A escala mede o que você faz, nêo o que você leu. Ter assistido a um vídeo sobre governança é 1; ter uma lista de permissões revisada é 2."
+            "0: nunca fiz e não sei por onde começar. 1: entendo a pergunta, mas ainda não apliquei. 2: já fiz pelo menos uma vez, e tenho o arquivo ou o registro. 3: faço como rotina e consigo ensinar alguém.",
+            "A escala mede o que você faz, não o que você leu. Ter assistido a um vídeo sobre governança é 1; ter uma lista de permissões revisada é 2."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "A Patrícia sabe que a Hora deveria ter um teto de desconto (nota 1 em governança), mas o teto ainda nêo existe na ferramenta."
+            "texto": "A Patrícia sabe que a Hora deveria ter um teto de desconto (nota 1 em governança), mas o teto ainda não existe na ferramenta."
           }
         },
         {
           "titulo": "Uma evidência por nota",
           "sub": "sem ela, a nota cai",
           "texto": [
-            "Para cada nota 2 ou 3, escreva a evidência: um arquivo, um registro, uma decisêo com data. Se nêo houver evidência, a nota é 1. Parece rígido, e é: a autoavaliaçêo sem evidência sempre sai mais alta.",
+            "Para cada nota 2 ou 3, escreva a evidência: um arquivo, um registro, uma decisão com data. Se não houver evidência, a nota é 1. Parece rígido, e é: a autoavaliação sem evidência sempre sai mais alta.",
             "Para notas 0 e 1, escreva o que falta. É dessa frase que sai a sua trilha."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "Avaliaçêo: o painel da Hora existe, mas nêo tem ponto de partida e a satisfaçêo vem de cerca de 6% dos clientes. Nota 1, nêo 2."
+            "texto": "Avaliação: o painel da Hora existe, mas não tem ponto de partida e a satisfação vem de cerca de 6% dos clientes. Nota 1, não 2."
           }
         },
         {
@@ -125,41 +125,41 @@
           "sub": "faz × continua",
           "texto": [
             "Nota baixa nas quatro primeiras significa que o agente faz a coisa errada ou do jeito errado. Nota baixa nas quatro últimas significa que ninguém sabe se ele vai bem, quanto custa ou como melhorar.",
-            "Gestor que só investe na primeira metade monta agentes que ninguém consegue manter. Quem só investe na segunda mede com precisêo um trabalho mal desenhado."
+            "Gestor que só investe na primeira metade monta agentes que ninguém consegue manter. Quem só investe na segunda mede com precisão um trabalho mal desenhado."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "Na primeira metade, a Patrícia tem 1 em estratégia e delegaçêo e 0 em arquitetura e orquestraçêo. Na segunda, 1 em governança e avaliaçêo e 0 em economia e evoluçêo. As duas metades estêo fracas: 2 de 12 em cada."
+            "texto": "Na primeira metade, a Patrícia tem 1 em estratégia e delegação e 0 em arquitetura e orquestração. Na segunda, 1 em governança e avaliação e 0 em economia e evolução. As duas metades estão fracas: 2 de 12 em cada."
           }
         },
         {
           "titulo": "Escolher pelo risco",
-          "sub": "nêo pela curiosidade",
+          "sub": "não pela curiosidade",
           "texto": [
-            "A ordem sugerida da formaçêo é G0, G2, G3, G4, G1, G5. Mas se uma competência de nota baixa está causando dano agora no seu processo, comece pelo curso dela. Risco presente vence ordem sugerida.",
-            "Escreva o motivo da escolha numa frase. Daqui a três meses, refaça a autoavaliaçêo e compare."
+            "A ordem sugerida da formação é G0, G2, G3, G4, G1, G5. Mas se uma competência de nota baixa está causando dano agora no seu processo, comece pelo curso dela. Risco presente vence ordem sugerida.",
+            "Escreva o motivo da escolha numa frase. Daqui a três meses, refaça a autoavaliação e compare."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "A Patrícia escolhe o G3: a Hora dá desconto sem teto e cria pedido grande sem aprovaçêo hoje. O G2 vem logo depois, para redesenhar o pedido."
+            "texto": "A Patrícia escolhe o G3: a Hora dá desconto sem teto e cria pedido grande sem aprovação hoje. O G2 vem logo depois, para redesenhar o pedido."
           }
         }
       ]
     },
     {
       "tipo": "codigo",
-      "titulo": "Modelo para copiar: autoavaliaçêo nas 8 competências",
+      "titulo": "Modelo para copiar: autoavaliação nas 8 competências",
       "sub": "Uma página. Guarde com a data: é com ela que você compara daqui a três meses.",
       "blocos": [
         {
-          "rot": "Autoavaliaçêo 0–3",
+          "rot": "Autoavaliação 0–3",
           "icone": "lista",
-          "conteudo": "AUTOAVALIAÇêO · GESTOR DE IA · <nome> · <área> · <data>\nEscala: 0 nunca fiz · 1 entendo, nêo apliquei · 2 fiz ao menos uma vez (com evidência)\n        3 faço como rotina e ensino\n\nCOMPETÊNCIA        | PERGUNTA                       | NOTA | EVIDÊNCIA (2-3) ou O QUE FALTA (0-1) | CURSO\n1 Estratégia       | qual resultado queremos?       | <>   | <>                                   | G0\n2 Arquitetura      | esse processo deveria existir? | <>   | <>                                   | G2\n3 Delegaçêo        | o que exatamente entrego?      | <>   | <>                                   | G3\n4 Orquestraçêo     | um agente ou vários?           | <>   | <>                                   | G3\n5 Governança       | faz, confirma ou nunca?        | <>   | <>                                   | G5\n6 Economia         | quanto custa o resultado?      | <>   | <>                                   | G4\n7 Avaliaçêo        | está bom, comparado a quê?     | <>   | <>                                   | G5\n8 Evoluçêo         | o que aprendemos?              | <>   | <>                                   | G5\n\nSOMA 1-4 (o que faz): <>/12   ·   SOMA 5-8 (se continua): <>/12\nCOMPETÊNCIA COM MAIOR RISCO AGORA: <> porque <>\nPRÓXIMO CURSO: <G1..G5> · MOTIVO: <1 frase>\nREFAZER EM: <data, daqui a 3 meses>"
+          "conteudo": "AUTOAVALIAÇÃO · GESTOR DE IA · <nome> · <área> · <data>\nEscala: 0 nunca fiz · 1 entendo, não apliquei · 2 fiz ao menos uma vez (com evidência)\n        3 faço como rotina e ensino\n\nCOMPETÊNCIA        | PERGUNTA                       | NOTA | EVIDÊNCIA (2-3) ou O QUE FALTA (0-1) | CURSO\n1 Estratégia       | qual resultado queremos?       | <>   | <>                                   | G0\n2 Arquitetura      | esse processo deveria existir? | <>   | <>                                   | G2\n3 Delegação        | o que exatamente entrego?      | <>   | <>                                   | G3\n4 Orquestração     | um agente ou vários?           | <>   | <>                                   | G3\n5 Governança       | faz, confirma ou nunca?        | <>   | <>                                   | G5\n6 Economia         | quanto custa o resultado?      | <>   | <>                                   | G4\n7 Avaliação        | está bom, comparado a quê?     | <>   | <>                                   | G5\n8 Evolução         | o que aprendemos?              | <>   | <>                                   | G5\n\nSOMA 1-4 (o que faz): <>/12   ·   SOMA 5-8 (se continua): <>/12\nCOMPETÊNCIA COM MAIOR RISCO AGORA: <> porque <>\nPRÓXIMO CURSO: <G1..G5> · MOTIVO: <1 frase>\nREFAZER EM: <data, daqui a 3 meses>"
         },
         {
           "rot": "Prompt · desafiar as notas",
           "icone": "chat",
-          "conteudo": "Você é um avaliador cético revisando a autoavaliaçêo de um gestor nas 8\ncompetências de gestêo de IA. Nêo dê notas: desafie as que eu dei.\n\nAutoavaliaçêo:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Quais notas 2 ou 3 nêo têm evidência concreta (arquivo, registro,\n   decisêo com data)? Elas devem cair para 1.\n2. Alguma evidência é \"li\", \"assisti\" ou \"sei\"? Isso é nota 1.\n3. A escolha do próximo curso combina com a competência de maior risco?\n4. Que pergunta eu deveria responder antes de confirmar a escolha?"
+          "conteudo": "Você é um avaliador cético revisando a autoavaliação de um gestor nas 8\ncompetências de gestão de IA. Não dê notas: desafie as que eu dei.\n\nAutoavaliação:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Quais notas 2 ou 3 não têm evidência concreta (arquivo, registro,\n   decisão com data)? Elas devem cair para 1.\n2. Alguma evidência é \"li\", \"assisti\" ou \"sei\"? Isso é nota 1.\n3. A escolha do próximo curso combina com a competência de maior risco?\n4. Que pergunta eu deveria responder antes de confirmar a escolha?"
         }
       ],
       "saida": {
@@ -167,11 +167,11 @@
         "abas": [
           {
             "rot": "A Patrícia (exemplo)",
-            "html": "<p><b>Patrícia Lima · comercial</b> · Horizonte Distribuidora, empresa fictícia de estudo</p><table><thead><tr><th>Competência</th><th>Nota</th><th>Evidência ou o que falta</th></tr></thead><tbody><tr><td>Estratégia</td><td>1</td><td>a Hora foi ligada com \"fechar o máximo\", sem resultado definido</td></tr><tr><td>Arquitetura</td><td>0</td><td>o pedido segue o caminho de antes</td></tr><tr><td>Delegaçêo</td><td>1</td><td>o prompt manda \"conceda o desconto que for preciso\"</td></tr><tr><td>Orquestraçêo</td><td>0</td><td>a cobrança por agente está sendo decidida sem desenho</td></tr><tr><td>Governança</td><td>1</td><td>sabe que falta teto; o teto nêo existe na ferramenta</td></tr><tr><td>Economia</td><td>0</td><td>ninguém sabe o custo por pedido</td></tr><tr><td>Avaliaçêo</td><td>1</td><td>painel sem ponto de partida</td></tr><tr><td>Evoluçêo</td><td>0</td><td>nenhuma mudança testada e registrada</td></tr></tbody></table><p><b>Somas:</b> 2/12 e 2/12. <b>Próximo curso:</b> G3, porque o desconto sem teto causa dano agora.</p>"
+            "html": "<p><b>Patrícia Lima · comercial</b> · Horizonte Distribuidora, empresa fictícia de estudo</p><table><thead><tr><th>Competência</th><th>Nota</th><th>Evidência ou o que falta</th></tr></thead><tbody><tr><td>Estratégia</td><td>1</td><td>a Hora foi ligada com \"fechar o máximo\", sem resultado definido</td></tr><tr><td>Arquitetura</td><td>0</td><td>o pedido segue o caminho de antes</td></tr><tr><td>Delegação</td><td>1</td><td>o prompt manda \"conceda o desconto que for preciso\"</td></tr><tr><td>Orquestração</td><td>0</td><td>a cobrança por agente está sendo decidida sem desenho</td></tr><tr><td>Governança</td><td>1</td><td>sabe que falta teto; o teto não existe na ferramenta</td></tr><tr><td>Economia</td><td>0</td><td>ninguém sabe o custo por pedido</td></tr><tr><td>Avaliação</td><td>1</td><td>painel sem ponto de partida</td></tr><tr><td>Evolução</td><td>0</td><td>nenhuma mudança testada e registrada</td></tr></tbody></table><p><b>Somas:</b> 2/12 e 2/12. <b>Próximo curso:</b> G3, porque o desconto sem teto causa dano agora.</p>"
           },
           {
             "rot": "Como conferir",
-            "html": "<ol><li>Toda nota 2 ou 3 tem uma evidência que outra pessoa pode abrir.</li><li>Toda nota 0 ou 1 diz o que falta, numa frase.</li><li>A escolha do curso cita uma competência e um motivo.</li><li>Erro comum: dar 2 em tudo para nêo parecer fraco. A nota serve para escolher a trilha, nêo para ninguém ver.</li></ol>"
+            "html": "<ol><li>Toda nota 2 ou 3 tem uma evidência que outra pessoa pode abrir.</li><li>Toda nota 0 ou 1 diz o que falta, numa frase.</li><li>A escolha do curso cita uma competência e um motivo.</li><li>Erro comum: dar 2 em tudo para não parecer fraco. A nota serve para escolher a trilha, não para ninguém ver.</li></ol>"
           }
         ]
       }
@@ -186,33 +186,33 @@
           "id": "e1",
           "titulo": "1 · Avaliar a Patrícia",
           "min": "15 min",
-          "texto": "Usando só o que está no laboratório (o prompt da Hora, a configuraçêo, as conversas e o painel), dê à Patrícia uma nota de 0 a 3 em cada competência, com a evidência ou o que falta. Só depois abra o exemplo ao lado e anote onde vocês divergiram.",
-          "pronto": "as oito notas estêo dadas, cada uma com uma frase de evidência ou do que falta tirada de uma peça do laboratório, e você anotou pelo menos uma divergência com o exemplo e o motivo."
+          "texto": "Usando só o que está no laboratório (o prompt da Hora, a configuração, as conversas e o painel), dê à Patrícia uma nota de 0 a 3 em cada competência, com a evidência ou o que falta. Só depois abra o exemplo ao lado e anote onde vocês divergiram.",
+          "pronto": "as oito notas estão dadas, cada uma com uma frase de evidência ou do que falta tirada de uma peça do laboratório, e você anotou pelo menos uma divergência com o exemplo e o motivo."
         },
         {
           "id": "e2",
-          "titulo": "2 · A sua autoavaliaçêo",
+          "titulo": "2 · A sua autoavaliação",
           "min": "20 min",
-          "texto": "Preencha o modelo para você. Rode o prompt cético e baixe as notas que ele mostrar sem evidência. Escolha o próximo curso da formaçêo pela competência de maior risco no seu processo e marque na agenda a data para refazer daqui a três meses.",
-          "pronto": "você tem oito notas, oito evidências ou \"o que falta\", as duas somas, um curso escolhido (G1 a G5) com o motivo numa frase e a data da reavaliaçêo na agenda."
+          "texto": "Preencha o modelo para você. Rode o prompt cético e baixe as notas que ele mostrar sem evidência. Escolha o próximo curso da formação pela competência de maior risco no seu processo e marque na agenda a data para refazer daqui a três meses.",
+          "pronto": "você tem oito notas, oito evidências ou \"o que falta\", as duas somas, um curso escolhido (G1 a G5) com o motivo numa frase e a data da reavaliação na agenda."
         }
       ]
     },
     {
       "tipo": "quiz",
       "titulo": "Teste rápido",
-      "sub": "4 perguntas. A explicaçêo aparece depois da sua tentativa.",
+      "sub": "4 perguntas. A explicação aparece depois da sua tentativa.",
       "perguntas": [
         {
           "p": "Qual competência responde à pergunta \"esse processo ainda deveria existir?\"",
           "opcoes": [
             "Estratégia",
             "Arquitetura do trabalho",
-            "Evoluçêo"
+            "Evolução"
           ],
           "certa": 1,
           "ref": "diagrama",
-          "explica": "Arquitetura do trabalho é eliminar, simplificar e redesenhar antes de automatizar. Estratégia pergunta qual resultado; evoluçêo pergunta o que aprendemos."
+          "explica": "Arquitetura do trabalho é eliminar, simplificar e redesenhar antes de automatizar. Estratégia pergunta qual resultado; evolução pergunta o que aprendemos."
         },
         {
           "p": "Você assistiu a um curso sobre custos de IA, mas nunca calculou o custo por resultado de um agente. Qual nota em economia?",
@@ -226,7 +226,7 @@
           "explica": "A escala mede o que você faz. Entender a pergunta sem ter aplicado é 1. Para 2, precisaria de pelo menos um cálculo registrado."
         },
         {
-          "p": "As quatro últimas competências (governança, economia, avaliaçêo, evoluçêo) decidem o quê?",
+          "p": "As quatro últimas competências (governança, economia, avaliação, evolução) decidem o quê?",
           "opcoes": [
             "Se o agente continua fazendo",
             "O que o agente vai fazer",
@@ -240,12 +240,12 @@
           "p": "A ordem sugerida começa pelo G2, mas o seu agente está dando desconto sem teto hoje. Por onde seguir?",
           "opcoes": [
             "Pelo G2, porque a ordem sugerida existe por um motivo e pular etapas deixa lacunas no caminho",
-            "Pelo G3, porque o risco presente está na delegaçêo e na alçada",
-            "Por nenhum, até terminar a autoavaliaçêo de toda a equipe"
+            "Pelo G3, porque o risco presente está na delegação e na alçada",
+            "Por nenhum, até terminar a autoavaliação de toda a equipe"
           ],
           "certa": 1,
           "ref": "passos",
-          "explica": "Risco presente vence ordem sugerida. A ordem existe para quem nêo tem urgência; quem tem dano acontecendo começa pelo curso que o corrige."
+          "explica": "Risco presente vence ordem sugerida. A ordem existe para quem não tem urgência; quem tem dano acontecendo começa pelo curso que o corrige."
         }
       ]
     },
@@ -255,7 +255,7 @@
       "itens": [
         {
           "t": "Oito competências",
-          "texto": "Estratégia, arquitetura, delegaçêo, orquestraçêo, governança, economia, avaliaçêo, evoluçêo."
+          "texto": "Estratégia, arquitetura, delegação, orquestração, governança, economia, avaliação, evolução."
         },
         {
           "t": "Duas metades",
@@ -276,12 +276,12 @@
       "titulo": "Para ir além",
       "links": [
         {
-          "t": "Área Gestêo de IA: as 8 competências e onde cada uma é ensinada",
+          "t": "Área Gestão de IA: as 8 competências e onde cada uma é ensinada",
           "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },
         {
-          "t": "Curso G3 · Agentes (delegaçêo e orquestraçêo), já publicado",
+          "t": "Curso G3 · Agentes (delegação e orquestração), já publicado",
           "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-base-v72/
           "icone": "usuario"
         },

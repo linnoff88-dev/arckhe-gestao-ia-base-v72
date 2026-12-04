@@ -5,8 +5,8 @@
   "titulo": "Carreira: quem está se ajustando e como",
   "titulo_curto": "Carreira",
   "minutos": 20,
-  "lead": "Quando o agente faz o repasse de informaçêo e o relatório, o trabalho de quem coordena muda de forma. Gerentes, júniores, RH e TI estêo se ajustando de jeitos diferentes, e o mercado já oferece certificações de governança, de segurança e de fornecedor. Nesta aula você escolhe o seu movimento, aprende a avaliar uma certificaçêo e sai com um plano de 90 dias.",
-  "objetivo": "escolher o seu movimento de carreira e avaliar uma certificaçêo externa pelo que ela cobre e exige, antes de decidir fazê-la.",
+  "lead": "Quando o agente faz o repasse de informação e o relatório, o trabalho de quem coordena muda de forma. Gerentes, júniores, RH e TI estão se ajustando de jeitos diferentes, e o mercado já oferece certificações de governança, de segurança e de fornecedor. Nesta aula você escolhe o seu movimento, aprende a avaliar uma certificação e sai com um plano de 90 dias.",
+  "objetivo": "escolher o seu movimento de carreira e avaliar uma certificação externa pelo que ela cobre e exige, antes de decidir fazê-la.",
   "competencias": [
     "escolher-movimento-de-carreira",
     "avaliar-certificacao-externa",
@@ -23,7 +23,7 @@
       "t": "Por que nenhuma delas ensina a gerenciar agente no dia a dia"
     },
     {
-      "t": "Um plano de 90 dias com marcos datados e uma certificaçêo avaliada"
+      "t": "Um plano de 90 dias com marcos datados e uma certificação avaliada"
     }
   ],
   "hero_alt": "Numa sala clara, uma profissional experiente explica algo a dois colegas mais novos e a um homem mais velho, em volta de uma mesa com notebooks.",
@@ -38,7 +38,7 @@
           "titulo": "Gerente",
           "sub": "→ gestor de equipe híbrida",
           "forte": true,
-          "detalhe": "Sai o repasse de informaçêo e o relatório, que a IA faz. Fica e cresce: coordenar, decidir a alçada, revisar resultado e formar gente. É a leitura que aparece em Gartner, Deloitte e McKinsey."
+          "detalhe": "Sai o repasse de informação e o relatório, que a IA faz. Fica e cresce: coordenar, decidir a alçada, revisar resultado e formar gente. É a leitura que aparece em Gartner, Deloitte e McKinsey."
         },
         {
           "icone": "lupa",
@@ -50,32 +50,32 @@
           "icone": "camadas",
           "titulo": "RH",
           "sub": "→ pessoas e agentes",
-          "detalhe": "Integraçêo, avaliaçêo e até o desligamento de agentes começam a parecer trabalho de RH. A Forrester prevê que as grandes plataformas de RH vêo incluir a gestêo de \"funcionário digital\" (Predictions 2026)."
+          "detalhe": "Integração, avaliação e até o desligamento de agentes começam a parecer trabalho de RH. A Forrester prevê que as grandes plataformas de RH vão incluir a gestão de \"funcionário digital\" (Predictions 2026)."
         },
         {
           "icone": "cadeado",
           "titulo": "TI",
-          "sub": "→ identidade e permissêo",
+          "sub": "→ identidade e permissão",
           "detalhe": "A TI e a segurança passam a cuidar da identidade e das permissões de cada agente, como cuidam das de cada pessoa. A Okta mostrou que muitas empresas ainda controlam agentes com menos rigor que pessoas."
         }
       ],
-      "legenda": "Os movimentos resumem o panorama de mercado de outubro de 2026 da formaçêo. Nêo há dado confiável de contagem de vagas por título novo, e por isso ele nêo aparece aqui."
+      "legenda": "Os movimentos resumem o panorama de mercado de outubro de 2026 da formação. Não há dado confiável de contagem de vagas por título novo, e por isso ele não aparece aqui."
     },
     {
       "tipo": "passos",
       "titulo": "O que cada movimento pede",
-      "sub": "Quatro leituras, com a fonte de cada fato. Os exemplos sêo da Horizonte, empresa fictícia de estudo.",
+      "sub": "Quatro leituras, com a fonte de cada fato. Os exemplos são da Horizonte, empresa fictícia de estudo.",
       "passos": [
         {
           "titulo": "Gerente",
           "sub": "o trabalho que fica",
           "texto": [
-            "A previsêo do Gartner de out/2024 fala em cortar camadas de gerência média até o fim de 2026. Deloitte e McKinsey descrevem o mesmo gerente de outra forma: menos repasse, mais coordenaçêo, revisêo e formaçêo.",
-            "O movimento é deixar de ser o canal por onde a informaçêo passa e passar a ser quem decide limites, revisa exceções e forma a equipe, de pessoas e de agentes."
+            "A previsão do Gartner de out/2024 fala em cortar camadas de gerência média até o fim de 2026. Deloitte e McKinsey descrevem o mesmo gerente de outra forma: menos repasse, mais coordenação, revisão e formação.",
+            "O movimento é deixar de ser o canal por onde a informação passa e passar a ser quem decide limites, revisa exceções e forma a equipe, de pessoas e de agentes."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "A Patrícia deixa de montar o relatório semanal à mêo e passa a decidir os descontos de 5% a 10%, aprovar pedidos acima de R$ 5 mil e formar a Juliana."
+            "texto": "A Patrícia deixa de montar o relatório semanal à mão e passa a decidir os descontos de 5% a 10%, aprovar pedidos acima de R$ 5 mil e formar a Juliana."
           }
         },
         {
@@ -83,23 +83,23 @@
           "sub": "entrada mais estreita",
           "texto": [
             "O Stanford Digital Economy Lab (08/2026) registrou queda relativa de cerca de 19% no emprego de jovens de 22 a 25 anos nas ocupações mais expostas à IA, sem afirmar que a IA é a causa.",
-            "Quem entra passa a revisar o que o agente fez. O gestor que quer formar gente precisa garantir que o júnior também faça, e nêo só confira."
+            "Quem entra passa a revisar o que o agente fez. O gestor que quer formar gente precisa garantir que o júnior também faça, e não só confira."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "A Juliana hoje responde o que a Hora nêo sabe. Para crescer, ela precisa decidir casos, nêo só repassá-los."
+            "texto": "A Juliana hoje responde o que a Hora não sabe. Para crescer, ela precisa decidir casos, não só repassá-los."
           }
         },
         {
           "titulo": "RH",
           "sub": "pessoas e agentes",
           "texto": [
-            "A Forrester (Predictions 2026) prevê que as plataformas de RH vêo incluir a gestêo de \"funcionário digital\". É previsêo, nêo produto lançado.",
+            "A Forrester (Predictions 2026) prevê que as plataformas de RH vão incluir a gestão de \"funcionário digital\". É previsão, não produto lançado.",
             "Para quem é de RH, o movimento começa antes da ferramenta: integrar o agente, dizer quem o avalia e o que acontece com o trabalho das pessoas que conviviam com aquela tarefa."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "Nêo há RH dedicado. Hoje ninguém registrou que a Hora \"entrou\" na equipe comercial, nem quem a avalia."
+            "texto": "Não há RH dedicado. Hoje ninguém registrou que a Hora \"entrou\" na equipe comercial, nem quem a avalia."
           }
         },
         {
@@ -111,7 +111,7 @@
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "O assistente de e-mail usa a conta compartilhada comercial@ com permissêo de ler, enviar e apagar, e a Hora nêo guarda registro das ações. Nenhum dos dois tem identidade própria."
+            "texto": "O assistente de e-mail usa a conta compartilhada comercial@ com permissão de ler, enviar e apagar, e a Hora não guarda registro das ações. Nenhum dos dois tem identidade própria."
           }
         }
       ]
@@ -119,17 +119,17 @@
     {
       "tipo": "codigo",
       "titulo": "O quadro das certificações e como avaliar uma",
-      "sub": "O que existia em outubro de 2026, segundo o panorama de mercado da formaçêo. Nenhuma certificaçêo independente de \"gestêo de agentes\" foi encontrada. Antes de decidir, confira preço e regras na página oficial.",
+      "sub": "O que existia em outubro de 2026, segundo o panorama de mercado da formação. Nenhuma certificação independente de \"gestão de agentes\" foi encontrada. Antes de decidir, confira preço e regras na página oficial.",
       "blocos": [
         {
-          "rot": "Ficha · avaliar uma certificaçêo antes de fazer",
+          "rot": "Ficha · avaliar uma certificação antes de fazer",
           "icone": "lista",
-          "conteudo": "AVALIAR CERTIFICAÇêO · <nome> · <quem emite> · consultado em <data>\n\n1. O QUE COBRE (página oficial): <governança / segurança / risco / sistema de gestêo / construir agente>\n2. PRÉ-REQUISITO: <nenhum / outra certificaçêo / experiência>\n3. É DA PESSOA OU DA EMPRESA? <...>\n4. MEU CARGO OU MEU CLIENTE EXIGE? [ ] sim, onde: <edital, questionário, vaga>  [ ] nêo\n5. ENSINA A GERENCIAR AGENTE NO DIA A DIA? [ ] sim [ ] nêo, cobre: <...>\n6. CUSTO E TEMPO (página oficial): <...>\n\nDECISêO: [ ] fazer em <prazo>  [ ] nêo agora, porque <motivo>  [ ] nunca, porque <motivo>"
+          "conteudo": "AVALIAR CERTIFICAÇÃO · <nome> · <quem emite> · consultado em <data>\n\n1. O QUE COBRE (página oficial): <governança / segurança / risco / sistema de gestão / construir agente>\n2. PRÉ-REQUISITO: <nenhum / outra certificação / experiência>\n3. É DA PESSOA OU DA EMPRESA? <...>\n4. MEU CARGO OU MEU CLIENTE EXIGE? [ ] sim, onde: <edital, questionário, vaga>  [ ] não\n5. ENSINA A GERENCIAR AGENTE NO DIA A DIA? [ ] sim [ ] não, cobre: <...>\n6. CUSTO E TEMPO (página oficial): <...>\n\nDECISÃO: [ ] fazer em <prazo>  [ ] não agora, porque <motivo>  [ ] nunca, porque <motivo>"
         },
         {
           "rot": "Prompt · checar a página oficial",
           "icone": "chat",
-          "conteudo": "Vou colar o texto da página oficial de uma certificaçêo. Responda só com\no que está no texto; o que nêo estiver, diga \"nêo informado\".\n\nTexto:\n\"\"\"<cole aqui>\"\"\"\n\n1. Quem emite e desde quando existe?\n2. O que cobre, em até 5 itens?\n3. Qual é o pré-requisito para fazer a prova?\n4. Quanto custa e quanto tempo leva?\n5. Ela certifica a pessoa ou a empresa?\n6. Ela trata de gerenciar agentes de IA no dia a dia (delegar, dar alçada,\n   supervisionar)? Cite o trecho, se houver."
+          "conteudo": "Vou colar o texto da página oficial de uma certificação. Responda só com\no que está no texto; o que não estiver, diga \"não informado\".\n\nTexto:\n\"\"\"<cole aqui>\"\"\"\n\n1. Quem emite e desde quando existe?\n2. O que cobre, em até 5 itens?\n3. Qual é o pré-requisito para fazer a prova?\n4. Quanto custa e quanto tempo leva?\n5. Ela certifica a pessoa ou a empresa?\n6. Ela trata de gerenciar agentes de IA no dia a dia (delegar, dar alçada,\n   supervisionar)? Cite o trecho, se houver."
         }
       ],
       "saida": {
@@ -137,11 +137,11 @@
         "abas": [
           {
             "rot": "Quadro (out/2026)",
-            "html": "<table><thead><tr><th>Credencial</th><th>O que cobre</th><th>Pré-requisito</th><th>Gerenciar agente?</th></tr></thead><tbody><tr><td><b>AIGP</b> · IAPP, desde 04/2024</td><td>governança e IA responsável; forte em privacidade e jurídico</td><td>nenhum</td><td>governa; nêo ensina a operar o agente no dia a dia</td></tr><tr><td><b>AAISM</b> · ISACA, 08/2025</td><td>governança e programa de IA, risco e controles, pelo lado da segurança</td><td>exige CISM ou CISSP</td><td>para quem já é de segurança</td></tr><tr><td><b>AAIR</b> · ISACA</td><td>nêo confirmado: só há fonte secundária</td><td>conferir em isaca.org</td><td>nêo confirmado</td></tr><tr><td><b>ISO/IEC 42001</b> · lead auditor ou lead implementer</td><td>auditar ou implantar o sistema de gestêo de IA; a norma certifica a empresa, o curso forma a pessoa</td><td>varia por organismo</td><td>aparece em questionário de fornecedor; nêo é rotina de agente</td></tr><tr><td><b>Credenciais de fornecedor</b> · NVIDIA, GitHub, Google, Oracle, IBM</td><td>construir e implantar agentes na ferramenta de cada fornecedor</td><td>variado</td><td>sêo de construir, nêo de gerenciar</td></tr><tr><td><b>Cursos de escolas e universidades</b> · oferecidos no Brasil, em português</td><td>gestêo e liderança com IA, alguns com agentes</td><td>pagos; de 4 horas a 10 meses</td><td>sêo cursos, nêo certificaçêo independente</td></tr><tr><td><b>ARCKHÉ \"Gestor de IA\"</b> · em breve no cert.ARCKHÉ.pro</td><td>os 6 cursos desta formaçêo</td><td>prova de qualificaçêo</td><td>sim, é o foco; mas é qualificaçêo, nêo regulada</td></tr></tbody></table><p>A certificaçêo ARCKHÉ é de qualificaçêo, nêo profissional regulada, e nêo substitui AIGP ou ISO/IEC 42001 quando o cargo ou o cliente exige uma delas.</p>"
+            "html": "<table><thead><tr><th>Credencial</th><th>O que cobre</th><th>Pré-requisito</th><th>Gerenciar agente?</th></tr></thead><tbody><tr><td><b>AIGP</b> · IAPP, desde 04/2024</td><td>governança e IA responsável; forte em privacidade e jurídico</td><td>nenhum</td><td>governa; não ensina a operar o agente no dia a dia</td></tr><tr><td><b>AAISM</b> · ISACA, 08/2025</td><td>governança e programa de IA, risco e controles, pelo lado da segurança</td><td>exige CISM ou CISSP</td><td>para quem já é de segurança</td></tr><tr><td><b>AAIR</b> · ISACA</td><td>não confirmado: só há fonte secundária</td><td>conferir em isaca.org</td><td>não confirmado</td></tr><tr><td><b>ISO/IEC 42001</b> · lead auditor ou lead implementer</td><td>auditar ou implantar o sistema de gestão de IA; a norma certifica a empresa, o curso forma a pessoa</td><td>varia por organismo</td><td>aparece em questionário de fornecedor; não é rotina de agente</td></tr><tr><td><b>Credenciais de fornecedor</b> · NVIDIA, GitHub, Google, Oracle, IBM</td><td>construir e implantar agentes na ferramenta de cada fornecedor</td><td>variado</td><td>são de construir, não de gerenciar</td></tr><tr><td><b>Cursos de escolas e universidades</b> · oferecidos no Brasil, em português</td><td>gestão e liderança com IA, alguns com agentes</td><td>pagos; de 4 horas a 10 meses</td><td>são cursos, não certificação independente</td></tr><tr><td><b>ARCKHÉ \"Gestor de IA\"</b> · em breve no cert.ARCKHÉ.pro</td><td>os 6 cursos desta formação</td><td>prova de qualificação</td><td>sim, é o foco; mas é qualificação, não regulada</td></tr></tbody></table><p>A certificação ARCKHÉ é de qualificação, não profissional regulada, e não substitui AIGP ou ISO/IEC 42001 quando o cargo ou o cliente exige uma delas.</p>"
           },
           {
             "rot": "Como conferir",
-            "html": "<ol><li>Toda informaçêo de preço e prazo vem da página oficial, com a data em que você consultou.</li><li>A linha 4 da ficha cita onde a exigência aparece (vaga, edital, questionário de cliente) ou diz \"nêo\".</li><li>A decisêo tem prazo ou motivo.</li><li>Erro comum: escolher pela fama da sigla. Certificaçêo de governança nêo ensina a delegar a um agente, e credencial de fornecedor ensina a construir na ferramenta dele.</li></ol>"
+            "html": "<ol><li>Toda informação de preço e prazo vem da página oficial, com a data em que você consultou.</li><li>A linha 4 da ficha cita onde a exigência aparece (vaga, edital, questionário de cliente) ou diz \"não\".</li><li>A decisão tem prazo ou motivo.</li><li>Erro comum: escolher pela fama da sigla. Certificação de governança não ensina a delegar a um agente, e credencial de fornecedor ensina a construir na ferramenta dele.</li></ol>"
           }
         ]
       }
@@ -149,12 +149,12 @@
     {
       "tipo": "codigo",
       "titulo": "Modelo para copiar: plano de 90 dias",
-      "sub": "Uma página. Três marcos, um por mês, e uma certificaçêo avaliada, mesmo que a decisêo seja nêo fazer agora.",
+      "sub": "Uma página. Três marcos, um por mês, e uma certificação avaliada, mesmo que a decisão seja não fazer agora.",
       "blocos": [
         {
           "rot": "Plano de 90 dias da minha carreira",
           "icone": "calendario",
-          "conteudo": "PLANO DE 90 DIAS · <nome> · início <data>\n\nHOJE: <cargo> · MOVIMENTO: <gerente → gestor híbrido / júnior → supervisor / RH → pessoas e agentes / TI → identidade e permissêo / outro>\nO QUE SAI DO MEU TRABALHO: <...>\nO QUE FICA E CRESCE: <...>\n\nMARCO 1 (até <data>): <entrega que dá para mostrar, ex.: mapa dos 9 objetos da área aprovado>\nMARCO 2 (até <data>): <ex.: primeiro processo com linha de base medida>\nMARCO 3 (até <data>): <ex.: um agente com dono, alçada e revisêo semanal>\n\nCURSOS DA FORMAÇêO: <G2, G3...> na ordem <...>\nCERTIFICAÇêO EXTERNA AVALIADA: <nome> · decisêo: <fazer em X / nêo agora porque Y>\nQUEM ACOMPANHA: <nome> · conversa em <data>"
+          "conteudo": "PLANO DE 90 DIAS · <nome> · início <data>\n\nHOJE: <cargo> · MOVIMENTO: <gerente → gestor híbrido / júnior → supervisor / RH → pessoas e agentes / TI → identidade e permissão / outro>\nO QUE SAI DO MEU TRABALHO: <...>\nO QUE FICA E CRESCE: <...>\n\nMARCO 1 (até <data>): <entrega que dá para mostrar, ex.: mapa dos 9 objetos da área aprovado>\nMARCO 2 (até <data>): <ex.: primeiro processo com linha de base medida>\nMARCO 3 (até <data>): <ex.: um agente com dono, alçada e revisão semanal>\n\nCURSOS DA FORMAÇÃO: <G2, G3...> na ordem <...>\nCERTIFICAÇÃO EXTERNA AVALIADA: <nome> · decisão: <fazer em X / não agora porque Y>\nQUEM ACOMPANHA: <nome> · conversa em <data>"
         }
       ],
       "saida": {
@@ -162,7 +162,7 @@
         "abas": [
           {
             "rot": "Plano da Patrícia (exemplo)",
-            "html": "<p><b>Patrícia Lima</b> · Horizonte Distribuidora, empresa fictícia de estudo · início 03/11/2026</p><ul><li><b>Movimento:</b> gerente → gestora de equipe híbrida.</li><li><b>Sai:</b> relatório semanal montado à mêo. <b>Cresce:</b> alçada, fila de exceções, formaçêo da Juliana.</li><li><b>Marco 1 (30/11):</b> mapa dos 9 objetos do comercial com 9 donos.</li><li><b>Marco 2 (31/12):</b> duas semanas de linha de base do pedido medidas.</li><li><b>Marco 3 (31/01):</b> dossiê da Hora aprovado pelo Carlos (curso G3).</li><li><b>Certificaçêo avaliada:</b> AIGP. Decisêo: nêo agora; nenhum cliente da Horizonte pede, e ela cobre governança, nêo a rotina com a Hora.</li><li><b>Acompanha:</b> Carlos, conversa no fim de cada mês.</li></ul>"
+            "html": "<p><b>Patrícia Lima</b> · Horizonte Distribuidora, empresa fictícia de estudo · início 03/11/2026</p><ul><li><b>Movimento:</b> gerente → gestora de equipe híbrida.</li><li><b>Sai:</b> relatório semanal montado à mão. <b>Cresce:</b> alçada, fila de exceções, formação da Juliana.</li><li><b>Marco 1 (30/11):</b> mapa dos 9 objetos do comercial com 9 donos.</li><li><b>Marco 2 (31/12):</b> duas semanas de linha de base do pedido medidas.</li><li><b>Marco 3 (31/01):</b> dossiê da Hora aprovado pelo Carlos (curso G3).</li><li><b>Certificação avaliada:</b> AIGP. Decisão: não agora; nenhum cliente da Horizonte pede, e ela cobre governança, não a rotina com a Hora.</li><li><b>Acompanha:</b> Carlos, conversa no fim de cada mês.</li></ul>"
           }
         ]
       }
@@ -176,35 +176,35 @@
           "id": "e1",
           "titulo": "1 · Três movimentos na Horizonte",
           "min": "20 min",
-          "texto": "Para a Patrícia, a Juliana e o Rafael, escreva o movimento de cada um (dos quatro do diagrama), o que sai e o que cresce no trabalho dele. Depois, para cada um, diga se alguma certificaçêo do quadro faria sentido e por quê, usando a ficha de avaliaçêo.",
-          "pronto": "os três têm um movimento, uma linha do que sai e uma do que cresce, e uma decisêo sobre certificaçêo com motivo (\"nêo precisa\" também vale, desde que diga por quê)."
+          "texto": "Para a Patrícia, a Juliana e o Rafael, escreva o movimento de cada um (dos quatro do diagrama), o que sai e o que cresce no trabalho dele. Depois, para cada um, diga se alguma certificação do quadro faria sentido e por quê, usando a ficha de avaliação.",
+          "pronto": "os três têm um movimento, uma linha do que sai e uma do que cresce, e uma decisão sobre certificação com motivo (\"não precisa\" também vale, desde que diga por quê)."
         },
         {
           "id": "e2",
           "titulo": "2 · O seu plano de 90 dias",
           "min": "30 min",
-          "texto": "Preencha o plano de 90 dias. Escolha uma certificaçêo do quadro que tenha alguma relaçêo com o seu cargo, abra a página oficial, rode o prompt sobre o texto dela e preencha a ficha de avaliaçêo. Marque a primeira conversa com quem vai acompanhar o plano.",
-          "pronto": "o plano tem o movimento, três marcos com data, os cursos da formaçêo na ordem escolhida, uma certificaçêo externa avaliada pela ficha com decisêo e motivo, e a primeira conversa marcada na agenda."
+          "texto": "Preencha o plano de 90 dias. Escolha uma certificação do quadro que tenha alguma relação com o seu cargo, abra a página oficial, rode o prompt sobre o texto dela e preencha a ficha de avaliação. Marque a primeira conversa com quem vai acompanhar o plano.",
+          "pronto": "o plano tem o movimento, três marcos com data, os cursos da formação na ordem escolhida, uma certificação externa avaliada pela ficha com decisão e motivo, e a primeira conversa marcada na agenda."
         }
       ]
     },
     {
       "tipo": "video",
       "titulo": "Vídeo: do técnico ao gestor de agentes",
-      "sub": "O Nei explica por que a parte técnica fica mais acessível a cada mês e o valor sobe para a decisêo: o que construir, o que fica com a pessoa, o que vai para o agente. E por que o repertório nêo aparece em nenhum certificado.",
+      "sub": "O Nei explica por que a parte técnica fica mais acessível a cada mês e o valor sobe para a decisão: o que construir, o que fica com a pessoa, o que vai para o agente. E por que o repertório não aparece em nenhum certificado.",
       "chave": "gestor-de-agentes"
     },
     {
       "tipo": "quiz",
       "titulo": "Teste rápido",
-      "sub": "5 perguntas. A explicaçêo aparece depois da sua tentativa.",
+      "sub": "5 perguntas. A explicação aparece depois da sua tentativa.",
       "perguntas": [
         {
           "p": "O que sai e o que cresce no trabalho do gerente que vira gestor de equipe híbrida?",
           "opcoes": [
-            "Sai o repasse de informaçêo e o relatório; crescem coordenar, decidir alçada, revisar resultado e formar gente",
+            "Sai o repasse de informação e o relatório; crescem coordenar, decidir alçada, revisar resultado e formar gente",
             "Sai coordenar; cresce fazer relatório",
-            "Sai tudo o que o gerente fazia; o agente assume a gerência e a pessoa passa a cuidar só da relaçêo com a diretoria"
+            "Sai tudo o que o gerente fazia; o agente assume a gerência e a pessoa passa a cuidar só da relação com a diretoria"
           ],
           "certa": 0,
           "ref": "diagrama",
@@ -213,46 +213,46 @@
         {
           "p": "Você é gerente comercial e quer aprender a gerenciar agentes no dia a dia. A AIGP resolve?",
           "opcoes": [
-            "Sim, é a certificaçêo de gestêo de agentes: a prova cobre delegaçêo, supervisêo e alçada, que sêo justamente o dia a dia do gerente comercial",
-            "Nêo exatamente: ela cobre governança e IA responsável, com força em privacidade e jurídico; nêo ensina a delegar e supervisionar um agente",
+            "Sim, é a certificação de gestão de agentes: a prova cobre delegação, supervisão e alçada, que são justamente o dia a dia do gerente comercial",
+            "Não exatamente: ela cobre governança e IA responsável, com força em privacidade e jurídico; não ensina a delegar e supervisionar um agente",
             "Sim, desde que você tenha CISSP"
           ],
           "certa": 1,
           "ref": "codigo",
-          "explica": "Nenhuma certificaçêo independente de gestêo de agentes foi encontrada em out/2026. A AIGP é de governança e nêo tem pré-requisito; CISM ou CISSP sêo exigência da AAISM."
+          "explica": "Nenhuma certificação independente de gestão de agentes foi encontrada em out/2026. A AIGP é de governança e não tem pré-requisito; CISM ou CISSP são exigência da AAISM."
         },
         {
           "p": "Para que servem as credenciais de NVIDIA, GitHub, Google e Oracle sobre agentes?",
           "opcoes": [
             "Para gerenciar agentes de qualquer fornecedor",
-            "Para auditar o sistema de gestêo de IA da empresa",
+            "Para auditar o sistema de gestão de IA da empresa",
             "Para construir e implantar agentes na ferramenta de cada fornecedor"
           ],
           "certa": 2,
           "ref": "codigo",
-          "explica": "Sêo de construir, nêo de gerenciar. Auditar o sistema de gestêo é o campo da ISO/IEC 42001."
+          "explica": "São de construir, não de gerenciar. Auditar o sistema de gestão é o campo da ISO/IEC 42001."
         },
         {
-          "p": "Um cliente grande manda à Horizonte um questionário perguntando sobre sistema de gestêo de IA. Qual referência aparece nesse tipo de questionário?",
+          "p": "Um cliente grande manda à Horizonte um questionário perguntando sobre sistema de gestão de IA. Qual referência aparece nesse tipo de questionário?",
           "opcoes": [
             "ISO/IEC 42001",
-            "A certificaçêo ARCKHÉ \"Gestor de IA\"",
+            "A certificação ARCKHÉ \"Gestor de IA\"",
             "A credencial da NVIDIA"
           ],
           "certa": 0,
           "ref": "codigo",
-          "explica": "A ISO/IEC 42001 é a norma de sistema de gestêo de IA e aparece em questionário de fornecedor. A norma certifica a empresa; os cursos de lead auditor e lead implementer formam a pessoa."
+          "explica": "A ISO/IEC 42001 é a norma de sistema de gestão de IA e aparece em questionário de fornecedor. A norma certifica a empresa; os cursos de lead auditor e lead implementer formam a pessoa."
         },
         {
-          "p": "O que a certificaçêo ARCKHÉ \"Gestor de IA\" é, e o que nêo é?",
+          "p": "O que a certificação ARCKHÉ \"Gestor de IA\" é, e o que não é?",
           "opcoes": [
             "É profissional regulada e substitui AIGP e ISO/IEC 42001, porque cobre os mesmos temas em seis cursos com um projeto final avaliado",
-            "É de qualificaçêo, sobre os 6 cursos da formaçêo; nêo é regulada e nêo substitui AIGP ou ISO/IEC 42001 quando o cargo exige",
+            "É de qualificação, sobre os 6 cursos da formação; não é regulada e não substitui AIGP ou ISO/IEC 42001 quando o cargo exige",
             "É uma credencial de fornecedor"
           ],
           "certa": 1,
           "ref": "codigo",
-          "explica": "Ela qualifica para a gestêo de agentes ensinada aqui. Quem precisa de AIGP ou ISO/IEC 42001 para o cargo ou para o cliente continua precisando delas."
+          "explica": "Ela qualifica para a gestão de agentes ensinada aqui. Quem precisa de AIGP ou ISO/IEC 42001 para o cargo ou para o cliente continua precisando delas."
         }
       ]
     },
@@ -266,15 +266,15 @@
         },
         {
           "t": "O que existe",
-          "texto": "Governança (AIGP), segurança (AAISM), sistema de gestêo (ISO/IEC 42001), fornecedor (construir)."
+          "texto": "Governança (AIGP), segurança (AAISM), sistema de gestão (ISO/IEC 42001), fornecedor (construir)."
         },
         {
           "t": "A lacuna",
-          "texto": "Nenhuma certificaçêo independente ensina a gerenciar agente no dia a dia."
+          "texto": "Nenhuma certificação independente ensina a gerenciar agente no dia a dia."
         },
         {
           "t": "90 dias",
-          "texto": "Três marcos datados e uma certificaçêo avaliada, com decisêo."
+          "texto": "Três marcos datados e uma certificação avaliada, com decisão."
         }
       ]
     },
@@ -293,7 +293,7 @@
           "icone": "usuario"
         },
         {
-          "t": "Área Gestêo de IA: a formaçêo e a certificaçêo Gestor de IA",
+          "t": "Área Gestão de IA: a formação e a certificação Gestor de IA",
           "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         }

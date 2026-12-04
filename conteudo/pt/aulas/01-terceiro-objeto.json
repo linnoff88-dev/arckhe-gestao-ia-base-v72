@@ -2,11 +2,11 @@
   "slug": "terceiro-objeto",
   "num": 1,
   "menu": "Eras",
-  "titulo": "O terceiro objeto da gestêo",
+  "titulo": "O terceiro objeto da gestão",
   "titulo_curto": "O terceiro objeto",
   "minutos": 16,
-  "lead": "Durante quarenta anos a gestêo coordenou duas coisas: pessoas e processos. Agora entrou uma terceira, e ela trabalha ao lado da sua equipe. Nesta aula você percorre as cinco eras da gestêo, vê o que cada uma acrescentou e descobre por que a de 2027 nêo é sobre criar agentes, e sim sobre responder por eles.",
-  "objetivo": "explicar por que a gestêo de 2027 coordena pessoas, processos e agentes, com um exemplo seu em cada uma das cinco eras.",
+  "lead": "Durante quarenta anos a gestão coordenou duas coisas: pessoas e processos. Agora entrou uma terceira, e ela trabalha ao lado da sua equipe. Nesta aula você percorre as cinco eras da gestão, vê o que cada uma acrescentou e descobre por que a de 2027 não é sobre criar agentes, e sim sobre responder por eles.",
+  "objetivo": "explicar por que a gestão de 2027 coordena pessoas, processos e agentes, com um exemplo seu em cada uma das cinco eras.",
   "competencias": [
     "situar-as-eras-da-gestao",
     "reconhecer-o-agente-como-objeto-de-gestao",
@@ -14,23 +14,23 @@
   ],
   "aprende": [
     {
-      "t": "O que cada era da gestêo acrescentou e o que continua valendo"
+      "t": "O que cada era da gestão acrescentou e o que continua valendo"
     },
     {
-      "t": "As três mudanças que fazem do agente um objeto de gestêo"
+      "t": "As três mudanças que fazem do agente um objeto de gestão"
     },
     {
       "t": "Por que acelerar o processo antigo só entrega o erro mais rápido"
     },
     {
-      "t": "Achar, na sua empresa, as perguntas de gestêo que ainda nêo têm dono"
+      "t": "Achar, na sua empresa, as perguntas de gestão que ainda não têm dono"
     }
   ],
   "hero_alt": "Uma gerente e um colega alinham cinco cartões em branco numa mesa, como uma linha do tempo, ao lado de um fichário antigo e de um tablet.",
   "secoes": [
     {
       "tipo": "diagrama",
-      "titulo": "Cinco eras da gestêo",
+      "titulo": "Cinco eras da gestão",
       "sub": "Role a página: cada era acende a sua parte da escada. Nenhuma apaga a anterior; cada uma acrescenta um objeto para coordenar.",
       "estilo": "escada",
       "rolagem": true,
@@ -43,10 +43,10 @@
             {
               "icone": "check",
               "t": "cargo e limites",
-              "sub": "responsabilidade, avaliaçêo"
+              "sub": "responsabilidade, avaliação"
             }
           ],
-          "detalhe": "A gestêo de pessoas organizou o trabalho em cargos: cada um com responsabilidade, ferramentas, limites e avaliaçêo. Quem dá desconto, até quanto, quem confere. Essa lógica nêo sumiu: é dela que sai quase tudo o que você vai fazer com agentes."
+          "detalhe": "A gestão de pessoas organizou o trabalho em cargos: cada um com responsabilidade, ferramentas, limites e avaliação. Quem dá desconto, até quanto, quem confere. Essa lógica não sumiu: é dela que sai quase tudo o que você vai fazer com agentes."
         },
         {
           "icone": "fila",
@@ -59,7 +59,7 @@
               "sub": "o processo como ativo"
             }
           ],
-          "detalhe": "Depois a empresa aprendeu a desenhar, documentar, treinar e executar processos. O processo virou ativo: dá para ensinar a quem chega e cobrar de quem executa. O risco desta era é tratar o processo como algo que nêo se mexe."
+          "detalhe": "Depois a empresa aprendeu a desenhar, documentar, treinar e executar processos. O processo virou ativo: dá para ensinar a quem chega e cobrar de quem executa. O risco desta era é tratar o processo como algo que não se mexe."
         },
         {
           "icone": "nuvem",
@@ -72,7 +72,7 @@
               "sub": "e monitorar"
             }
           ],
-          "detalhe": "A transformaçêo digital automatizou o que já estava desenhado: desenhar, automatizar, monitorar. Os sistemas executam passos fixos; quando algo foge da regra, para e espera uma pessoa."
+          "detalhe": "A transformação digital automatizou o que já estava desenhado: desenhar, automatizar, monitorar. Os sistemas executam passos fixos; quando algo foge da regra, para e espera uma pessoa."
         },
         {
           "icone": "chip",
@@ -104,10 +104,10 @@
       ],
       "rolagem_fim": {
         "titulo": "A escada inteira",
-        "texto": "Pessoas, processos, digital, construçêo e gestêo. A última era usa todas as anteriores: o cargo vem da gestêo de pessoas, o desenho vem da de processos, a medida vem da digital. O que ela acrescenta é um trabalhador novo, que precisa de chefe.",
+        "texto": "Pessoas, processos, digital, construção e gestão. A última era usa todas as anteriores: o cargo vem da gestão de pessoas, o desenho vem da de processos, a medida vem da digital. O que ela acrescenta é um trabalhador novo, que precisa de chefe.",
         "curto": "Cinco eras; a última coordena todas."
       },
-      "legenda": "As datas das eras sêo aproximadas e vêm da área Gestêo de IA do ARCKHÉ; servem para situar, nêo para marcar o calendário."
+      "legenda": "As datas das eras são aproximadas e vêm da área Gestão de IA do ARCKHÉ; servem para situar, não para marcar o calendário."
     },
     {
       "tipo": "passos",
@@ -116,10 +116,10 @@
       "passos": [
         {
           "titulo": "Criar ficou fácil",
-          "sub": "gerenciar, nêo",
+          "sub": "gerenciar, não",
           "texto": [
             "Qualquer equipe monta um agente numa tarde. O que trava a empresa é o que vem depois: quem responde por ele, o que ele pode fazer sozinho, como se mede se está bom e quanto custa cada resultado.",
-            "Essas quatro perguntas nêo sêo técnicas. Sêo as mesmas que um gerente faz quando chega um funcionário novo, e ninguém espera que a TI responda por ele."
+            "Essas quatro perguntas não são técnicas. São as mesmas que um gerente faz quando chega um funcionário novo, e ninguém espera que a TI responda por ele."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
@@ -127,7 +127,7 @@
           }
         },
         {
-          "titulo": "Nêo acelere o processo antigo",
+          "titulo": "Não acelere o processo antigo",
           "sub": "redesenhe antes",
           "texto": [
             "Colocar um agente num fluxo desenhado para pessoas há quinze anos só entrega o erro mais rápido. A pergunta que muda tudo: se eu tivesse hoje humanos, agentes e automações, esse processo ainda existiria desse jeito?",
@@ -135,31 +135,31 @@
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "A Hora entrou no mesmo caminho de antes: anota o pedido, manda para o estoque e alguém confere depois, se der tempo. Só que agora sêo centenas de conversas por semana."
+            "texto": "A Hora entrou no mesmo caminho de antes: anota o pedido, manda para o estoque e alguém confere depois, se der tempo. Só que agora são centenas de conversas por semana."
           }
         },
         {
           "titulo": "O processo deixa de ser congelado",
           "sub": "ele aprende",
           "texto": [
-            "Com agentes medindo a própria execuçêo, o processo vira um sistema vivo: executa, observa, propõe melhoria, testa, valida e promove. O ARCKHÉ chama esse ciclo de LOOP-R, e ele é o assunto do curso G5.",
-            "Para isso funcionar, alguém precisa ter medido como era antes. Sem ponto de partida, nêo há como dizer que melhorou."
+            "Com agentes medindo a própria execução, o processo vira um sistema vivo: executa, observa, propõe melhoria, testa, valida e promove. O ARCKHÉ chama esse ciclo de LOOP-R, e ele é o assunto do curso G5.",
+            "Para isso funcionar, alguém precisa ter medido como era antes. Sem ponto de partida, não há como dizer que melhorou."
           ],
           "exemplo": {
             "rot": "Na Horizonte",
-            "texto": "O painel da Hora mostra o volume subindo toda semana, mas a coleta começou no dia em que ela foi ligada. Nêo há como comparar com o tempo anterior."
+            "texto": "O painel da Hora mostra o volume subindo toda semana, mas a coleta começou no dia em que ela foi ligada. Não há como comparar com o tempo anterior."
           }
         },
         {
           "titulo": "O terceiro objeto",
           "sub": "e o que vem com ele",
           "texto": [
-            "Pessoas e processos continuam na mesa do gestor. O agente é o terceiro objeto, e ele traz junto outros: o modelo que o move, o contexto que ele lê, as permissões que recebe e o custo de cada execuçêo.",
-            "Uma coluna do IT Forum (2026, opiniêo) resumiu o momento assim: é o ano em que as empresas deixam de construir agentes e passam a operá-los. É opiniêo, nêo medida, mas descreve bem a virada de pergunta."
+            "Pessoas e processos continuam na mesa do gestor. O agente é o terceiro objeto, e ele traz junto outros: o modelo que o move, o contexto que ele lê, as permissões que recebe e o custo de cada execução.",
+            "Uma coluna do IT Forum (2026, opinião) resumiu o momento assim: é o ano em que as empresas deixam de construir agentes e passam a operá-los. É opinião, não medida, mas descreve bem a virada de pergunta."
           ],
           "exemplo": {
             "rot": "Três perguntas sem dono na Horizonte",
-            "texto": "Quem responde pelo desconto da Hora? Quem decide, em novembro, se ela passa a cobrar clientes? Quem sabia das quatro ferramentas de IA que a equipe usa e a TI nêo conhece?"
+            "texto": "Quem responde pelo desconto da Hora? Quem decide, em novembro, se ela passa a cobrar clientes? Quem sabia das quatro ferramentas de IA que a equipe usa e a TI não conhece?"
           }
         }
       ]
@@ -167,17 +167,17 @@
     {
       "tipo": "codigo",
       "titulo": "Modelo para copiar: a linha do tempo da sua área",
-      "sub": "Uma página. Serve para conversar com a equipe e com a direçêo sobre onde vocês estêo, e para achar as perguntas que ainda nêo têm dono.",
+      "sub": "Uma página. Serve para conversar com a equipe e com a direção sobre onde vocês estão, e para achar as perguntas que ainda não têm dono.",
       "blocos": [
         {
-          "rot": "Linha do tempo da gestêo na minha área",
+          "rot": "Linha do tempo da gestão na minha área",
           "icone": "calendario",
-          "conteudo": "LINHA DO TEMPO DA GESTêO · <área> · <empresa> · <data>\n\nERA 1 · PESSOAS (cargo, responsabilidade, limites, avaliaçêo)\n- Exemplo daqui: <um cargo com limite escrito, ex.: quem pode dar desconto e até quanto>\n\nERA 2 · PROCESSOS (desenhar, documentar, treinar, executar)\n- Exemplo daqui: <um processo documentado ou um sistema de gestêo>\n\nERA 3 · DIGITAL (automatizar, monitorar)\n- Exemplo daqui: <uma automaçêo ou um app que executa passos fixos>\n\nERA 4 · CONSTRUIR AGENTES (prompts, ferramentas, contexto, memória)\n- Exemplo daqui: <um agente, assistente ou ferramenta de IA em uso, oficial ou nêo>\n\nERA 5 · GERENCIAR (humanos + agentes + processos + modelos + orçamento)\n- Pergunta sem dono 1: <quem responde por ...?>\n- Pergunta sem dono 2: <o que ... pode fazer sozinho?>\n- Pergunta sem dono 3: <como sabemos se ... melhorou? comparado a quê?>\n\nPRÓXIMO PASSO: <quem vai responder a pergunta 1, até quando>"
+          "conteudo": "LINHA DO TEMPO DA GESTÃO · <área> · <empresa> · <data>\n\nERA 1 · PESSOAS (cargo, responsabilidade, limites, avaliação)\n- Exemplo daqui: <um cargo com limite escrito, ex.: quem pode dar desconto e até quanto>\n\nERA 2 · PROCESSOS (desenhar, documentar, treinar, executar)\n- Exemplo daqui: <um processo documentado ou um sistema de gestão>\n\nERA 3 · DIGITAL (automatizar, monitorar)\n- Exemplo daqui: <uma automação ou um app que executa passos fixos>\n\nERA 4 · CONSTRUIR AGENTES (prompts, ferramentas, contexto, memória)\n- Exemplo daqui: <um agente, assistente ou ferramenta de IA em uso, oficial ou não>\n\nERA 5 · GERENCIAR (humanos + agentes + processos + modelos + orçamento)\n- Pergunta sem dono 1: <quem responde por ...?>\n- Pergunta sem dono 2: <o que ... pode fazer sozinho?>\n- Pergunta sem dono 3: <como sabemos se ... melhorou? comparado a quê?>\n\nPRÓXIMO PASSO: <quem vai responder a pergunta 1, até quando>"
         },
         {
           "rot": "Prompt · revisar a linha do tempo",
           "icone": "chat",
-          "conteudo": "Você é um gestor experiente revisando a linha do tempo da gestêo de uma área.\nNêo reescreva: aponte lacunas.\n\nLinha do tempo:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Algum exemplo está na era errada? (ex.: uma automaçêo de passos fixos\n   chamada de \"agente\")\n2. Na era 4, falta alguma ferramenta de IA que as pessoas usam por conta\n   própria? Que perguntas eu faria à equipe para descobrir?\n3. As perguntas da era 5 têm resposta possível (um nome, um número, uma\n   regra) ou sêo vagas?\n4. Qual das perguntas sem dono tem o maior risco se ficar assim por mais\n   um mês? Por quê?"
+          "conteudo": "Você é um gestor experiente revisando a linha do tempo da gestão de uma área.\nNão reescreva: aponte lacunas.\n\nLinha do tempo:\n\"\"\"<cole aqui>\"\"\"\n\nResponda, nesta ordem:\n1. Algum exemplo está na era errada? (ex.: uma automação de passos fixos\n   chamada de \"agente\")\n2. Na era 4, falta alguma ferramenta de IA que as pessoas usam por conta\n   própria? Que perguntas eu faria à equipe para descobrir?\n3. As perguntas da era 5 têm resposta possível (um nome, um número, uma\n   regra) ou são vagas?\n4. Qual das perguntas sem dono tem o maior risco se ficar assim por mais\n   um mês? Por quê?"
         }
       ],
       "saida": {
@@ -189,7 +189,7 @@
           },
           {
             "rot": "Como conferir",
-            "html": "<ol><li>Cada era tem um exemplo <b>da sua área</b>, nêo do mercado.</li><li>A era 4 inclui o que as pessoas usam sem a TI saber. Se a lista veio só da TI, pergunte à equipe.</li><li>Cada pergunta da era 5 pode ser respondida com um nome, um número ou uma regra.</li><li>Erro comum: chamar toda automaçêo de \"agente\". Automaçêo segue passos fixos; agente escolhe o caminho dentro de limites.</li></ol>"
+            "html": "<ol><li>Cada era tem um exemplo <b>da sua área</b>, não do mercado.</li><li>A era 4 inclui o que as pessoas usam sem a TI saber. Se a lista veio só da TI, pergunte à equipe.</li><li>Cada pergunta da era 5 pode ser respondida com um nome, um número ou uma regra.</li><li>Erro comum: chamar toda automação de \"agente\". Automação segue passos fixos; agente escolhe o caminho dentro de limites.</li></ol>"
           }
         ]
       }
@@ -205,38 +205,38 @@
           "titulo": "1 · A linha do tempo da Horizonte",
           "min": "20 min",
           "texto": "Abra o inventário de TI do laboratório e leia também as 22 respostas da pesquisa interna. Copie o modelo e monte a linha do tempo do comercial da Horizonte sem olhar o exemplo ao lado. Na era 5, escreva três perguntas que hoje ninguém responde. Depois compare com o exemplo.",
-          "pronto": "a linha do tempo tem as cinco eras, cada uma com um sistema ou fato tirado do laboratório, a era 4 cita pelo menos uma ferramenta que a TI nêo conhece, e a era 5 tem três perguntas que dá para responder com um nome, um número ou uma regra."
+          "pronto": "a linha do tempo tem as cinco eras, cada uma com um sistema ou fato tirado do laboratório, a era 4 cita pelo menos uma ferramenta que a TI não conhece, e a era 5 tem três perguntas que dá para responder com um nome, um número ou uma regra."
         },
         {
           "id": "e2",
           "titulo": "2 · A linha do tempo da sua área",
           "min": "25 min",
-          "texto": "Faça o mesmo com a sua área. Para a era 4, pergunte a duas pessoas da equipe que ferramentas de IA elas usam no trabalho, inclusive no celular. Rode o prompt de revisêo e corrija o que ele apontar. Termine com o próximo passo: quem responde a primeira pergunta, até quando.",
+          "texto": "Faça o mesmo com a sua área. Para a era 4, pergunte a duas pessoas da equipe que ferramentas de IA elas usam no trabalho, inclusive no celular. Rode o prompt de revisão e corrija o que ele apontar. Termine com o próximo passo: quem responde a primeira pergunta, até quando.",
           "pronto": "a sua linha do tempo tem um exemplo seu em cada uma das cinco eras, a era 4 inclui o que você ouviu de pelo menos duas pessoas, e a primeira pergunta sem dono tem um nome e uma data para ser respondida."
         }
       ]
     },
     {
       "tipo": "video",
-      "titulo": "Vídeo: a área Gestêo de IA em 9 minutos",
-      "sub": "As cinco eras, a tese e as três regras do processo, contadas pelo Nei. Volte a ele no fim do curso para ver o mapa da formaçêo inteira.",
+      "titulo": "Vídeo: a área Gestão de IA em 9 minutos",
+      "sub": "As cinco eras, a tese e as três regras do processo, contadas pelo Nei. Volte a ele no fim do curso para ver o mapa da formação inteira.",
       "chave": "gestao-ia-caminhos"
     },
     {
       "tipo": "quiz",
       "titulo": "Teste rápido",
-      "sub": "5 perguntas. A explicaçêo aparece depois da sua tentativa.",
+      "sub": "5 perguntas. A explicação aparece depois da sua tentativa.",
       "perguntas": [
         {
           "p": "O que a era de 2027 acrescenta às anteriores?",
           "opcoes": [
-            "Substitui a gestêo de pessoas pela de agentes",
+            "Substitui a gestão de pessoas pela de agentes",
             "Troca o desenho de processos por agentes que decidem tudo sozinhos, sem precisar de um gestor humano por perto",
             "Coordena ao mesmo tempo humanos, agentes, processos, modelos e orçamento computacional"
           ],
           "certa": 2,
           "ref": "diagrama",
-          "explica": "Cada era acrescenta, nenhuma apaga. O cargo continua vindo da gestêo de pessoas e o desenho, da de processos. O agente é o terceiro objeto, e traz modelo, contexto e custo junto."
+          "explica": "Cada era acrescenta, nenhuma apaga. O cargo continua vindo da gestão de pessoas e o desenho, da de processos. O agente é o terceiro objeto, e traz modelo, contexto e custo junto."
         },
         {
           "p": "A Horizonte quer pôr um agente para agilizar a conferência de pedidos, que hoje passa por três pessoas. Qual é a primeira pergunta?",
@@ -258,29 +258,29 @@
           ],
           "certa": 1,
           "ref": "passos",
-          "explica": "A coleta começou no dia em que a Hora foi ligada. Sem ponto de partida, volume crescente nêo prova melhora: pode ser só mais conversa. É a falha F11 do laboratório."
+          "explica": "A coleta começou no dia em que a Hora foi ligada. Sem ponto de partida, volume crescente não prova melhora: pode ser só mais conversa. É a falha F11 do laboratório."
         },
         {
-          "p": "Quais destas sêo perguntas de gestêo, e nêo técnicas?",
+          "p": "Quais destas são perguntas de gestão, e não técnicas?",
           "opcoes": [
-            "Que linguagem de programaçêo o agente usa, em que nuvem ele roda e qual biblioteca de IA está por trás dele",
+            "Que linguagem de programação o agente usa, em que nuvem ele roda e qual biblioteca de IA está por trás dele",
             "Em que servidor o agente roda",
             "Quem responde pelo agente, o que ele faz sozinho, como se mede e quanto custa cada resultado"
           ],
           "certa": 2,
           "ref": "passos",
-          "explica": "As quatro perguntas sêo as mesmas que se fazem com um funcionário novo. A TI pode responder onde o agente roda; quem responde pelo que ele faz é o negócio."
+          "explica": "As quatro perguntas são as mesmas que se fazem com um funcionário novo. A TI pode responder onde o agente roda; quem responde pelo que ele faz é o negócio."
         },
         {
           "p": "Como tratar a frase \"2026 é o ano em que as empresas deixam de construir agentes e passam a operá-los\"?",
           "opcoes": [
-            "Como opiniêo de uma coluna, útil para descrever a virada, sem número por trás",
+            "Como opinião de uma coluna, útil para descrever a virada, sem número por trás",
             "Como dado de pesquisa",
-            "Como previsêo oficial do mercado, publicada para orientar o planejamento das empresas no ano seguinte"
+            "Como previsão oficial do mercado, publicada para orientar o planejamento das empresas no ano seguinte"
           ],
           "certa": 0,
           "ref": "passos",
-          "explica": "É uma coluna do IT Forum. Opiniêo pode ajudar a entender o momento, mas nêo sustenta decisêo sozinha. Na aula 5 você aprende a separar opiniêo, pesquisa e previsêo."
+          "explica": "É uma coluna do IT Forum. Opinião pode ajudar a entender o momento, mas não sustenta decisão sozinha. Na aula 5 você aprende a separar opinião, pesquisa e previsão."
         }
       ]
     },
@@ -290,14 +290,14 @@
       "itens": [
         {
           "t": "Cinco eras",
-          "texto": "Pessoas, processos, digital, construçêo de agentes e gestêo. Cada uma acrescenta."
+          "texto": "Pessoas, processos, digital, construção de agentes e gestão. Cada uma acrescenta."
         },
         {
           "t": "Terceiro objeto",
           "texto": "O agente entra ao lado de pessoas e processos, e traz modelo, contexto e custo."
         },
         {
-          "t": "Nêo acelere o antigo",
+          "t": "Não acelere o antigo",
           "texto": "Primeiro pergunte se o processo ainda deveria existir assim."
         },
         {
@@ -311,7 +311,7 @@
       "titulo": "Para ir além",
       "links": [
         {
-          "t": "Área Gestêo de IA: o que está mudando (as cinco eras)",
+          "t": "Área Gestão de IA: o que está mudando (as cinco eras)",
           "href": "https://eventos.ARCKHÉ.pro/gestao-ia/",
           "icone": "alvo"
         },
